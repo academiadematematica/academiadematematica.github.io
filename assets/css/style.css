@@ -1987,3 +1987,129 @@ ol.opcoes li { margin: 0; }
 }
 
 .produto__preco s { font-size: var(--fs-sm); }
+
+/* =========================================================
+   21. VÍDEOS (preenchidos por tools/videos.py)
+   Página de vídeos (galeria) e vídeo por baixo dos exercícios.
+   ========================================================= */
+.videos-grau + .videos-grau {
+  margin-top: var(--s-8);
+}
+
+.videos-tema {
+  margin: var(--s-6) 0 var(--s-4);
+  font-size: 1.125rem;
+}
+
+.videos__grid {
+  display: grid;
+  gap: var(--s-5);
+  grid-template-columns: 1fr;
+}
+
+@media (min-width: 640px) {
+  .videos__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (min-width: 960px) {
+  .videos__grid { grid-template-columns: repeat(3, 1fr); }
+}
+
+.video {
+  margin: 0;
+}
+
+.video__link,
+.video__iframe {
+  position: relative;
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: var(--radius);
+  overflow: hidden;
+  background: var(--brand);
+}
+
+.video__link img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; /* corta as barras pretas das miniaturas 4:3 do YouTube */
+  transition: transform var(--ease), opacity var(--ease);
+}
+
+.video__link:hover img { transform: scale(1.03); opacity: 0.9; }
+
+.video__play {
+  position: absolute;
+  inset: 50% auto auto 50%;
+  width: 68px;
+  height: 48px;
+  transform: translate(-50%, -50%);
+}
+
+.video__play svg { width: 100%; height: 100%; }
+.video__play rect { fill: rgba(15, 23, 42, 0.8); transition: fill var(--ease); }
+.video__play path { fill: #fff; }
+.video__link:hover .video__play rect,
+.video__link:focus-visible .video__play rect { fill: var(--action); }
+
+.video__link:focus-visible { outline: 3px solid var(--action); outline-offset: 3px; }
+
+.video__duracao {
+  position: absolute;
+  right: var(--s-2);
+  bottom: var(--s-2);
+  padding: 0.1rem 0.4rem;
+  border-radius: 4px;
+  background: rgba(15, 23, 42, 0.85);
+  color: #fff;
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.video figcaption {
+  display: flex;
+  flex-direction: column;
+  gap: var(--s-1);
+  margin-top: var(--s-3);
+  font-size: var(--fs-sm);
+}
+
+.video__desc { color: var(--muted); }
+.video__praticar { font-weight: 600; }
+
+.videos__vazio,
+.videos__nota {
+  color: var(--muted);
+}
+
+.videos__nota {
+  margin-top: var(--s-6);
+  font-size: var(--fs-xs);
+}
+
+.exercicio__video {
+  display: flex;
+  flex-direction: column; /* um vídeo por linha */
+  align-items: flex-start;
+  gap: var(--s-2);
+  margin: var(--s-3) 0 0;
+  font-size: var(--fs-sm);
+}
+
+.exercicio__video a {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-2);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.exercicio__video a:hover { text-decoration: underline; }
+
+.video-inline {
+  max-width: 640px;
+  margin-top: var(--s-3);
+}
