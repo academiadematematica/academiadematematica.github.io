@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 360" width="480" height="360">
-  <!-- Usada enquanto a miniatura do vídeo não é descarregada (tools/videos.py) -->
-  <rect width="480" height="360" fill="#173966"/>
-  <text x="240" y="300" fill="#dbe4f3" font-family="system-ui, sans-serif" font-size="22" text-anchor="middle">Academia de Matemática</text>
-</svg>
