@@ -1,10 +1,3 @@
-/* =========================================================
-   DIAGNÓSTICOS (/ferramentas/diagnostico-*/)
-   Só as páginas de diagnóstico carregam este ficheiro. Usa os tokens de
-   /assets/css/style.css e prefixo .diag- em todas as classes
-   para não colidir com o resto do site.
-   ========================================================= */
-
 .diag { max-width: 880px; }
 
 .diag-panel {
