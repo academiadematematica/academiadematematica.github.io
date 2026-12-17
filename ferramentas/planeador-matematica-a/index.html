@@ -2,12 +2,12 @@
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
-  <title>Plano de Estudo de Matemática A: planeador gratuito para o Exame Nacional | Academia de Matemática</title>
-  <meta name="description" content="Cria gratuitamente o teu plano de estudo para o Exame Nacional de Matemática A: o que estudar em cada dia, prioridades por tema, revisões, simulados e acompanhamento do progresso. Sem registo.">
+  <title>Planeador de Estudo de Matemática A para o Exame Nacional (gratuito)</title>
+  <meta name="description" content="Cria gratuitamente o teu plano de estudo para o Exame Nacional de Matemática A: o que estudar em cada dia, revisões, simulados e progresso. Sem registo.">
   <link rel="canonical" href="https://academiadematematica.github.io/ferramentas/planeador-matematica-a/">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Planeador Inteligente de Estudo — Matemática A">
+  <meta property="og:title" content="Planeador Inteligente de Estudo - Matemática A">
   <meta property="og:description" content="Organiza a tua preparação para o Exame Nacional de Matemática A: o que estudar, quando estudar e como acompanhar a tua evolução. Gratuito e sem registo.">
   <meta property="og:url" content="https://academiadematematica.github.io/ferramentas/planeador-matematica-a/">
 
@@ -38,8 +38,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -78,7 +82,7 @@
   {
     "@context": "https://schema.org",
     "@type": "WebApplication",
-    "name": "Planeador Inteligente de Estudo — Matemática A",
+    "name": "Planeador Inteligente de Estudo - Matemática A",
     "url": "https://academiadematematica.github.io/ferramentas/planeador-matematica-a/",
     "applicationCategory": "EducationalApplication",
     "operatingSystem": "Any",
@@ -195,7 +199,7 @@
         </ol>
       </nav>
       <p class="eyebrow">Ferramenta gratuita · Exame Nacional de Matemática A</p>
-      <h1>Planeador Inteligente de Estudo — Matemática A</h1>
+      <h1>Planeador Inteligente de Estudo - Matemática A</h1>
       <p class="lead">Organiza a tua preparação para o Exame Nacional. Descobre o que estudar, quando estudar e como acompanhar a tua evolução.</p>
     </div>
   </section>

@@ -551,9 +551,16 @@ strong {
     padding-bottom: var(--s-4);
   }
 
-  /* Só esconde o menu quando o JS está ativo (classe colocada por nav.js) */
+  /* Só esconde o menu quando o JS está ativo: classe .js no <html> (script inline no <head>,
+     antes da primeira pintura, evita o salto de layout) ou .js-nav (colocada por nav.js) */
+  .js .site-nav:not(.is-open),
   .js-nav .site-nav:not(.is-open) {
     display: none;
+  }
+
+  /* Botão do menu visível desde a primeira pintura (o nav.js retira-lhe o atributo hidden) */
+  .js .nav-toggle[hidden] {
+    display: inline-flex;
   }
 
   .site-nav__list > li {
@@ -579,6 +586,7 @@ strong {
     padding: 0 0 var(--s-3) var(--s-4);
   }
 
+  .js .sub-toggle[aria-expanded="false"] + .sub-menu,
   .js-nav .sub-toggle[aria-expanded="false"] + .sub-menu {
     display: none;
   }

@@ -13,6 +13,8 @@
    - Sem JavaScript o formulário continua a funcionar (envio normal).
    - Evita envios duplicados (botão desativado durante o envio).
    - Mostra erros reais (rede ou servidor) em vez de falhar em silêncio.
+   - Opcional: data-msg-server e data-msg-network substituem as mensagens
+     de erro (ex.: páginas com tratamento formal).
    ========================================================= */
 (function () {
   'use strict';
@@ -24,6 +26,8 @@
     var status = form.querySelector('[data-form-status]');
     var button = form.querySelector('[type="submit"]');
     var label = button ? button.textContent : '';
+    var msgServer = form.getAttribute('data-msg-server') || MSG_SERVER;
+    var msgNetwork = form.getAttribute('data-msg-network') || MSG_NETWORK;
 
     function showStatus(text, type) {
       if (!status) return;
@@ -54,11 +58,11 @@
             window.location.assign(form.getAttribute('data-success') || '/mensagem-enviada.html');
             return;
           }
-          showStatus(MSG_SERVER, 'error');
+          showStatus(msgServer, 'error');
           setBusy(false);
         })
         .catch(function () {
-          showStatus(MSG_NETWORK, 'error');
+          showStatus(msgNetwork, 'error');
           setBusy(false);
         });
     });

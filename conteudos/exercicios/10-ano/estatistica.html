@@ -39,8 +39,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -270,7 +274,7 @@ Massa de uma mochila
 </li></ol></li>
 </ol>
 </div>
-    <!-- VIDEO-EX:1:INICIO --><!-- VIDEO-EX:1:FIM -->
+    <!-- VIDEO-EX:1:INICIO --><p class="exercicio__video"><a href="https://www.youtube.com/watch?v=KSOqxsfL42M" data-video-inline="KSOqxsfL42M" data-video-title="Problema estatístico" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#video"></use></svg>Ver explicação em vídeo: Problema estatístico</a> <a href="https://www.youtube.com/watch?v=ibUFMIuTcUs" data-video-inline="ibUFMIuTcUs" data-video-title="População, amostra e variável" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#video"></use></svg>Ver explicação em vídeo: População, amostra e variável</a></p><script defer src="/assets/js/video.js"></script><!-- VIDEO-EX:1:FIM -->
     <details class="resolucao">
       <summary>Ver resolução</summary>
       <div class="resolucao__corpo">
@@ -861,7 +865,7 @@ Utilize a calculadora gráfica.
 </ul>
 <p>Indique qual dos processos é o mais adequado para obter uma amostra representativa e explique, para cada um dos outros dois, por que razão pode conduzir a uma amostra enviesada.</p>
 </div>
-    <!-- VIDEO-EX:10:INICIO --><!-- VIDEO-EX:10:FIM -->
+    <!-- VIDEO-EX:10:INICIO --><p class="exercicio__video"><a href="https://www.youtube.com/watch?v=KSOqxsfL42M" data-video-inline="KSOqxsfL42M" data-video-title="Problema estatístico" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#video"></use></svg>Ver explicação em vídeo: Problema estatístico</a> <a href="https://www.youtube.com/watch?v=ibUFMIuTcUs" data-video-inline="ibUFMIuTcUs" data-video-title="População, amostra e variável" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#video"></use></svg>Ver explicação em vídeo: População, amostra e variável</a></p><!-- VIDEO-EX:10:FIM -->
     <details class="resolucao">
       <summary>Ver resolução</summary>
       <div class="resolucao__corpo">
@@ -1163,6 +1167,13 @@ M834 80h400000v40h-400000z"></path></svg></span></span></span><span class="vlist
           <li><a href="/conteudos/exercicios/10-ano/geometria-sintetica.html">Geometria Sintética</a></li>
           <li><a href="/conteudos/exercicios/10-ano/funcoes.html">Funções</a></li>
           <li><a href="/conteudos/exercicios/10-ano/geometria-analitica.html">Geometria Analítica</a></li>
+        </ul>
+      </aside>
+
+      <aside class="related" aria-labelledby="para-aprofundar">
+        <h2 id="para-aprofundar">Para aprofundar</h2>
+        <ul>
+          <li><a href="/conteudos/blog/como-estudar-matematica-corretamente.html">Como estudar Matemática corretamente</a></li>
         </ul>
       </aside>
 

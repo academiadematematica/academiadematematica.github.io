@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <title>O erro mais perigoso em probabilidades</title>
-  <meta name="description" content="Descobre o erro mais comum e perigoso em probabilidades e aprende como evitá-lo para melhorar resultados em testes e exames de Matemática.">
+  <meta name="description" content="O erro mais comum em probabilidades: assumir casos equiprováveis sem definir o espaço de resultados. Um exemplo com duas moedas e como evitá-lo nos testes.">
   <link rel="canonical" href="https://academiadematematica.github.io/conteudos/blog/erro-mais-perigoso-probabilidades.html">
 
   <meta property="og:type" content="article">
   <meta property="og:title" content="O erro mais perigoso em probabilidades">
-  <meta property="og:description" content="Descobre o erro mais comum e perigoso em probabilidades e aprende como evitá-lo para melhorar resultados em testes e exames de Matemática.">
+  <meta property="og:description" content="O erro mais comum em probabilidades: assumir casos equiprováveis sem definir o espaço de resultados. Um exemplo com duas moedas e como evitá-lo nos testes.">
   <meta property="og:url" content="https://academiadematematica.github.io/conteudos/blog/erro-mais-perigoso-probabilidades.html">
   <meta property="article:published_time" content="2026-04-21">
   <meta property="article:modified_time" content="2026-04-21">
@@ -40,8 +40,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -82,7 +86,7 @@
     "@context": "https://schema.org",
     "@type": "BlogPosting",
     "headline": "O erro mais perigoso em probabilidades",
-    "description": "Descobre o erro mais comum e perigoso em probabilidades e aprende como evitá-lo para melhorar resultados em testes e exames de Matemática.",
+    "description": "O erro mais comum em probabilidades: assumir casos equiprováveis sem definir o espaço de resultados. Um exemplo com duas moedas e como evitá-lo nos testes.",
     "url": "https://academiadematematica.github.io/conteudos/blog/erro-mais-perigoso-probabilidades.html",
     "inLanguage": "pt-PT",
     "image": "https://academiadematematica.github.io/assets/img/og-image.png",
@@ -276,6 +280,19 @@
       </p>
 
       <p>
+        Um exemplo concreto: lanças duas moedas equilibradas. É mais provável sair <em>uma cara e uma coroa</em> ou sair <em>duas caras</em>?
+      </p>
+
+      <p>
+        A resposta intuitiva costuma ser “é igual”: parece haver só três resultados (duas caras, duas coroas, uma de cada)
+        e cada um teria probabilidade 1/3. Mas esses três resultados não são equiprováveis.
+        Distinguindo as moedas, há quatro casos possíveis, todos com a mesma probabilidade:
+        (cara, cara), (cara, coroa), (coroa, cara) e (coroa, coroa).
+        “Uma cara e uma coroa” corresponde a dois desses casos, por isso tem probabilidade 2/4 = 1/2;
+        “duas caras” corresponde a um só, com probabilidade 1/4.
+      </p>
+
+      <p>
         Este erro aparece frequentemente em:
       </p>
 
@@ -372,6 +389,12 @@
         <li>justificar cada passo</li>
         <li>analisar erros de forma sistemática</li>
       </ul>
+
+      <p>
+        Para treinar com exercícios resolvidos, usa as fichas de
+        <a href="/conteudos/exercicios/11-ano/contagem.html">contagem do 11.º ano</a> e de
+        <a href="/conteudos/exercicios/12-ano/probabilidade.html">probabilidade do 12.º ano</a>.
+      </p>
 
       <p>
         Isto faz parte de um estudo mais eficaz, como explicado em 

@@ -2,13 +2,13 @@
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
-  <title>O que é uma derivada? Explicação simples para perceber de verdade (sem fórmulas complicadas)</title>
-  <meta name="description" content="Explicação intuitiva do conceito de derivada, ideal para quem procura entender o que é derivada pela primeira vez.">
+  <title>O que é uma derivada? Explicação simples e intuitiva</title>
+  <meta name="description" content="O que é uma derivada, explicado de forma intuitiva: a taxa de variação num instante, a definição com um exemplo passo a passo e onde as derivadas aparecem.">
   <link rel="canonical" href="https://academiadematematica.github.io/conteudos/blog/o-que-e-uma-derivada-explicacao-simples.html">
 
   <meta property="og:type" content="article">
-  <meta property="og:title" content="O que é uma derivada? Explicação simples para perceber de verdade (sem fórmulas complicadas)">
-  <meta property="og:description" content="Explicação intuitiva do conceito de derivada, ideal para quem procura entender o que é derivada pela primeira vez.">
+  <meta property="og:title" content="O que é uma derivada? Explicação simples e intuitiva">
+  <meta property="og:description" content="O que é uma derivada, explicado de forma intuitiva: a taxa de variação num instante, a definição com um exemplo passo a passo e onde as derivadas aparecem.">
   <meta property="og:url" content="https://academiadematematica.github.io/conteudos/blog/o-que-e-uma-derivada-explicacao-simples.html">
   <meta property="article:published_time" content="2026-04-21">
   <meta property="article:modified_time" content="2026-04-21">
@@ -40,8 +40,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -76,13 +80,17 @@
   <!-- Banners promocionais das barras laterais (só em ecrãs largos) -->
   <script defer src="/assets/data/ads-default.js"></script>
   <script defer src="/assets/js/banners.js"></script>
+  <!-- Fórmulas matemáticas (KaTeX alojado no site, ver /assets/vendor/katex/VERSAO.txt) -->
+  <link rel="stylesheet" href="/assets/vendor/katex/katex.min.css">
+  <script defer src="/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="/assets/vendor/katex/auto-render.min.js" onload="renderMathInElement(document.querySelector('.prose'));"></script>
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "BlogPosting",
-    "headline": "O que é uma derivada? Explicação simples para perceber de verdade (sem fórmulas complicadas)",
-    "description": "Explicação intuitiva do conceito de derivada, ideal para quem procura entender o que é derivada pela primeira vez.",
+    "headline": "O que é uma derivada? Explicação simples e intuitiva",
+    "description": "O que é uma derivada, explicado de forma intuitiva: a taxa de variação num instante, a definição com um exemplo passo a passo e onde as derivadas aparecem.",
     "url": "https://academiadematematica.github.io/conteudos/blog/o-que-e-uma-derivada-explicacao-simples.html",
     "inLanguage": "pt-PT",
     "image": "https://academiadematematica.github.io/assets/img/og-image.png",
@@ -107,7 +115,7 @@
     "itemListElement": [
       { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://academiadematematica.github.io/" },
       { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://academiadematematica.github.io/conteudos/blog/" },
-      { "@type": "ListItem", "position": 3, "name": "O que é uma derivada? Explicação simples para perceber de verdade (sem fórmulas complicadas)" }
+      { "@type": "ListItem", "position": 3, "name": "O que é uma derivada? Explicação simples e intuitiva" }
     ]
   }
   </script>
@@ -310,10 +318,32 @@
       </p>
 
       <p>
+        Em linguagem matemática, a taxa média de variação de \(f\) entre \(a\) e \(a + h\) é
+        \(\dfrac{f(a+h) - f(a)}{h}\). A derivada de \(f\) em \(a\) é o valor para que essa taxa tende quando o intervalo encolhe:
+      </p>
+
+      <p>
+        \[f'(a) = \lim_{h \to 0} \frac{f(a+h) - f(a)}{h}\]
+      </p>
+
+      <p>
+        Por exemplo, para \(f(x) = x^2\) e \(a = 3\):
+        \(\dfrac{(3+h)^2 - 3^2}{h} = \dfrac{6h + h^2}{h} = 6 + h\) (com \(h \neq 0\)).
+        Quando \(h\) se aproxima de \(0\), este valor aproxima-se de \(6\). Logo, \(f'(3) = 6\):
+        nesse ponto, a função está a variar a uma taxa de 6 unidades por cada unidade de \(x\).
+      </p>
+
+      <p>
         Se quiseres perceber melhor esta ideia, pode ajudar ler também 
         <a href="/conteudos/blog/o-que-e-um-limite-explicacao-simples.html">
           o que é um limite em matemática
         </a>, já que os dois conceitos estão diretamente ligados.
+      </p>
+
+      <p>
+        Para praticar, tens exercícios resolvidos nas fichas de
+        <a href="/conteudos/exercicios/11-ano/calculo-diferencial.html">cálculo diferencial do 11.º ano</a> e de
+        <a href="/conteudos/exercicios/12-ano/funcao-composta-derivadas.html">função composta e derivadas do 12.º ano</a>.
       </p>
 
       <h2>5. Porque é que as derivadas parecem difíceis?</h2>

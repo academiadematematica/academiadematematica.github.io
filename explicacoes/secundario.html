@@ -2,13 +2,13 @@
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
-  <title>Explicações de Matemática no Secundário (10.º, 11.º e 12.º) | Academia de Matemática</title>
-  <meta name="description" content="Explicações de Matemática online para o 10.º, 11.º e 12.º ano: preparação para testes e para o Exame Nacional de Matemática A, com resolução de exames anteriores.">
+  <title>Explicações de Matemática A e Secundário | 10.º, 11.º e 12.º Ano</title>
+  <meta name="description" content="Explicações de Matemática para o 10.º, 11.º e 12.º ano: apoio nos testes, recuperação de matéria e preparação para o Exame Nacional de Matemática A.">
   <link rel="canonical" href="https://academiadematematica.github.io/explicacoes/secundario.html">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Explicações de Matemática no Secundário | Academia de Matemática">
-  <meta property="og:description" content="Apoio a Matemática para o 10.º, 11.º e 12.º ano e preparação para o exame nacional.">
+  <meta property="og:title" content="Explicações de Matemática A e Secundário (10.º, 11.º e 12.º ano)">
+  <meta property="og:description" content="Apoio a Matemática no 10.º, 11.º e 12.º ano: testes, recuperação de matéria e preparação para o Exame Nacional de Matemática A.">
   <meta property="og:url" content="https://academiadematematica.github.io/explicacoes/secundario.html">
 
   <!-- ====================================================
@@ -38,8 +38,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -70,6 +74,20 @@
   }
   </script>
 
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Explicações de Matemática no Ensino Secundário",
+    "serviceType": "Explicações de Matemática",
+    "description": "Explicações de Matemática para o 10.º, 11.º e 12.º ano: apoio nos testes, recuperação de matéria e preparação para o Exame Nacional de Matemática A. Online em direto; presenciais em Guimarães, com vagas limitadas.",
+    "audience": { "@type": "EducationalAudience", "educationalRole": "student" },
+    "provider": { "@id": "https://academiadematematica.github.io/#organizacao" },
+    "areaServed": { "@type": "Country", "name": "Portugal" },
+    "url": "https://academiadematematica.github.io/explicacoes/secundario.html"
+  }
+  </script>
 </head>
 
 <body>
@@ -182,15 +200,18 @@
       <div class="grid grid--3">
         <div class="card">
           <h3>10.º ano</h3>
-          <p>Base sólida nos conceitos fundamentais.</p>
+          <p>Base sólida nos conceitos fundamentais: funções, geometria analítica e sintética, estatística e modelos matemáticos.</p>
+          <p><a href="/conteudos/exercicios/#10-ano">Fichas de exercícios do 10.º ano</a></p>
         </div>
         <div class="card">
           <h3>11.º ano</h3>
-          <p>Preparação progressiva para o exame.</p>
+          <p>Preparação progressiva para o exame: trigonometria, produto escalar, sucessões, funções e cálculo diferencial.</p>
+          <p><a href="/conteudos/exercicios/#11-ano">Fichas de exercícios do 11.º ano</a></p>
         </div>
         <div class="card">
           <h3>12.º ano</h3>
-          <p>Foco no Exame Nacional de Matemática A.</p>
+          <p>Foco no Exame Nacional de Matemática A: probabilidades, derivadas, funções exponenciais e logarítmicas, números complexos.</p>
+          <p><a href="/conteudos/exercicios/#12-ano">Fichas de exercícios do 12.º ano</a></p>
         </div>
       </div>
 
@@ -216,7 +237,8 @@
           <p class="muted">
             Horários flexíveis e acompanhamento contínuo, para uma evolução consistente ao longo do ano letivo.
           </p>
-          <p>Para praticar sozinho, vê as <a href="/conteudos/exercicios/">fichas de exercícios com resolução</a>.</p>
+          <p>Para praticar sozinho, vê as <a href="/conteudos/exercicios/">fichas de exercícios com resolução</a>
+          e os <a href="/conteudos/videos/">vídeos com exercícios explicados</a>.</p>
         </div>
 
         <div>
@@ -230,6 +252,42 @@
             </picture>
           </a>
         </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================
+      EXAME NACIONAL (cluster: curso, planeador, fichas, artigos)
+  ======================== -->
+  <section class="section">
+    <div class="container">
+      <div class="split">
+
+        <div>
+          <h2>Preparação para o Exame Nacional de Matemática A</h2>
+          <p>
+            No 12.º ano, o foco está no exame: resolução de exames e provas anteriores e revisão
+            dos temas do 10.º e do 11.º ano, que também são avaliados no Exame Nacional.
+          </p>
+          <p>
+            Para organizar o estudo até ao exame, usa o
+            <a href="/ferramentas/planeador-matematica-a/">planeador de estudo de Matemática A</a> (gratuito, sem registo).
+            Se preferires uma turma com programa definido, vê o
+            <a href="/cursos/exame-nacional-mat-a/">curso de preparação para o Exame Nacional</a>.
+          </p>
+        </div>
+
+        <aside class="related" aria-labelledby="ler-secundario">
+          <h2 id="ler-secundario">Para ler antes do exame</h2>
+          <ul>
+            <li><a href="/conteudos/blog/como-passar-no-exame-nacional-de-matematica-a.html">Como passar no Exame Nacional de Matemática A</a></li>
+            <li><a href="/conteudos/blog/funcoes-no-exame-nacional-explicadas-de-forma-simples.html">Funções no Exame Nacional explicadas de forma simples</a></li>
+            <li><a href="/conteudos/blog/como-subir-de-10-para-15-valores-a-matematica.html">Como subir de 10 para 15 valores a Matemática</a></li>
+            <li><a href="/conteudos/blog/porque-e-que-percebo-nas-aulas-mas-falho-nos-testes.html">Porque é que percebo nas aulas mas falho nos testes?</a></li>
+            <li><a href="/conteudos/blog/vale-a-pena-ter-explicacoes-no-secundario.html">Vale a pena ter explicações no secundário?</a></li>
+          </ul>
+        </aside>
 
       </div>
     </div>

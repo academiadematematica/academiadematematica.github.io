@@ -2,8 +2,8 @@
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
-  <title>Explicações de Matemática para o Ensino Superior | Academia de Matemática</title>
-  <meta name="description" content="Explicações de Matemática universitária online: Cálculo, Álgebra Linear, Análise Matemática, Probabilidades, Estatística e outras cadeiras.">
+  <title>Explicações Universitárias de Matemática: Cálculo e Álgebra Linear</title>
+  <meta name="description" content="Explicações de Matemática para o ensino superior: Cálculo, Álgebra Linear, Análise Matemática, Probabilidades e Estatística. Online ou presenciais em Guimarães.">
   <link rel="canonical" href="https://academiadematematica.github.io/explicacoes/universidade.html">
 
   <meta property="og:type" content="website">
@@ -38,8 +38,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -70,6 +74,19 @@
   }
   </script>
 
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "name": "Explicações de Matemática para o Ensino Superior",
+    "serviceType": "Explicações de Matemática universitária",
+    "description": "Explicações nas cadeiras de Matemática do ensino superior, incluindo Cálculo, Álgebra Linear, Análise Matemática, Matemática Discreta, Equações Diferenciais, Probabilidades e Estatística. Online em direto; presenciais em Guimarães, com vagas limitadas.",
+    "provider": { "@id": "https://academiadematematica.github.io/#organizacao" },
+    "areaServed": { "@type": "Country", "name": "Portugal" },
+    "url": "https://academiadematematica.github.io/explicacoes/universidade.html"
+  }
+  </script>
 </head>
 
 <body>
@@ -186,6 +203,10 @@
             <li>Estatística</li>
           </ul>
           <p class="muted">E ainda outras: se a tua cadeira não está na lista, pergunta-nos.</p>
+          <div class="note">
+            <p>Estás a escrever uma dissertação, uma tese ou um artigo com componente matemática?
+            Conhece a <a href="/revisao-academica/">revisão académica de Matemática</a>.</p>
+          </div>
         </div>
 
         <div>
@@ -198,6 +219,42 @@
             <li>Apoio contínuo entre aulas, por email</li>
           </ul>
         </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- =======================
+      MATERIAIS (cluster ensino superior: limites, derivadas, cálculo)
+  ======================== -->
+  <section class="section section--white">
+    <div class="container">
+      <div class="split">
+
+        <div>
+          <h2>Cálculo I: rever as bases do secundário</h2>
+          <p>
+            Muitas dificuldades no primeiro ano de Cálculo vêm de lacunas em limites, derivadas e funções.
+            Antes de começares, ou se sentires que te falta base, estes materiais gratuitos ajudam a rever:
+          </p>
+          <ul>
+            <li><a href="/conteudos/exercicios/11-ano/calculo-diferencial.html">Exercícios de cálculo diferencial (11.º ano)</a></li>
+            <li><a href="/conteudos/exercicios/12-ano/funcoes-continuas-derivaveis.html">Exercícios de limites, continuidade e derivadas (12.º ano)</a></li>
+            <li><a href="/conteudos/exercicios/12-ano/funcao-composta-derivadas.html">Exercícios de função composta e derivadas (12.º ano)</a></li>
+            <li><a href="/conteudos/exercicios/12-ano/primitivas-integrais.html">Exercícios de primitivas e integrais definidos (12.º ano)</a></li>
+            <li><a href="/conteudos/exercicios/12-ano/matrizes.html">Exercícios de matrizes (12.º ano), uma introdução à Álgebra Linear</a></li>
+          </ul>
+        </div>
+
+        <aside class="related" aria-labelledby="ler-superior">
+          <h2 id="ler-superior">Conceitos explicados</h2>
+          <ul>
+            <li><a href="/conteudos/blog/o-que-e-um-limite-explicacao-simples.html">O que é um limite (explicação simples)</a></li>
+            <li><a href="/conteudos/blog/o-que-e-uma-derivada-explicacao-simples.html">O que é uma derivada (explicação simples)</a></li>
+            <li><a href="/conteudos/blog/erro-mais-perigoso-probabilidades.html">O erro mais perigoso em probabilidades</a></li>
+            <li><a href="/conteudos/videos/">Vídeos de Matemática explicados</a></li>
+          </ul>
+        </aside>
 
       </div>
     </div>

@@ -2,13 +2,13 @@
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
-  <title>Explicações de Matemática Online | Academia de Matemática</title>
-  <meta name="description" content="Explicações de Matemática online para o ensino secundário, ensino superior e prova de Maiores de 23. Sessões individuais ou em grupo, com plano adaptado.">
+  <title>Explicações de Matemática Online e em Guimarães | Academia de Matemática</title>
+  <meta name="description" content="Explicações de Matemática para o ensino secundário, superior e Maiores de 23. Acompanhamento online e aulas presenciais em Guimarães, mediante disponibilidade.">
   <link rel="canonical" href="https://academiadematematica.github.io/explicacoes/">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Explicações de Matemática Online | Academia de Matemática">
-  <meta property="og:description" content="Sessões individuais ou em grupo para o secundário, universidade e Maiores de 23.">
+  <meta property="og:title" content="Explicações de Matemática Online e em Guimarães | Academia de Matemática">
+  <meta property="og:description" content="Sessões individuais ou em grupo para o secundário, ensino superior e Maiores de 23: online em todo o país ou presenciais em Guimarães, mediante disponibilidade.">
   <meta property="og:url" content="https://academiadematematica.github.io/explicacoes/">
 
   <!-- ====================================================
@@ -38,8 +38,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -77,9 +81,12 @@
     "@type": "Service",
     "name": "Explicações de Matemática",
     "serviceType": "Explicações de Matemática",
-    "description": "Explicações de Matemática online, individuais ou em grupo, para ensino secundário, ensino superior e prova de Maiores de 23.",
+    "description": "Explicações de Matemática, individuais ou em grupo, para ensino secundário, ensino superior e prova de Maiores de 23. Online em todo o país; presenciais em Guimarães (Azurém), com vagas limitadas.",
     "provider": { "@id": "https://academiadematematica.github.io/#organizacao" },
-    "areaServed": { "@type": "Country", "name": "Portugal" },
+    "areaServed": [
+      { "@type": "Country", "name": "Portugal" },
+      { "@type": "City", "name": "Guimarães" }
+    ],
     "url": "https://academiadematematica.github.io/explicacoes/"
   }
   </script>
@@ -175,6 +182,10 @@
         Acompanhamento personalizado para melhorar resultados e preparar testes e exames,
         individual ou em grupo, com um plano definido a partir das tuas dificuldades.
       </p>
+      <p>
+        As sessões são <strong>online, em direto</strong>, para alunos de qualquer ponto do país.
+        Também há <strong>aulas presenciais em Guimarães (Azurém)</strong>, com vagas limitadas e mediante disponibilidade.
+      </p>
       <div class="btn-group">
         <a href="/explicacoes/marcar.html" class="btn btn--primary">Marcar explicação</a>
         <a href="/explicacoes/precos.html" class="btn btn--secondary">Ver preços</a>
@@ -216,6 +227,13 @@
         </article>
 
       </div>
+
+      <p style="margin-top: var(--s-5);">
+        Antes de marcar, podes experimentar os recursos gratuitos:
+        <a href="/conteudos/exercicios/">fichas de exercícios de Matemática A com resolução</a>,
+        o <a href="/ferramentas/planeador-matematica-a/">planeador de estudo para o Exame Nacional</a>
+        e o <a href="/ferramentas/diagnostico-m23/">diagnóstico de Matemática para Maiores de 23</a>.
+      </p>
     </div>
   </section>
 

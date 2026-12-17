@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <title>Loja | Manuais e Exercícios de Matemática em PDF | Academia de Matemática</title>
-  <meta name="description" content="Materiais de estudo de Matemática em PDF: manual e caderno de exercícios para a prova de Maiores de 23 e exames modelo de Matemática A. Acesso imediato e garantia de 15 dias.">
+  <meta name="description" content="Materiais de Matemática em PDF: manual e caderno de exercícios para a prova de Maiores de 23 e exames modelo de Matemática A. Acesso imediato.">
   <link rel="canonical" href="https://academiadematematica.github.io/loja/">
 
   <meta property="og:type" content="website">
@@ -38,8 +38,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>

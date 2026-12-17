@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <!-- Página gerada por fichas/build_fichas.py. Para alterar o texto, editar fichas/indice-template.html. -->
-  <title>Fichas de Exercícios de Matemática A com Resoluções | Academia de Matemática</title>
-  <meta name="description" content="Fichas de exercícios de Matemática A para o 10.º, 11.º e 12.º ano, organizadas por tema e nível de dificuldade, com resolução completa de cada exercício e PDF para imprimir.">
+  <title>Fichas de Exercícios de Matemática A com Resoluções</title>
+  <meta name="description" content="Fichas de exercícios de Matemática A do 10.º, 11.º e 12.º ano, por tema e nível de dificuldade, com resolução completa de cada exercício e PDF.">
   <link rel="canonical" href="https://academiadematematica.github.io/conteudos/exercicios/">
 
   <meta property="og:type" content="website">
@@ -39,8 +39,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>

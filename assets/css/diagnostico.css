@@ -297,3 +297,14 @@
   .diag-score__circle { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
   .diag a { color: inherit; }
 }
+
+/* Reserva de espaço enquanto o diagnóstico ainda não foi desenhado pelo JavaScript
+   (o #diagnostico só tem o <noscript> até o app.js o substituir). Evita que o rodapé
+   apareça e depois salte para baixo (CLS). Os valores ficam abaixo da altura real da
+   introdução em cada largura (medida: 505 px a 800 px de largura; 696 px a 600 px):
+   depois de desenhado, a regra deixa de se aplicar e a altura é a do conteúdo. */
+.js #diagnostico:has(> noscript) { min-height: 480px; }
+
+@media (max-width: 600px) {
+  .js #diagnostico:has(> noscript) { min-height: 680px; }
+}

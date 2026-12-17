@@ -19,7 +19,7 @@
   },
   {
     "titulo": "O erro mais perigoso em probabilidades",
-    "descricao": "Descobre o erro mais comum e perigoso em probabilidades e aprende como evitá-lo para melhorar resultados em testes e exames de Matemática.",
+    "descricao": "O erro mais comum em probabilidades: assumir casos equiprováveis sem definir o espaço de resultados. Um exemplo com duas moedas e como evitá-lo nos testes.",
     "slug": "erro-mais-perigoso-probabilidades",
     "keywords": ["probabilidades matemática", "explicações matemática", "ensino probabilidades", "aprender probabilidades", "matemática", "probabilidades", "ensino", "aprendizagem"]
   },
@@ -37,7 +37,7 @@
   },
   {
     "titulo": "Como estudar Matemática corretamente",
-    "descricao": "Estratégias práticas e eficazes para estudar Matemática corretamente, evitar erros comuns e melhorar resultados de forma consistente.",
+    "descricao": "Como estudar Matemática de forma eficaz: prática ativa, aprender com os erros, estudo regular e uma estratégia simples para testes e exames.",
     "slug": "como-estudar-matematica-corretamente",
     "keywords": ["estudar matemática", "explicações matemática", "ensino matemática", "aprendizagem matemática", "matemática", "estudo", "ensino", "aprendizagem"]
   },
@@ -49,7 +49,7 @@
   },
   {
     "titulo": "Quanto custam explicações de Matemática?",
-    "descricao": "Descobre quanto custam explicações de matemática, os preços por hora e o que realmente influencia o valor.",
+    "descricao": "Quanto custam explicações de Matemática em Portugal? Valores indicativos por hora e por nível de ensino, o que faz variar o preço e o que avaliar além dele.",
     "slug": "quanto-custam-explicacoes-matematica",
     "keywords": ["preço explicações matemática", "explicações matemática", "explicador matemática", "ensino matemática", "matemática", "preço", "explicações", "ensino"]
   },
@@ -60,8 +60,8 @@
     "keywords": ["aprender matemática", "explicações matemática", "ensino matemática", "treino matemática", "matemática", "talento", "ensino", "aprendizagem"]
   },
   {
-    "titulo": "O que é uma derivada? Explicação simples para perceber de verdade (sem fórmulas complicadas)",
-    "descricao": "Explicação intuitiva do conceito de derivada, ideal para quem procura entender o que é derivada pela primeira vez.",
+    "titulo": "O que é uma derivada? Explicação simples e intuitiva",
+    "descricao": "O que é uma derivada, explicado de forma intuitiva: a taxa de variação num instante, a definição com um exemplo passo a passo e onde as derivadas aparecem.",
     "slug": "o-que-e-uma-derivada-explicacao-simples",
     "keywords": ["derivada matemática", "explicações matemática", "ensino derivadas", "aprender derivadas", "matemática", "derivada", "ensino", "aprendizagem"]
   },
@@ -72,44 +72,44 @@
     "keywords": ["funções matemática", "explicações matemática", "ensino funções", "aprender funções", "matemática", "funções", "ensino", "aprendizagem"]
   },
   {
-    "titulo": "Como acompanhar a matéria quando já estás atrasado?",
-    "descricao": "Guia prático para recuperar matéria em atraso, evitar erros comuns e voltar ao ritmo de estudo de forma eficiente.",
+    "titulo": "Como recuperar a matéria de Matemática quando estás atrasado",
+    "descricao": "Ficaste para trás a Matemática? Como recuperar a matéria em atraso sem abandonar a nova: prioridades, blocos de estudo e um plano de recuperação realista.",
     "slug": "como-acompanhar-a-materia-quando-ja-estas-atrasado",
     "keywords": ["recuperar matemática", "explicações matemática", "ensino matemática", "aprendizagem matemática", "matemática", "recuperação", "ensino", "aprendizagem"]
   },
   {
     "titulo": "Como passar no Exame Nacional de Matemática A",
-    "descricao": "Guia completo com método de estudo, erros comuns e plano de preparação para melhorar a nota no exame.",
+    "descricao": "Como preparar o Exame Nacional de Matemática A: temas avaliados, erros mais comuns, método de estudo por temas e um plano de preparação até ao exame.",
     "slug": "como-passar-no-exame-nacional-de-matematica-a",
     "keywords": ["exame matemática", "explicações matemática", "ensino matemática", "aprender matemática", "matemática", "exame", "ensino", "aprendizagem"]
   },
   {
     "titulo": "Como subir de 10 para 15 valores a Matemática",
-    "descricao": "Estratégias práticas para melhorar a nota a Matemática, com foco em métodos eficazes e treino adequado.",
+    "descricao": "Estás nos 10 valores a Matemática? O que muda entre um 10 e um 15, o método para lá chegar e um plano de estudo com exercícios de nível médio e alto.",
     "slug": "como-subir-de-10-para-15-valores-a-matematica",
     "keywords": ["melhorar matemática", "explicações matemática", "ensino matemática", "aprendizagem matemática", "matemática", "notas", "ensino", "aprendizagem"]
   },
   {
     "titulo": "Vale a pena ter explicações no secundário?",
-    "descricao": "Análise sobre quando as explicações fazem diferença no secundário e como podem ajudar a melhorar os resultados.",
+    "descricao": "Vale a pena ter explicações de Matemática no secundário? Quando fazem mais diferença, que benefícios trazem e quanto tempo demora a ver resultados.",
     "slug": "vale-a-pena-ter-explicacoes-no-secundario",
     "keywords": ["explicações matemática", "ensino secundário matemática", "apoio escolar matemática", "aprender matemática", "matemática", "secundário", "ensino", "aprendizagem"]
   },
   {
     "titulo": "Porque é que os alunos têm dificuldades a Matemática?",
-    "descricao": "Principais causas das dificuldades a Matemática e estratégias para ultrapassar esses obstáculos.",
+    "descricao": "As principais causas das dificuldades a Matemática, das bases frágeis à ansiedade nos testes, e estratégias concretas para as ultrapassar.",
     "slug": "porque-e-que-os-alunos-tem-dificuldades-a-matematica",
     "keywords": ["dificuldades matemática", "explicações matemática", "ensino matemática", "aprendizagem matemática", "matemática", "dificuldades", "ensino", "aprendizagem"]
   },
   {
     "titulo": "Porque é que estudar muito não chega em Matemática?",
-    "descricao": "Explicação de porque estudar muito não garante bons resultados e como estudar de forma mais eficaz.",
+    "descricao": "Estudas muitas horas e as notas a Matemática não sobem? Os 5 erros que tornam o estudo pouco eficaz e o que mudar para aprender mais em menos tempo.",
     "slug": "porque-e-que-estudar-muito-nao-chega-em-matematica",
     "keywords": ["estudar matemática", "explicações matemática", "ensino matemática", "aprendizagem matemática", "matemática", "estudo", "ensino", "aprendizagem"]
   },
   {
     "titulo": "Explicações de Matemática online vs presenciais",
-    "descricao": "Comparação entre explicações online e presenciais, com vantagens e desvantagens de cada formato.",
+    "descricao": "Explicações de Matemática online ou presenciais? Vantagens e desvantagens de cada formato e o que realmente influencia os resultados, para escolheres bem.",
     "slug": "explicacoes-de-matematica-online-vs-presenciais",
     "keywords": ["explicações online matemática", "explicações presenciais matemática", "ensino matemática", "apoio escolar matemática", "matemática", "online", "ensino", "aprendizagem"]
   }

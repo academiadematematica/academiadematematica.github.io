@@ -44,8 +44,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -164,7 +168,7 @@
     <div class="container container--narrow">
       <h1>Política de privacidade</h1>
       <p class="lead">Que dados pessoais recolhemos através deste site, para quê e quais são os teus direitos.</p>
-      <p class="small muted">Última atualização: 25 de novembro de 2026</p>
+      <p class="small muted">Última atualização: 14 de dezembro de 2026</p>
     </div>
   </section>
 
@@ -187,6 +191,7 @@
           <li><strong>Marcação de explicação:</strong> nome, email, telefone, nível de ensino, área ou ano e mensagem.</li>
           <li><strong>Pré-inscrição em cursos:</strong> nome, email, telefone, habilitações académicas e objetivo.</li>
           <li><strong>Lista de interesse de cursos:</strong> nome, email e, opcionalmente, ano de escolaridade.</li>
+          <li><strong>Pedido de orçamento de revisão académica:</strong> nome, email e informação sobre o trabalho (tipo, área científica, título ou tema, número de páginas, idioma, formato, tipo de revisão, prazo e informação adicional). Os documentos ou excertos enviados depois, por email ou outro canal combinado, são usados apenas para preparar o orçamento e fazer a revisão, e não são divulgados nem partilhados com terceiros.</li>
           <li><strong>Diagnósticos de Matemática:</strong> só se decidires enviar o resultado no fim do diagnóstico: nome, email, resultado e respostas ao diagnóstico e, opcionalmente, instituição/curso e mensagem. Se não enviares, as respostas não saem do teu browser.</li>
         </ul>
         <p>
@@ -197,7 +202,7 @@
         <h2>3. Para que usamos os dados</h2>
         <ul>
           <li>
-            Responder a pedidos de informação, marcar explicações e tratar pré-inscrições: tratamento necessário
+            Responder a pedidos de informação, marcar explicações, preparar orçamentos de revisão académica e tratar pré-inscrições: tratamento necessário
             para diligências pré-contratuais a teu pedido (artigo 6.º, n.º 1, alínea b) do RGPD).
           </li>
           <li>
@@ -233,7 +238,7 @@
 
         <h2>6. Durante quanto tempo guardamos os dados</h2>
         <p>
-          Os pedidos que não resultem em explicações ou inscrição são apagados no prazo máximo de 12 meses.
+          Os pedidos que não resultem em explicações, inscrição ou revisão académica são apagados no prazo máximo de 12 meses.
           Se te tornares aluno, os dados são conservados enquanto durar o acompanhamento e, depois, apenas
           pelo tempo exigido por obrigações legais (por exemplo, fiscais).
         </p>

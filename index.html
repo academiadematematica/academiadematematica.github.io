@@ -2,12 +2,12 @@
 <html lang="pt-PT">
 <head>
   <meta charset="UTF-8">
-  <title>Explicações e Cursos de Matemática Online | Academia de Matemática</title>
-  <meta name="description" content="Explicações de Matemática online e cursos de preparação para o Exame Nacional de Matemática A e para a prova de Maiores de 23. Do secundário à universidade.">
+  <title>Explicações de Matemática Online e Cursos | Academia de Matemática</title>
+  <meta name="description" content="Explicações de Matemática online, cursos de preparação para exames e apoio do ensino secundário ao superior. Conhece os serviços e marca uma explicação.">
   <link rel="canonical" href="https://academiadematematica.github.io/">
 
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Explicações e Cursos de Matemática Online | Academia de Matemática">
+  <meta property="og:title" content="Explicações de Matemática Online e Cursos | Academia de Matemática">
   <meta property="og:description" content="Explicações personalizadas, cursos de preparação para exames e conteúdos gratuitos de Matemática, do secundário à universidade.">
   <meta property="og:url" content="https://academiadematematica.github.io/">
 
@@ -38,8 +38,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -225,6 +229,20 @@
         </article>
 
       </div>
+
+      <p class="center" style="margin-top: var(--s-5);">
+        Gratuito e sem registo:
+        <a href="/conteudos/exercicios/">fichas de exercícios de Matemática A com resolução</a>,
+        o <a href="/ferramentas/planeador-matematica-a/">planeador de estudo para o Exame Nacional</a>
+        e o <a href="/ferramentas/diagnostico-m23/">diagnóstico de Matemática para Maiores de 23</a>.
+      </p>
+
+      <article class="card card--link" style="margin-top: var(--s-5);">
+        <p class="eyebrow" style="margin-bottom: var(--s-2);">Mestrado, doutoramento e investigação</p>
+        <h3><a class="card__title-link" href="/revisao-academica/">Revisão Académica de Matemática</a></h3>
+        <p>Revisão de teses, dissertações e artigos científicos: notação, fórmulas, demonstrações e escrita.</p>
+        <span class="card__footer link-arrow" aria-hidden="true">Conhecer o serviço <svg class="icon"><use href="/assets/img/icons.svg#arrow-right"></use></svg></span>
+      </article>
     </div>
   </section>
 

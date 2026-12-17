@@ -40,8 +40,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -333,6 +337,11 @@
       </ul>
 
       <p>
+        Se estás a preparar o Exame Nacional de Matemática A, o
+        <a href="/ferramentas/planeador-matematica-a/">planeador de estudo gratuito</a> distribui estas revisões espaçadas pelas semanas até ao exame.
+      </p>
+
+      <p>
         Isto fortalece a memória e reduz o esquecimento.
       </p>
 
@@ -468,7 +477,7 @@
         <ul>
           <li><a href="/conteudos/blog/como-estudar-matematica-corretamente.html">Como estudar Matemática corretamente</a></li>
           <li><a href="/conteudos/blog/porque-e-que-percebo-nas-aulas-mas-falho-nos-testes.html">Porque é que percebo nas aulas mas falho nos testes?</a></li>
-          <li><a href="/conteudos/blog/como-acompanhar-a-materia-quando-ja-estas-atrasado.html">Como acompanhar a matéria quando já estás atrasado?</a></li>
+          <li><a href="/conteudos/blog/como-acompanhar-a-materia-quando-ja-estas-atrasado.html">Como recuperar a matéria de Matemática quando estás atrasado</a></li>
         </ul>
       </aside>
     </main>

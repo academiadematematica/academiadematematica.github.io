@@ -38,8 +38,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -196,7 +200,7 @@
 
         <article class="card card--link">
           <span class="icon-badge"><svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#calendar"></use></svg></span>
-          <h2 class="h3"><a class="card__title-link" href="/ferramentas/planeador-matematica-a/">Planeador de estudo — Matemática A</a></h2>
+          <h2 class="h3"><a class="card__title-link" href="/ferramentas/planeador-matematica-a/">Planeador de estudo - Matemática A</a></h2>
           <p>Plano de estudo personalizado para o Exame Nacional: o que estudar em cada dia, revisões, simulados e acompanhamento do progresso.</p>
           <span class="card__footer link-arrow" aria-hidden="true">Criar o meu plano <svg class="icon"><use href="/assets/img/icons.svg#arrow-right"></use></svg></span>
         </article>

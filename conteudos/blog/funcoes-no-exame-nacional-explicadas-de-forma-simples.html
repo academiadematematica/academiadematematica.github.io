@@ -40,8 +40,12 @@
   <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
 
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
   <link rel="stylesheet" href="/assets/css/style.css">
 
   <script defer src="/assets/js/nav.js"></script>
@@ -259,7 +263,7 @@
 
       <h3>Funções quadráticas</h3>
       <p>
-        Têm a forma: \(f(x) = ax^2 + bx + c\)
+        Têm a forma: \(f(x) = ax^2 + bx + c\), com \(a \neq 0\)
       </p>
 
       <p>
@@ -268,12 +272,16 @@
 
       <ul>
         <li>Se \(a > 0\) → abre para cima</li>
-        <li>Se \(a < 0\) → abre para baixo</li>
+        <li>Se \(a &lt; 0\) → abre para baixo</li>
       </ul>
 
       <h3>Funções exponenciais</h3>
       <p>
-        Têm a forma: \(f(x) = a^x\)
+        Têm a forma: \(f(x) = a^x\), com \(a > 0\) e \(a \neq 1\)
+      </p>
+
+      <p>
+        Se \(a > 1\), a função é crescente; se \(0 &lt; a &lt; 1\), é decrescente. Em ambos os casos, \(a^x > 0\) para todo o \(x\).
       </p>
 
       <p>
@@ -334,6 +342,13 @@
 
       <p>
         Este processo está alinhado com um bom método de ensino da matemática.
+      </p>
+
+      <p>
+        Para treinar com exercícios resolvidos, usa as fichas de
+        <a href="/conteudos/exercicios/10-ano/funcoes.html">funções do 10.º ano</a>,
+        <a href="/conteudos/exercicios/11-ano/funcoes.html">funções do 11.º ano</a> e
+        <a href="/conteudos/exercicios/12-ano/funcoes-exponenciais-logaritmicas.html">funções exponenciais e logarítmicas do 12.º ano</a>.
       </p>
 
       <p>
