@@ -1,0 +1,406 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <!-- Página gerada por blog/build.py a partir de blog/content/<slug>.html e artigos.json. Não editar à mão: edita blog/content/. -->
+  <title>Erros de notação matemática mais comuns em teses e dissertações</title>
+  <meta name="description" content="Os erros de notação matemática mais comuns em teses e dissertações, com exemplos e correções: símbolos, hipóteses, fórmulas, pontuação e decimais.">
+  <link rel="canonical" href="https://academiadematematica.github.io/conteudos/blog/erros-de-notacao-matematica-em-teses-e-dissertacoes.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Erros de notação matemática mais comuns em teses e dissertações">
+  <meta property="og:description" content="Os erros de notação matemática mais comuns em teses e dissertações, com exemplos e correções: símbolos, hipóteses, fórmulas, pontuação e decimais.">
+  <meta property="og:url" content="https://academiadematematica.github.io/conteudos/blog/erros-de-notacao-matematica-em-teses-e-dissertacoes.html">
+  <meta property="article:published_time" content="2026-12-17">
+  <meta property="article:modified_time" content="2026-12-17">
+
+  <!-- ====================================================
+       HEAD COMUM - páginas do site principal
+       (título, descrição, canonical e og:title/og:description/og:url/og:type
+        são definidos em cada página, antes deste bloco)
+  ===================================================== -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173966">
+
+  <!-- Verificação AdSense (meta tag em vez do script: não pesa no carregamento).
+       Quando a conta for aprovada, ver o README em CHANGELOG.md antes de ativar anúncios. -->
+  <meta name="google-adsense-account" content="ca-pub-2435759311788843">
+
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <!-- Open Graph / Twitter (comum) -->
+  <meta property="og:site_name" content="Academia de Matemática">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:image" content="https://academiadematematica.github.io/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Academia de Matemática - explicações e cursos de Matemática online">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
+
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <script defer src="/assets/js/nav.js"></script>
+
+  <!-- Dados estruturados da organização -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "@id": "https://academiadematematica.github.io/#organizacao",
+    "name": "Academia de Matemática",
+    "url": "https://academiadematematica.github.io/",
+    "logo": "https://academiadematematica.github.io/assets/img/SqrLogo.png",
+    "description": "Explicações e cursos de Matemática online para o ensino secundário, ensino superior e prova de acesso Maiores de 23.",
+    "email": "academiadematematicamo@gmail.com",
+    "telephone": "+351967816939",
+    "founder": {
+      "@type": "Person",
+      "name": "Miguel Oliveira",
+      "url": "https://bitwisemiguel.github.io/",
+      "sameAs": ["https://bitwisemiguel.github.io/"]
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guimarães",
+      "addressRegion": "Braga",
+      "addressCountry": "PT"
+    },
+    "areaServed": { "@type": "Country", "name": "Portugal" },
+    "sameAs": [
+      "https://www.youtube.com/@AcademiadeMatem%C3%A1tica-s3c"
+    ]
+  }
+  </script>
+
+
+  <!-- Banners promocionais das barras laterais (só em ecrãs largos) -->
+  <script defer src="/assets/data/ads-default.js"></script>
+  <script defer src="/assets/js/banners.js"></script>
+  <!-- Fórmulas matemáticas (KaTeX alojado no site, ver /assets/vendor/katex/VERSAO.txt) -->
+  <link rel="stylesheet" href="/assets/vendor/katex/katex.min.css">
+  <script defer src="/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="/assets/vendor/katex/auto-render.min.js" onload="renderMathInElement(document.querySelector('.prose'));"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Erros de notação matemática mais comuns em teses e dissertações",
+    "description": "Os erros de notação matemática mais comuns em teses e dissertações, com exemplos e correções: símbolos, hipóteses, fórmulas, pontuação e decimais.",
+    "url": "https://academiadematematica.github.io/conteudos/blog/erros-de-notacao-matematica-em-teses-e-dissertacoes.html",
+    "inLanguage": "pt-PT",
+    "image": "https://academiadematematica.github.io/assets/img/og-image.png",
+    "datePublished": "2026-12-17",
+    "dateModified": "2026-12-17",
+    "author": {
+      "@type": "Person",
+      "name": "Miguel Oliveira",
+      "url": "https://bitwisemiguel.github.io/",
+      "sameAs": ["https://bitwisemiguel.github.io/"]
+    },
+    "publisher": { "@id": "https://academiadematematica.github.io/#organizacao" },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://academiadematematica.github.io/conteudos/blog/erros-de-notacao-matematica-em-teses-e-dissertacoes.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://academiadematematica.github.io/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://academiadematematica.github.io/conteudos/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Erros de notação matemática mais comuns em teses e dissertações" }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+
+  <!-- =======================
+      CABEÇALHO + NAVEGAÇÃO
+      (o comportamento mobile/teclado está em /assets/js/nav.js;
+       sem JavaScript o menu fica sempre visível)
+  ======================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+
+      <a class="brand" href="/">
+        <picture>
+          <source srcset="/assets/img/logo-header.webp" type="image/webp">
+          <img src="/assets/img/logo-header.png" alt="Academia de Matemática - página inicial" width="155" height="56">
+        </picture>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#menu"></use></svg>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li><a href="/">Início</a></li>
+
+          <li class="has-sub">
+            <a href="/explicacoes/">Explicações</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-explicacoes">
+              <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"></use></svg>
+              <span class="sr-only">Mostrar submenu Explicações</span>
+            </button>
+            <ul id="sub-explicacoes" class="sub-menu">
+              <li><a href="/explicacoes/secundario.html">Ensino Secundário</a></li>
+              <li><a href="/explicacoes/universidade.html">Ensino Superior</a></li>
+              <li><a href="/explicacoes/maiores-de-23.html">Maiores de 23</a></li>
+              <li><a href="/explicacoes/precos.html">Preços</a></li>
+              <li><a href="/explicacoes/faq.html">Perguntas frequentes</a></li>
+            </ul>
+          </li>
+
+          <li class="has-sub">
+            <a href="/cursos/">Cursos</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-cursos">
+              <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"></use></svg>
+              <span class="sr-only">Mostrar submenu Cursos</span>
+            </button>
+            <ul id="sub-cursos" class="sub-menu">
+              <li><a href="/cursos/curso-m23/">Maiores de 23</a></li>
+              <li><a href="/cursos/exame-nacional-mat-a/">Exame Nacional de Matemática A</a></li>
+            </ul>
+          </li>
+
+          <li class="has-sub">
+            <a href="/conteudos/">Conteúdos</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-conteudos">
+              <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"></use></svg>
+              <span class="sr-only">Mostrar submenu Conteúdos</span>
+            </button>
+            <ul id="sub-conteudos" class="sub-menu">
+              <li><a href="/conteudos/exercicios/">Fichas de exercícios</a></li>
+              <li><a href="/conteudos/videos/">Vídeos</a></li>
+              <li><a href="/conteudos/blog/">Blog</a></li>
+              <li><a href="/ferramentas/diagnostico-m23/">Diagnóstico M23 (gratuito)</a></li>
+              <li><a href="/ferramentas/planeador-matematica-a/">Planeador de estudo Mat. A (gratuito)</a></li>
+            </ul>
+          </li>
+          <li><a href="/loja/">Loja</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
+          <li class="site-nav__cta"><a class="btn btn--primary btn--sm" href="/explicacoes/marcar.html">Marcar explicação</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <div class="page-layout">
+
+    <aside class="left" aria-label="Destaque">
+      <div class="ad-slot" id="ad-left"></div>
+    </aside>
+
+    <main id="conteudo" class="content">
+      <article class="prose">
+
+        <nav class="breadcrumb" aria-label="Localização">
+          <ol>
+            <li><a href="/">Início</a></li>
+            <li><a href="/conteudos/blog/">Blog</a></li>
+          </ol>
+        </nav>
+
+      <h1>Erros de notação matemática mais comuns em teses e dissertações</h1>
+
+      <p>Numa tese ou dissertação de Matemática, a notação é a primeira coisa que o júri lê. Um resultado correto escrito com símbolos inconsistentes obriga o leitor a adivinhar, e um leitor que tem de adivinhar começa a desconfiar do conteúdo.</p>
+
+      <p>A maioria destes problemas não são erros matemáticos. São descuidos de escrita que se acumulam ao longo de meses de trabalho, quando capítulos escritos em alturas diferentes usam convenções diferentes. Este artigo reúne os mais frequentes, com exemplos e a forma de os corrigir.</p>
+
+      <h2>1. O mesmo símbolo para objetos diferentes</h2>
+
+      <p>É o erro mais comum em trabalhos longos. A letra \(n\) aparece como dimensão do espaço no capítulo 2 e como índice de uma sucessão no capítulo 4; \(f\) é uma função genérica numa secção e uma densidade de probabilidade noutra; \(C\) representa uma constante que muda de valor de linha para linha sem aviso.</p>
+
+      <p><strong>Como corrigir:</strong> fazer uma lista de notação, mesmo que não vá para a versão final, e verificar se cada símbolo tem um único significado em todo o trabalho. Quando a reutilização é inevitável (por exemplo, constantes genéricas), dizer explicitamente que \(C\) designa uma constante positiva cujo valor pode mudar de linha para linha.</p>
+
+      <h2>2. Mudar de notação a meio do trabalho</h2>
+
+      <p>Começar com \(x'(t)\) e passar a \(\dot{x}(t)\), escrever o produto interno como \(\langle u, v \rangle\) num capítulo e \(u \cdot v\) noutro, ou alternar entre \(\mathbb{R}^n\) e \(\mathbf{R}^n\). Cada escolha é aceitável; a mistura não é.</p>
+
+      <p>Um caso que merece atenção especial é o da inclusão de conjuntos. Há autores que usam \(A \subset B\) para "\(A\) está contido em \(B\), podendo ser igual" e outros que o usam só para inclusão estrita. Se o trabalho usar \(\subset\), convém dizer em que sentido; a alternativa sem ambiguidade é escrever \(A \subseteq B\) e \(A \subsetneq B\).</p>
+
+      <p>Há também um exemplo muito português: os intervalos abertos escrevem-se \(]a, b[\) no ensino secundário e em muitos textos portugueses, e \((a, b)\) na maior parte da literatura internacional, onde a mesma notação também designa um par ordenado. Qualquer das duas serve, mas não as duas no mesmo trabalho.</p>
+
+      <p><strong>Como corrigir:</strong> fixar as convenções no início (numa secção de notação ou nos preliminares) e procurar no ficheiro todas as ocorrências das alternativas.</p>
+
+      <h2>3. Variáveis e hipóteses que nunca foram definidas</h2>
+
+      <p>Um símbolo que aparece numa fórmula sem ter sido introduzido obriga o leitor a voltar atrás à procura da definição. O mesmo acontece com hipóteses implícitas: um domínio que não foi indicado, uma função que se supõe diferenciável sem o dizer.</p>
+
+      <p>Um exemplo clássico é o Teorema do Valor Médio enunciado de forma incompleta: "Seja \(f : [a, b] \to \mathbb{R}\) contínua. Então existe \(c \in (a, b)\) tal que \(f'(c) = \frac{f(b) - f(a)}{b - a}\)". Falta uma hipótese: \(f\) tem de ser diferenciável em \((a, b)\). A versão correta é:</p>
+
+      <blockquote>
+
+      <p>Seja \(f : [a, b] \to \mathbb{R}\) contínua em \([a, b]\) e diferenciável em \((a, b)\). Então existe \(c \in (a, b)\) tal que</p>
+
+      <p>\[f'(c) = \frac{f(b) - f(a)}{b - a}.\]</p>
+      </blockquote>
+
+      <p><strong>Como corrigir:</strong> em cada enunciado, verificar se todas as hipóteses usadas na demonstração aparecem no enunciado, e se todos os símbolos foram definidos antes de serem usados. Depois de cada fórmula com símbolos novos, explicar o que cada um representa.</p>
+
+      <h2>4. Itálico onde não devia (e vice-versa)</h2>
+
+      <p>Na convenção habitual, as variáveis escrevem-se em itálico (\(x\), \(f\), \(n\)) e as funções e operadores com nome próprio em tipo direito: \(\sin x\), \(\log x\), \(\exp x\), \(\operatorname{tr} A\), \(\det A\). Escrever "\(sin x\)" em itálico faz parecer o produto de três variáveis \(s\), \(i\) e \(n\).</p>
+
+      <p>Em LaTeX, isto resolve-se usando os comandos próprios (<code>\sin</code>, <code>\log</code>, <code>\det</code>) e, para operadores sem comando, <code>\operatorname{tr}</code> ou <code>\DeclareMathOperator</code>. As unidades e as abreviaturas também vão em tipo direito: "5 m", e não "5 \(m\)".</p>
+
+      <p>Há normas, como a ISO 80000-2, que recomendam ainda o tipo direito para o \(\mathrm{d}\) da diferencial e para as constantes \(\mathrm{e}\) e \(\mathrm{i}\). Muitas publicações de Matemática usam itálico. As duas opções são defensáveis; o que importa é escolher uma e mantê-la.</p>
+
+      <h2>5. Fórmulas que não fazem parte da frase</h2>
+
+      <p>Uma fórmula, mesmo destacada numa linha própria, faz parte do texto e deve ler-se como parte da frase. Isso tem duas consequências práticas.</p>
+
+      <p>A primeira é a pontuação: se a frase termina na fórmula, a fórmula leva ponto final; se continua, leva vírgula. A segunda é que não se deve começar uma frase com um símbolo. Em vez de "\(f\) é contínua em \(\mathbb{R}\)", no início de uma frase, é preferível "A função \(f\) é contínua em \(\mathbb{R}\)".</p>
+
+      <p>Também é de evitar o uso de símbolos lógicos como abreviaturas no meio do texto: "\(\forall\) ponto da fronteira" ou "\(\Rightarrow\) a sucessão converge" ficam bem num quadro de aula, mas não numa dissertação. Em prosa, escreve-se "para todo o ponto" e "logo, a sucessão converge".</p>
+
+      <h2>6. Igualdades e implicações mal encadeadas</h2>
+
+      <p>Numa cadeia de igualdades, cada sinal de igual afirma que os dois membros vizinhos são iguais. Escrever</p>
+
+      <p>\[x^2 - 4 = 0 = (x - 2)(x + 2)\]</p>
+
+      <p>para resolver a equação \(x^2 - 4 = 0\) é incorreto: afirma que \(0 = (x - 2)(x + 2)\) como identidade. O correto é \(x^2 - 4 = (x - 2)(x + 2)\), e só depois concluir que \(x^2 - 4 = 0\) se e só se \(x = 2\) ou \(x = -2\).</p>
+
+      <p>O mesmo cuidado vale para \(\Rightarrow\) e \(\Leftrightarrow\): ligam proposições, não expressões. E \(\approx\) não substitui \(=\): um valor arredondado deve ser apresentado como aproximação.</p>
+
+      <h2>7. Números decimais e intervalos em português</h2>
+
+      <p>Em português europeu, o separador decimal é a vírgula: \(0{,}5\), e não \(0.5\). Isto cria uma ambiguidade quando há números decimais dentro de intervalos ou coordenadas: \([0{,}5, 1{,}2]\) é difícil de ler. A convenção habitual é separar os elementos com ponto e vírgula: \([0{,}5;\ 1{,}2]\) ou \((1;\ 0{,}5)\).</p>
+
+      <p>Em LaTeX, a vírgula decimal deve escrever-se como <code>0{,}5</code> (ou com o pacote <code>icomma</code>), para não ficar com um espaço a mais depois da vírgula. Se o trabalho for escrito em inglês, usa-se o ponto decimal, mas a escolha deve ser a mesma do princípio ao fim.</p>
+
+      <h2>8. Numeração e referências cruzadas</h2>
+
+      <p>Equações numeradas que nunca são referidas, referências a "(3)" quando a numeração é por capítulo, ou "ver teorema acima" quando o teorema está três páginas antes são problemas frequentes.</p>
+
+      <p><strong>Como corrigir:</strong> numerar apenas as equações que são referidas no texto, usar sempre as referências automáticas do LaTeX (<code>\label</code> e <code>\eqref</code>) em vez de números escritos à mão, e escrever "Teorema 3.2" com maiúscula sempre que se refere um resultado concreto.</p>
+
+      <h2>Lista de verificação antes de entregar</h2>
+
+      <ul>
+        <li>Cada símbolo tem um único significado em todo o trabalho.</li>
+        <li>As convenções de notação estão fixadas e são as mesmas em todos os capítulos.</li>
+        <li>Todos os símbolos são definidos antes de serem usados.</li>
+        <li>Todos os enunciados incluem todas as hipóteses usadas nas demonstrações.</li>
+        <li>Funções e operadores com nome estão em tipo direito.</li>
+        <li>As fórmulas destacadas têm pontuação.</li>
+        <li>Nenhuma frase começa com um símbolo.</li>
+        <li>Cada sinal \(=\) liga duas expressões realmente iguais.</li>
+        <li>O separador decimal é o mesmo em todo o trabalho.</li>
+        <li>Todas as referências usam <code>\ref</code> ou <code>\eqref</code>.</li>
+      </ul>
+
+      <h2>Uma segunda leitura especializada</h2>
+
+      <p>Estes erros são difíceis de encontrar no próprio trabalho: depois de meses a escrever, o autor lê o que quis escrever e não o que está escrito. Uma revisão feita por alguém com formação em Matemática encontra tanto as inconsistências de notação como as lacunas nos enunciados e nas demonstrações.</p>
+
+      <p>Se estiver a terminar uma tese, dissertação ou artigo científico, saiba como funciona a <a href="/revisao-academica/">revisão académica de Matemática</a>: cada pedido é analisado antes de ser aceite e o orçamento é sem compromisso.</p>
+
+
+        <div class="note">
+          <p><strong>Sobre o autor.</strong> Miguel Oliveira é doutorado em Matemática pela Universidade do Minho
+          e docente universitário de Matemática e Estatística.
+          <a href="https://bitwisemiguel.github.io/" rel="author">Conhecer o percurso</a>.</p>
+          <p class="muted">Publicado a <time datetime="2026-12-17">17 de dezembro de 2026</time></p>
+        </div>
+
+
+      </article>
+
+      <aside class="related" aria-labelledby="relacionados">
+        <h2 id="relacionados">Artigos relacionados</h2>
+        <ul>
+          <li><a href="/conteudos/blog/como-preparar-a-prova-de-matematica-maiores-de-23.html">Como preparar a prova de Matemática para Maiores de 23</a></li>
+          <li><a href="/conteudos/blog/porque-esqueces-o-que-estudas-matematica.html">Porque esqueces tudo o que estudas Matemática (e como evitar)</a></li>
+          <li><a href="/conteudos/blog/como-escolher-um-bom-explicador-de-matematica.html">Como escolher um bom explicador de Matemática</a></li>
+        </ul>
+      </aside>
+    </main>
+
+    <aside class="right" aria-label="Destaque">
+      <div class="ad-slot" id="ad-right"></div>
+    </aside>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+
+      <div class="site-footer__about">
+        <p class="site-footer__title">Academia de Matemática</p>
+        <p>Explicações e cursos de Matemática online, do ensino secundário ao ensino superior.</p>
+        <ul class="site-footer__contact">
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#mail"></use></svg>
+            <a href="mailto:academiadematematicamo@gmail.com">academiadematematicamo@gmail.com</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#phone"></use></svg>
+            <a href="tel:+351967816939">+351 967 816 939</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#video"></use></svg>
+            <a href="https://www.youtube.com/@AcademiadeMatem%C3%A1tica-s3c" rel="noopener">Canal no YouTube</a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Rodapé - explicações">
+        <p class="site-footer__title">Explicações</p>
+        <ul>
+          <li><a href="/explicacoes/secundario.html">Ensino Secundário</a></li>
+          <li><a href="/explicacoes/universidade.html">Ensino Superior</a></li>
+          <li><a href="/explicacoes/maiores-de-23.html">Maiores de 23</a></li>
+          <li><a href="/explicacoes/precos.html">Preços</a></li>
+          <li><a href="/explicacoes/faq.html">Perguntas frequentes</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__nav" aria-label="Rodapé - academia">
+        <p class="site-footer__title">Academia</p>
+        <ul>
+          <li><a href="/cursos/">Cursos</a></li>
+          <li><a href="/revisao-academica/">Revisão académica</a></li>
+          <li><a href="/conteudos/exercicios/">Fichas de exercícios</a></li>
+          <li><a href="/conteudos/videos/">Vídeos</a></li>
+          <li><a href="/conteudos/blog/">Blog</a></li>
+          <li><a href="/loja/">Loja</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
+          <li><a href="/privacidade.html">Política de privacidade</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>© <span data-year>2026</span> Academia de Matemática · Miguel Oliveira</p>
+    </div>
+  </footer>
+
+
+</body>
+</html>
