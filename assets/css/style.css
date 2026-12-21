@@ -1996,6 +1996,203 @@ ol.opcoes li { margin: 0; }
 
 .produto__preco s { font-size: var(--fs-sm); }
 
+/* Loja: menu lateral por categoria e destaques */
+.loja-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: var(--s-5);
+  padding-block: var(--s-6) var(--s-7);
+}
+
+@media (min-width: 1024px) {
+  .loja-layout {
+    grid-template-columns: 250px minmax(0, 1fr);
+    gap: var(--s-7);
+  }
+}
+
+.loja-menu {
+  min-width: 0;
+  font-size: var(--fs-sm);
+}
+
+.loja-menu__titulo {
+  margin-bottom: var(--s-2);
+  font-family: var(--font-head);
+  font-weight: 700;
+  color: var(--brand);
+}
+
+.loja-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.loja-menu ul a {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  padding: var(--s-2) var(--s-3);
+  border-radius: var(--radius-sm);
+  color: var(--text);
+  font-weight: 600;
+  text-decoration: none;
+  transition: background var(--ease), color var(--ease);
+}
+
+.loja-menu ul a:hover { background: var(--brand-50); color: var(--brand); }
+
+.loja-menu ul a[aria-current="true"] {
+  background: var(--brand-50);
+  color: var(--action);
+  box-shadow: inset 3px 0 0 var(--action);
+}
+
+.loja-menu__n {
+  margin-left: auto;
+  padding: 0 var(--s-2);
+  border-radius: 999px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  color: var(--muted);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+}
+
+.loja-menu__ajuda {
+  margin-top: var(--s-5);
+  padding-top: var(--s-4);
+  border-top: 1px solid var(--border);
+}
+
+.loja-menu__ajuda p { margin: 0 0 var(--s-2); }
+
+/* Ecrãs estreitos: o menu passa a uma fila de botões que se desliza na horizontal */
+@media (max-width: 1023px) {
+  .loja-menu__titulo,
+  .loja-menu__ajuda,
+  .loja-menu__n { display: none; }
+
+  .loja-menu ul {
+    display: flex;
+    gap: var(--s-2);
+    overflow-x: auto;
+    padding-bottom: var(--s-1);
+    scrollbar-width: thin;
+  }
+
+  .loja-menu ul a {
+    white-space: nowrap;
+    border: 1px solid var(--border);
+    background: var(--surface);
+  }
+
+  .loja-menu ul a[aria-current="true"] { box-shadow: none; border-color: var(--action); }
+}
+
+@media (min-width: 1024px) {
+  .loja-menu {
+    position: sticky;
+    top: calc(var(--header-h) + var(--s-4));
+    align-self: start;
+    padding: var(--s-4);
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-lg);
+  }
+}
+
+.loja-conteudo { min-width: 0; }
+
+.loja-categoria + .loja-categoria {
+  margin-top: var(--s-7);
+  padding-top: var(--s-6);
+  border-top: 1px solid var(--border);
+}
+
+.loja-categoria > h2 { margin-bottom: var(--s-2); }
+.loja-categoria > .lead { margin-bottom: var(--s-5); }
+#destaques > h2 { margin-bottom: var(--s-5); }
+
+.loja-grid {
+  display: grid;
+  gap: var(--s-5);
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+}
+
+.loja-nota { margin-top: var(--s-5); }
+
+/* Destaques: cartões largos, imagem ao lado do texto */
+.destaques {
+  display: grid;
+  gap: var(--s-5);
+}
+
+.destaque {
+  position: relative;
+  display: grid;
+  gap: var(--s-5);
+  padding: var(--s-5);
+  background: var(--surface);
+  border: 2px solid var(--action);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  transition: box-shadow var(--ease), transform var(--ease);
+}
+
+.destaque:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+
+@media (min-width: 720px) {
+  .destaque {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    align-items: center;
+  }
+}
+
+.destaque__img {
+  display: block;
+  border-radius: var(--radius);
+  overflow: hidden;
+  aspect-ratio: 3 / 2;
+}
+
+.destaque__img img { width: 100%; height: 100%; object-fit: cover; }
+
+.destaque__cat {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin-bottom: var(--s-2);
+  color: var(--muted);
+  font-size: var(--fs-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.destaque h3 { margin-bottom: var(--s-2); font-size: 1.375rem; }
+
+.destaque__pontos {
+  list-style: none;
+  margin: var(--s-3) 0;
+  padding: 0;
+  font-size: var(--fs-sm);
+}
+
+.destaque__pontos li {
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+}
+
+.destaque__pontos li + li { margin-top: var(--s-1); }
+.destaque__pontos .icon { color: var(--success); flex: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .destaque:hover { transform: none; }
+}
+
 /* =========================================================
    21. VÍDEOS (preenchidos por tools/videos.py)
    Página de vídeos (galeria) e vídeo por baixo dos exercícios.
