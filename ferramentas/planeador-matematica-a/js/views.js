@@ -794,7 +794,7 @@ export function viewPrint(state, today) {
   const pr = computeProgress(plan, state.logs, today);
   return `
   <header class="pp-head">
-    <p class="pp-brand">Academia de Matemática · academiadematematica.github.io</p>
+    <p class="pp-brand">Academia de Matemática · academiadematematica.pt</p>
     <h1>Plano de estudo — Matemática A (prova ${esc(CONFIG.exam.code)})</h1>
     <p>Exame: <strong>${esc(D.fmtLong(plan.examDate))}</strong> · Início: ${esc(D.fmtLong(plan.startDate))} · ${D.fmtMinutes(weekly)} por semana · ${plan.tasks.length} sessões · ${D.fmtMinutes(plan.meta.totalMinutes)} no total</p>
     <p>Progresso à data de impressão (${esc(D.fmtNumeric(today))}): ${pr.doneCount} de ${pr.total} sessões concluídas (${pr.pct}%).</p>
@@ -815,7 +815,7 @@ export function viewPrint(state, today) {
     </section>`;
   }).join("")}
   <footer class="pp-foot">
-    <p>Fichas gratuitas: academiadematematica.github.io/conteudos/exercicios/ · Programa: ${esc(CONFIG.curriculum.label)}.</p>
+    <p>Fichas gratuitas: academiadematematica.pt/conteudos/exercicios/ · Programa: ${esc(CONFIG.curriculum.label)}.</p>
     <p>Plano gerado pelo Planeador Inteligente de Estudo da Academia de Matemática. Não prevê classificações: organiza o estudo.</p>
   </footer>`;
 }

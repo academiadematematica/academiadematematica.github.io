@@ -1938,11 +1938,24 @@ ol.opcoes li { margin: 0; }
 
 /* =========================================================
    20. LOJA (/loja/)
+   Topo com escolha por objetivo, cartões de produto (.produto) e apoio.
    ========================================================= */
+.loja-topo {
+  display: grid;
+  gap: var(--s-6);
+}
+
+@media (min-width: 960px) {
+  .loja-topo {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+    gap: var(--s-7);
+    align-items: center;
+  }
+}
+
 .loja-garantias {
-  display: flex;
-  flex-wrap: wrap;
-  gap: var(--s-2) var(--s-5);
+  display: grid;
+  gap: var(--s-2);
   list-style: none;
   margin: var(--s-5) 0 0;
   padding: 0;
@@ -1951,7 +1964,7 @@ ol.opcoes li { margin: 0; }
 }
 
 .loja-garantias li {
-  display: inline-flex;
+  display: flex;
   align-items: center;
   gap: var(--s-2);
   margin: 0;
@@ -1959,25 +1972,110 @@ ol.opcoes li { margin: 0; }
 
 .loja-garantias .icon { color: var(--success); }
 
-.produto { padding-top: var(--s-4); }
-
-.produto--destaque { border: 2px solid var(--action); }
-
-.produto__selo {
-  position: absolute;
-  top: calc(-1 * var(--s-3));
-  right: var(--s-4);
-  z-index: 1;
-  box-shadow: var(--shadow-sm);
+/* Escolha por objetivo */
+.objetivos__titulo {
+  margin-bottom: var(--s-3);
+  font-size: var(--fs-h3);
 }
+
+.objetivos {
+  display: grid;
+  gap: var(--s-3);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.objetivos li { margin: 0; }
+
+.objetivo {
+  display: grid;
+  grid-template-columns: 120px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: var(--s-4);
+  padding-right: var(--s-5);
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--brand-100);
+  border-radius: var(--radius);
+  color: var(--text);
+  text-decoration: none;
+  transition: border-color var(--ease);
+}
+
+.objetivo:hover { border-color: var(--action); color: var(--text); }
+.objetivo:focus-visible { border-radius: var(--radius); }
+
+.objetivo img {
+  width: 100%;
+  height: 100%;
+  min-height: 84px;
+  object-fit: cover;
+}
+
+.objetivo__texto {
+  display: grid;
+  gap: 2px;
+  padding-block: var(--s-3);
+  font-size: var(--fs-sm);
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.objetivo__texto strong {
+  font-family: var(--font-head);
+  font-size: var(--fs-base);
+  color: var(--brand);
+}
+
+.objetivo:hover strong { color: var(--action); }
+
+.objetivo__preco {
+  font-size: var(--fs-sm);
+  font-weight: 650;
+  white-space: nowrap;
+}
+
+@media (max-width: 559.98px) {
+  .objetivo {
+    grid-template-columns: 92px minmax(0, 1fr);
+    gap: 0 var(--s-3);
+    padding-right: var(--s-3);
+  }
+  .objetivo img { grid-row: span 2; background: #e2eaf5; object-fit: contain; }
+  .objetivo__texto { padding-bottom: 0; }
+  .objetivo__preco { padding-bottom: var(--s-3); }
+}
+
+/* Secções */
+.loja { padding-block: var(--s-7) var(--s-8); }
+.loja-seccao + .loja-seccao { margin-top: calc(var(--s-8) + var(--s-4)); }
+.loja-seccao__topo { margin-bottom: var(--s-5); }
+.loja-seccao__topo h2 { margin-bottom: var(--s-2); }
+.loja-seccao__topo .lead { margin-bottom: 0; }
+.loja-nota { margin: var(--s-4) 0 0; }
+
+/* Cartão de produto */
+.produto {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--ease), box-shadow var(--ease);
+}
+
+.produto:hover { border-color: var(--brand-100); box-shadow: var(--shadow); }
+
+.produto--destaque,
+.produto--destaque:hover { border-color: var(--action); box-shadow: 0 0 0 1px var(--action); }
 
 .produto__img {
   display: block;
-  margin: 0 0 var(--s-4);
-  border-radius: var(--radius);
-  overflow: hidden;
   aspect-ratio: 3 / 2;
-  background: var(--bg);
+  background: #e2eaf5; /* fundo das imagens cartao-*.jpg */
 }
 
 .produto__img img {
@@ -1986,211 +2084,179 @@ ol.opcoes li { margin: 0; }
   object-fit: cover;
 }
 
+.produto__corpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: var(--s-4);
+  padding: var(--s-5);
+}
+
+.produto__corpo > *,
+.produto__titulo > * { margin: 0; }
+
+.produto__titulo {
+  display: flex;
+  flex-wrap: wrap-reverse;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+}
+
+.produto__titulo h3 { font-size: 1.25rem; }
+.produto__selo { order: 1; line-height: 1; }
+.produto__desc { color: var(--muted); }
+
+.produto__dados {
+  border-top: 1px solid var(--border);
+  font-size: var(--fs-sm);
+}
+
+.produto__dados > div {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-4);
+  padding-block: var(--s-2);
+  border-bottom: 1px solid var(--border);
+}
+
+.produto__dados dt { color: var(--muted); white-space: nowrap; }
+.produto__dados dd { margin: 0; font-weight: 650; text-align: right; }
+.produto__dados .produto__fora { font-weight: 400; color: var(--muted); }
+
 .produto__preco {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
-  gap: var(--s-2);
+  gap: 0 var(--s-3);
   margin-top: auto;
-  margin-bottom: 0;
 }
 
-.produto__preco s { font-size: var(--fs-sm); }
+.produto__nota { flex-basis: 100%; font-size: var(--fs-sm); color: var(--muted); }
+.produto__nota strong { color: var(--success); white-space: nowrap; }
 
-/* Loja: menu lateral por categoria e destaques */
-.loja-layout {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr);
-  gap: var(--s-5);
-  padding-block: var(--s-6) var(--s-7);
-}
-
-@media (min-width: 1024px) {
-  .loja-layout {
-    grid-template-columns: 250px minmax(0, 1fr);
-    gap: var(--s-7);
-  }
-}
-
-.loja-menu {
-  min-width: 0;
-  font-size: var(--fs-sm);
-}
-
-.loja-menu__titulo {
-  margin-bottom: var(--s-2);
-  font-family: var(--font-head);
-  font-weight: 700;
-  color: var(--brand);
-}
-
-.loja-menu ul {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.loja-menu ul a {
+.produto__acoes {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
-  gap: var(--s-2);
-  padding: var(--s-2) var(--s-3);
-  border-radius: var(--radius-sm);
-  color: var(--text);
-  font-weight: 600;
-  text-decoration: none;
-  transition: background var(--ease), color var(--ease);
+  gap: var(--s-2) var(--s-5);
 }
 
-.loja-menu ul a:hover { background: var(--brand-50); color: var(--brand); }
+.produto__ver { flex: 1 1 auto; }
 
-.loja-menu ul a[aria-current="true"] {
-  background: var(--brand-50);
-  color: var(--action);
-  box-shadow: inset 3px 0 0 var(--action);
-}
+/* O botão principal cobre o cartão inteiro. Sem transform no :active: criaria um novo
+   bloco de referência para o ::after e o clique fora do botão perdia-se. */
+.produto__ver:active { transform: none; }
+.produto__ver::after { content: ""; position: absolute; inset: 0; }
 
-.loja-menu__n {
-  margin-left: auto;
-  padding: 0 var(--s-2);
-  border-radius: 999px;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  color: var(--muted);
-  font-size: var(--fs-xs);
-  font-weight: 600;
-}
-
-.loja-menu__ajuda {
-  margin-top: var(--s-5);
-  padding-top: var(--s-4);
-  border-top: 1px solid var(--border);
-}
-
-.loja-menu__ajuda p { margin: 0 0 var(--s-2); }
-
-/* Ecrãs estreitos: o menu passa a uma fila de botões que se desliza na horizontal */
-@media (max-width: 1023px) {
-  .loja-menu__titulo,
-  .loja-menu__ajuda,
-  .loja-menu__n { display: none; }
-
-  .loja-menu ul {
-    display: flex;
-    gap: var(--s-2);
-    overflow-x: auto;
-    padding-bottom: var(--s-1);
-    scrollbar-width: thin;
-  }
-
-  .loja-menu ul a {
-    white-space: nowrap;
-    border: 1px solid var(--border);
-    background: var(--surface);
-  }
-
-  .loja-menu ul a[aria-current="true"] { box-shadow: none; border-color: var(--action); }
-}
-
-@media (min-width: 1024px) {
-  .loja-menu {
-    position: sticky;
-    top: calc(var(--header-h) + var(--s-4));
-    align-self: start;
-    padding: var(--s-4);
-    background: var(--surface);
-    border: 1px solid var(--border);
-    border-radius: var(--radius-lg);
-  }
-}
-
-.loja-conteudo { min-width: 0; }
-
-.loja-categoria + .loja-categoria {
-  margin-top: var(--s-7);
-  padding-top: var(--s-6);
-  border-top: 1px solid var(--border);
-}
-
-.loja-categoria > h2 { margin-bottom: var(--s-2); }
-.loja-categoria > .lead { margin-bottom: var(--s-5); }
-#destaques > h2 { margin-bottom: var(--s-5); }
-
-.loja-grid {
-  display: grid;
-  gap: var(--s-5);
-  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
-}
-
-.loja-nota { margin-top: var(--s-5); }
-
-/* Destaques: cartões largos, imagem ao lado do texto */
-.destaques {
-  display: grid;
-  gap: var(--s-5);
-}
-
-.destaque {
+.produto__comprar {
   position: relative;
-  display: grid;
-  gap: var(--s-5);
-  padding: var(--s-5);
-  background: var(--surface);
-  border: 2px solid var(--action);
-  border-radius: var(--radius-lg);
-  box-shadow: var(--shadow-sm);
-  transition: box-shadow var(--ease), transform var(--ease);
+  z-index: 1;
+  flex: 1 1 auto;
+  padding-block: var(--s-2);
+  font-size: var(--fs-sm);
+  font-weight: 600;
+  text-align: center;
 }
 
-.destaque:hover { box-shadow: var(--shadow); transform: translateY(-2px); }
+/* Maiores de 23: três cartões com as linhas alinhadas entre si */
+.loja-trio { display: grid; gap: var(--s-5); }
+.loja-trio .produto__dados > div { gap: var(--s-2); }
+.loja-trio .produto__dados dd { white-space: nowrap; }
+
+@media (min-width: 960px) {
+  .loja-trio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+
+  .loja-trio .produto__acoes { flex-direction: column; align-items: stretch; }
+
+  @supports (grid-template-rows: subgrid) {
+    .loja-trio { grid-template-rows: auto repeat(5, auto); row-gap: 0; }
+    .loja-trio .produto,
+    .loja-trio .produto__corpo { display: grid; grid-template-rows: subgrid; }
+    .loja-trio .produto { grid-row: span 6; }
+    .loja-trio .produto__corpo { grid-row: span 5; row-gap: var(--s-4); }
+    .loja-trio .produto__titulo { align-self: start; }
+    .loja-trio .produto__preco { margin-top: 0; align-self: start; }
+  }
+}
+
+@media (min-width: 960px) and (max-width: 1099.98px) {
+  .loja-trio .produto__corpo { padding: var(--s-4); }
+}
+
+/* Cartão largo: secções com um só produto (e o trio em tablet) */
+@media (min-width: 720px) {
+  .produto--largo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); }
+  .produto--largo .produto__img { aspect-ratio: auto; min-height: 100%; position: relative; }
+  .produto--largo .produto__img img { position: absolute; inset: 0; }
+  .produto--largo .produto__corpo { padding: var(--s-6); }
+  .produto--largo .produto__titulo h3 { font-size: 1.5rem; }
+}
+
+@media (min-width: 720px) and (max-width: 959.98px) {
+  .loja-trio .produto { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .loja-trio .produto__img { aspect-ratio: auto; position: relative; }
+  .loja-trio .produto__img img { position: absolute; inset: 0; object-fit: contain; }
+  .produto--largo .produto__img img { object-fit: contain; }
+}
+
+/* Telemóvel: cartões mais curtos. No Manual e no Caderno, a capa fica ao lado do título */
+@media (max-width: 719.98px) {
+  .loja { padding-block: var(--s-6) var(--s-7); }
+  .loja-seccao + .loja-seccao { margin-top: var(--s-8); }
+  .produto__img { aspect-ratio: 2 / 1; }
+  .produto--destaque .produto__img img,
+  .produto--largo .produto__img img { object-fit: contain; }
+  .produto__ver { padding-inline: var(--s-4); }
+  .produto__corpo { gap: var(--s-3); padding: var(--s-4); }
+  .produto__acoes { gap: var(--s-1) var(--s-3); }
+
+  .loja-trio .produto:not(.produto--destaque) {
+    display: grid;
+    grid-template-columns: 104px minmax(0, 1fr);
+    gap: var(--s-3) var(--s-4);
+    padding: var(--s-4);
+  }
+  .loja-trio .produto:not(.produto--destaque) .produto__corpo { display: contents; }
+  .loja-trio .produto:not(.produto--destaque) .produto__img {
+    grid-row: span 2;
+    aspect-ratio: auto;
+    height: 136px;
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+  }
+  .loja-trio .produto:not(.produto--destaque) .produto__titulo { align-self: end; }
+  .loja-trio .produto:not(.produto--destaque) .produto__desc { font-size: var(--fs-sm); line-height: 1.5; }
+  .loja-trio .produto:not(.produto--destaque) :is(.produto__dados, .produto__preco, .produto__acoes) { grid-column: 1 / -1; }
+}
+
+/* Apoio à escolha */
+.loja-apoio {
+  display: grid;
+  gap: var(--s-5);
+  margin-top: var(--s-6);
+}
+
+.loja-apoio h3 { margin-bottom: var(--s-1); font-size: var(--fs-base); }
+.loja-apoio p { margin: 0; font-size: var(--fs-sm); color: var(--muted); }
 
 @media (min-width: 720px) {
-  .destaque {
-    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
-    align-items: center;
-  }
+  .loja-apoio { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
-.destaque__img {
-  display: block;
-  border-radius: var(--radius);
-  overflow: hidden;
-  aspect-ratio: 3 / 2;
+/* Compra e confiança */
+.loja-compra { display: grid; gap: var(--s-6); }
+
+.loja-confianca h3 { margin-bottom: var(--s-1); }
+.loja-confianca p { color: var(--muted); margin-bottom: var(--s-5); }
+
+@media (min-width: 900px) {
+  .loja-compra { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: var(--s-8); }
+  .loja-confianca { padding-top: calc(var(--fs-h2) * 1.2 + var(--s-5)); }
 }
 
-.destaque__img img { width: 100%; height: 100%; object-fit: cover; }
-
-.destaque__cat {
-  display: flex;
-  align-items: center;
-  gap: var(--s-2);
-  margin-bottom: var(--s-2);
-  color: var(--muted);
-  font-size: var(--fs-xs);
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.04em;
-}
-
-.destaque h3 { margin-bottom: var(--s-2); font-size: 1.375rem; }
-
-.destaque__pontos {
-  list-style: none;
-  margin: var(--s-3) 0;
-  padding: 0;
-  font-size: var(--fs-sm);
-}
-
-.destaque__pontos li {
-  display: flex;
-  align-items: center;
-  gap: var(--s-2);
-}
-
-.destaque__pontos li + li { margin-top: var(--s-1); }
-.destaque__pontos .icon { color: var(--success); flex: none; }
-
-@media (prefers-reduced-motion: reduce) {
-  .destaque:hover { transform: none; }
+@media print {
+  .produto { break-inside: avoid; }
 }
 
 /* =========================================================

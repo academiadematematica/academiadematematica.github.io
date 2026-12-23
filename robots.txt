@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://academiadematematica.github.io/sitemap.xml
+Sitemap: https://academiadematematica.pt/sitemap.xml

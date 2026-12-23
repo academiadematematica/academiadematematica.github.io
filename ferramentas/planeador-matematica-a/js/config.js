@@ -83,7 +83,7 @@ export const CONFIG = {
       enabled: true,
       name: "NotaCerta",
       price: "3,90 €",
-      summary: "Três exames-modelo completos de Matemática A, com correções comentadas e grelhas de classificação.",
+      summary: "Seis exames-modelo completos de Matemática A, com correções comentadas e grelhas de classificação.",
       checkoutUrl: "https://pay.hotmart.com/F107690780Y?off=1xns6g0o",
       infoUrl: "/pagina-vendas-notacerta.html",
       cta: "Quero treinar com exames completos",
