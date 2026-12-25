@@ -2384,3 +2384,214 @@ ol.opcoes li { margin: 0; }
   max-width: 640px;
   margin-top: var(--s-3);
 }
+
+/* =========================================================
+   22. PROVAS M23 (preenchidas por tools/provas.py)
+   ========================================================= */
+.provas-aviso {
+  max-width: 78ch;
+  margin: 0 0 var(--s-6);
+}
+
+.provas-indice h2,
+.provas-resolvidas h2 {
+  margin: 0 0 var(--s-3);
+  font-size: var(--fs-h3);
+}
+
+.provas-indice ul,
+.provas-resolvidas ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.provas-indice li,
+.provas-resolvidas li {
+  margin: 0;
+  padding: var(--s-2) 0;
+}
+
+.provas-indice__n {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+  white-space: nowrap;
+}
+
+
+@media (min-width: 760px) {
+  .provas-indice ul { columns: 2; column-gap: var(--s-6); }
+  .provas-indice li { break-inside: avoid; }
+}
+
+.provas-resolvidas {
+  margin-bottom: var(--s-6);
+  padding: var(--s-5);
+  border-radius: var(--radius);
+  background: var(--success-bg);
+}
+
+.provas-inst { margin-top: var(--s-7); }
+.provas-inst > h2 {
+  margin-bottom: var(--s-2);
+  font-size: clamp(1.25rem, 1.1rem + 0.7vw, 1.5rem);
+}
+
+.provas-inst__nota {
+  max-width: 78ch;
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+.provas {
+  margin: var(--s-4) 0 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: var(--surface);
+}
+
+.prova {
+  display: grid;
+  gap: var(--s-2) var(--s-6);
+  margin: 0;
+  padding: var(--s-4);
+}
+
+.prova + .prova { border-top: 1px solid var(--border); }
+.prova:target { background: var(--brand-50); }
+
+.prova h3 {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--s-2) var(--s-3);
+  margin: 0;
+  font-size: var(--fs-base);
+}
+
+.prova__meta,
+.prova__temas {
+  margin: var(--s-1) 0 0;
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+.prova__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--s-5);
+}
+
+.prova__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 var(--s-5);
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: var(--fs-sm);
+  font-weight: 600;
+}
+
+.prova__links li { margin: 0; }
+
+.prova__links a {
+  display: inline-block;
+  padding: var(--s-2) 0;
+}
+
+.prova__videos { margin-top: var(--s-3); }
+
+.provas-antigas { margin-top: var(--s-3); }
+
+.provas-antigas summary {
+  display: list-item;
+  padding: var(--s-2) 0;
+  color: var(--action);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.provas-antigas .provas { margin-top: var(--s-2); }
+
+@media (min-width: 760px) {
+  .prova {
+    grid-template-columns: minmax(0, 1fr) 15rem;
+    align-items: start;
+    padding: var(--s-4) var(--s-5);
+  }
+  .prova__links { flex-direction: column; margin-top: -0.25rem; }
+  .prova__links a { padding: var(--s-1) 0; }
+  .prova__videos { grid-column: 1 / -1; }
+}
+
+/* =========================================================
+   23. RESOLUÇÕES DE PROVAS (artigos do blog)
+   ========================================================= */
+.res-meta {
+  color: var(--muted);
+  font-size: var(--fs-sm);
+}
+
+.res-ficheiros {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--s-3);
+}
+
+.res-regra,
+.res-resposta,
+.res-atencao {
+  margin: var(--s-4) 0;
+  padding: var(--s-3) var(--s-4);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+}
+
+.res-regra { background: var(--surface); font-size: var(--fs-sm); }
+.res-resposta { border-color: var(--action); background: var(--action-50); }
+.res-atencao { border-color: transparent; background: var(--accent-bg); }
+
+/* fórmulas longas nas caixas: deslizam em vez de alargar a página */
+.res-regra,
+.res-resposta { overflow-x: auto; }
+
+.res-verif,
+.res-erro {
+  margin: var(--s-3) 0;
+  font-size: var(--fs-sm);
+}
+
+.res-verif strong:first-child { color: var(--success); }
+.res-erro strong:first-child { color: var(--error); }
+
+.res-regra > :last-child,
+.res-resposta > :last-child,
+.res-atencao > :last-child,
+.res-verif > :last-child,
+.res-erro > :last-child { margin-bottom: 0; }
+
+.res-fig {
+  margin: var(--s-4) 0;
+  padding: var(--s-3);
+  border-radius: var(--radius);
+  background: #fff;
+  text-align: center;
+}
+
+.res-fig img {
+  display: block;
+  margin-inline: auto;
+  max-width: 100%;
+  height: auto;
+}
+
+.res-nb { white-space: nowrap; }
+
+/* As setas dos vetores (KaTeX) são SVG dentro de caixas sem largura */
+.katex svg { max-width: none; }
+
+.res-video { margin: var(--s-5) 0; }
+.res-video > * + * { margin-top: var(--s-5); }

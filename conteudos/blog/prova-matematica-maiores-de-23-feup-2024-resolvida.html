@@ -1,0 +1,621 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <!-- Página gerada por blog/build.py a partir de blog/content/<slug>.html e artigos.json. Não editar à mão: edita blog/content/. -->
+  <title>Prova de Matemática M23 da FEUP 2024 resolvida</title>
+  <meta name="description" content="Resolução passo a passo da prova de Matemática para Maiores de 23 da FEUP (27 de maio de 2024): as 7 questões explicadas, com verificações e erros frequentes.">
+  <link rel="canonical" href="https://academiadematematica.pt/conteudos/blog/prova-matematica-maiores-de-23-feup-2024-resolvida.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Prova de Matemática M23 da FEUP 2024 resolvida">
+  <meta property="og:description" content="Resolução passo a passo da prova de Matemática para Maiores de 23 da FEUP (27 de maio de 2024): as 7 questões explicadas, com verificações e erros frequentes.">
+  <meta property="og:url" content="https://academiadematematica.pt/conteudos/blog/prova-matematica-maiores-de-23-feup-2024-resolvida.html">
+  <meta property="article:published_time" content="2026-12-23">
+  <meta property="article:modified_time" content="2026-12-23">
+
+  <!-- ====================================================
+       HEAD COMUM - páginas do site principal
+       (título, descrição, canonical e og:title/og:description/og:url/og:type
+        são definidos em cada página, antes deste bloco)
+  ===================================================== -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173966">
+
+  <!-- Verificação AdSense (meta tag em vez do script: não pesa no carregamento).
+       Quando a conta for aprovada, ver o README em CHANGELOG.md antes de ativar anúncios. -->
+  <meta name="google-adsense-account" content="ca-pub-2435759311788843">
+
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <!-- Open Graph / Twitter (comum) -->
+  <meta property="og:site_name" content="Academia de Matemática">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:image" content="https://academiadematematica.pt/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Academia de Matemática - explicações e cursos de Matemática online">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
+
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <script defer src="/assets/js/nav.js"></script>
+
+  <!-- Dados estruturados da organização -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "@id": "https://academiadematematica.pt/#organizacao",
+    "name": "Academia de Matemática",
+    "url": "https://academiadematematica.pt/",
+    "logo": "https://academiadematematica.pt/assets/img/SqrLogo.png",
+    "description": "Explicações e cursos de Matemática online para o ensino secundário, ensino superior e prova de acesso Maiores de 23.",
+    "email": "academiadematematicamo@gmail.com",
+    "telephone": "+351967816939",
+    "founder": {
+      "@type": "Person",
+      "name": "Miguel Oliveira",
+      "url": "https://bitwisemiguel.github.io/",
+      "sameAs": ["https://bitwisemiguel.github.io/"]
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guimarães",
+      "addressRegion": "Braga",
+      "addressCountry": "PT"
+    },
+    "areaServed": { "@type": "Country", "name": "Portugal" },
+    "sameAs": [
+      "https://www.youtube.com/@AcademiadeMatem%C3%A1tica-s3c"
+    ]
+  }
+  </script>
+
+
+  <!-- Banners promocionais das barras laterais (só em ecrãs largos) -->
+  <script defer src="/assets/data/ads-default.js"></script>
+  <script defer src="/assets/js/banners.js"></script>
+  <!-- Fórmulas matemáticas (KaTeX alojado no site, ver /assets/vendor/katex/VERSAO.txt) -->
+  <link rel="stylesheet" href="/assets/vendor/katex/katex.min.css">
+  <script defer src="/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="/assets/vendor/katex/auto-render.min.js" onload="renderMathInElement(document.querySelector('.prose'));"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Prova de Matemática M23 da FEUP 2024 resolvida",
+    "description": "Resolução passo a passo da prova de Matemática para Maiores de 23 da FEUP (27 de maio de 2024): as 7 questões explicadas, com verificações e erros frequentes.",
+    "url": "https://academiadematematica.pt/conteudos/blog/prova-matematica-maiores-de-23-feup-2024-resolvida.html",
+    "inLanguage": "pt-PT",
+    "image": "https://academiadematematica.pt/assets/img/og-image.png",
+    "datePublished": "2026-12-23",
+    "dateModified": "2026-12-23",
+    "author": {
+      "@type": "Person",
+      "name": "Miguel Oliveira",
+      "url": "https://bitwisemiguel.github.io/",
+      "sameAs": ["https://bitwisemiguel.github.io/"]
+    },
+    "publisher": { "@id": "https://academiadematematica.pt/#organizacao" },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://academiadematematica.pt/conteudos/blog/prova-matematica-maiores-de-23-feup-2024-resolvida.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://academiadematematica.pt/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://academiadematematica.pt/conteudos/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Prova de Matemática M23 da FEUP 2024 resolvida" }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+
+  <!-- =======================
+      CABEÇALHO + NAVEGAÇÃO
+      (o comportamento mobile/teclado está em /assets/js/nav.js;
+       sem JavaScript o menu fica sempre visível)
+  ======================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+
+      <a class="brand" href="/">
+        <picture>
+          <source srcset="/assets/img/logo-header.webp" type="image/webp">
+          <img src="/assets/img/logo-header.png" alt="Academia de Matemática - página inicial" width="155" height="56">
+        </picture>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#menu"></use></svg>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li><a href="/">Início</a></li>
+
+          <li class="has-sub">
+            <a href="/explicacoes/">Explicações</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-explicacoes">
+              <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"></use></svg>
+              <span class="sr-only">Mostrar submenu Explicações</span>
+            </button>
+            <ul id="sub-explicacoes" class="sub-menu">
+              <li><a href="/explicacoes/secundario.html">Ensino Secundário</a></li>
+              <li><a href="/explicacoes/universidade.html">Ensino Superior</a></li>
+              <li><a href="/explicacoes/maiores-de-23.html">Maiores de 23</a></li>
+              <li><a href="/explicacoes/precos.html">Preços</a></li>
+              <li><a href="/explicacoes/faq.html">Perguntas frequentes</a></li>
+            </ul>
+          </li>
+
+          <li class="has-sub">
+            <a href="/cursos/">Cursos</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-cursos">
+              <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"></use></svg>
+              <span class="sr-only">Mostrar submenu Cursos</span>
+            </button>
+            <ul id="sub-cursos" class="sub-menu">
+              <li><a href="/cursos/curso-m23/">Maiores de 23</a></li>
+              <li><a href="/cursos/exame-nacional-mat-a/">Exame Nacional de Matemática A</a></li>
+              <li><a href="/loja/calculo-i.html">Cálculo I (em vídeo)</a></li>
+            </ul>
+          </li>
+
+          <li class="has-sub">
+            <a href="/conteudos/">Conteúdos</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-conteudos">
+              <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"></use></svg>
+              <span class="sr-only">Mostrar submenu Conteúdos</span>
+            </button>
+            <ul id="sub-conteudos" class="sub-menu">
+              <li><a href="/conteudos/exercicios/">Fichas de exercícios</a></li>
+              <li><a href="/conteudos/videos/">Vídeos</a></li>
+              <li><a href="/conteudos/provas-m23/">Provas Maiores de 23</a></li>
+              <li><a href="/conteudos/blog/">Blog</a></li>
+              <li><a href="/ferramentas/diagnostico-m23/">Diagnóstico M23 (gratuito)</a></li>
+              <li><a href="/ferramentas/planeador-matematica-a/">Planeador de estudo Mat. A (gratuito)</a></li>
+            </ul>
+          </li>
+          <li><a href="/loja/">Loja</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
+          <li class="site-nav__cta"><a class="btn btn--primary btn--sm" href="/explicacoes/marcar.html">Marcar explicação</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <div class="page-layout">
+
+    <aside class="left" aria-label="Destaque">
+      <div class="ad-slot" id="ad-left"></div>
+    </aside>
+
+    <main id="conteudo" class="content">
+      <article class="prose">
+
+        <nav class="breadcrumb" aria-label="Localização">
+          <ol>
+            <li><a href="/">Início</a></li>
+            <li><a href="/conteudos/blog/">Blog</a></li>
+          </ol>
+        </nav>
+
+      <h1>Prova de Matemática M23 da FEUP 2024 resolvida</h1>
+
+      <p>Esta é a resolução passo a passo da prova de Matemática para Maiores de 23 da Faculdade de Engenharia da Universidade do Porto (FEUP), de 27 de maio de 2024. Está escrita para quem não estuda Matemática há anos: cada passo é justificado e as regras são recordadas quando aparecem. É uma resolução nossa, <strong>não é a correção oficial</strong>.</p>
+
+      <p>Tem o enunciado ao teu lado, porque aqui só resumimos o que é pedido. Se puderes, tenta primeiro sozinho e usa a resolução para corrigir.</p>
+
+      <p class="res-ficheiros"><a class="btn btn--primary" href="/assets/provas/feup-2024.pdf">Enunciado (PDF)</a> <a class="btn btn--secondary" href="/assets/provas/feup-2024-resolucao.pdf">Resolução (PDF)</a></p>
+      <!-- PROVA-VIDEO:feup-2024:INICIO --><!-- PROVA-VIDEO:feup-2024:FIM -->
+
+      <h2 id="dados">O que sai na prova</h2>
+      <p>A prova dura 2 horas, sem consulta e sem calculadora. São 7 questões, todas de resposta aberta, num total de 20 valores. O enunciado pede que separes as respostas às questões 1 a 4 das respostas às questões 5 a 7 e traz um <strong>formulário</strong> na última página, com limites notáveis, trigonometria, regras de derivação e complexos.</p>
+      <table><thead><tr><th scope="col">Questão</th><th scope="col">Valores</th></tr></thead><tbody><tr><td><a href="#questao-1">1. Sucessões: termos, monotonia, limitação, convergência</a></td><td>2</td></tr><tr><td><a href="#questao-2">2. Estudo de uma função racional: domínio, assíntotas, derivadas, gráfico</a></td><td>4,5</td></tr><tr><td><a href="#questao-3">3. Logaritmos: domínio, inequação e equação</a></td><td>2,5</td></tr><tr><td><a href="#questao-4">4. Função seno: equação, derivada e máximo</a></td><td>2</td></tr><tr><td><a href="#questao-5">5. Números complexos: forma exponencial, raízes, regiões do plano</a></td><td>3</td></tr><tr><td><a href="#questao-6">6. Geometria no espaço: planos paralelos e distância</a></td><td>3</td></tr><tr><td><a href="#questao-7">7. Combinatória e probabilidade</a></td><td>3</td></tr><tr><td><strong>Total</strong></td><td><strong>20</strong></td></tr></tbody></table>
+      <p class="res-meta">As cotações constam do enunciado, que não indica a cotação de cada alínea. A dificuldade indicada em cada questão é uma apreciação nossa.</p>
+      <p><strong>Símbolos que vão aparecer.</strong> \(\Leftrightarrow\) lê-se “é equivalente a”; \(\wedge\) lê-se “e”; \(\vee\) lê-se “ou”; \(\in\) lê-se “pertence a”; \(\cup\) junta dois conjuntos; \(\mathbb{R} \setminus \{1\}\) são todos os números reais exceto o 1. Em <span class="res-nb">\(]a, b]\),</span> o extremo \(a\) fica de fora e o \(b\) fica incluído.</p>
+
+      <h2 id="questao-1">Questão 1. Sucessões</h2>
+      <p class="res-meta">2 valores. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Tens a sucessão <span class="res-nb">\(a_n = \dfrac{(-1)^n}{n^2+1}\).</span> É pedido: (a) a expressão dos termos de ordem par e de ordem ímpar; (b) se é monótona; (c) se é verdade que todos os termos estão entre dois números fixos \(K\) e <span class="res-nb">\(M\);</span> (d) se é convergente.</p>
+
+      <h3 id="questao-1a">1a) Os termos \(a_{2p}\) e \(a_{2p-1}\)</h3>
+      <p><strong>A ideia.</strong> Uma sucessão é uma lista de números, e \(n\) é a posição na lista <span class="res-nb">(\(n = 1, 2, 3, \ldots\)).</span> Se \(p\) é um número natural, \(2p\) representa qualquer posição par e \(2p-1\) qualquer posição ímpar. Só tens de pôr <span class="res-nb">\(2p\),</span> ou <span class="res-nb">\(2p-1\),</span> no lugar de <span class="res-nb">\(n\).</span></p>
+      <div class="res-regra"><p><strong>Recorda.</strong> \((-1)\) elevado a um número par dá <span class="res-nb">\(1\);</span> elevado a um número ímpar dá <span class="res-nb">\(-1\).</span> Quadrado de um produto: <span class="res-nb">\((2p)^2 = 2^2 p^2 = 4p^2\).</span> Quadrado de uma diferença: <span class="res-nb">\((a-b)^2 = a^2 - 2ab + b^2\).</span></p></div>
+      <p><strong>Ordem par.</strong> Como \(2p\) é par, <span class="res-nb">\((-1)^{2p} = 1\):</span></p>
+      \[ a_{2p} = \frac{(-1)^{2p}}{(2p)^2 + 1} = \frac{1}{4p^2+1}. \]
+      <p><strong>Ordem ímpar.</strong> Como \(2p-1\) é ímpar, <span class="res-nb">\((-1)^{2p-1} = -1\).</span> No denominador, <span class="res-nb">\((2p-1)^2 = 4p^2 - 4p + 1\):</span></p>
+      \[ \begin{aligned} a_{2p-1} &amp;= \frac{(-1)^{2p-1}}{(2p-1)^2+1} \\[0.5em] &amp;= \frac{-1}{4p^2-4p+1+1} \\[0.5em] &amp;= -\frac{1}{4p^2-4p+2}. \end{aligned} \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(a_{2p} = \dfrac{1}{4p^2+1}\) e \(a_{2p-1} = -\dfrac{1}{4p^2-4p+2}\).</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Põe <span class="res-nb">\(p=1\).</span> A fórmula par dá \(a_2 = \frac{1}{5}\) e a ímpar dá <span class="res-nb">\(a_1 = -\frac{1}{2}\).</span> Na expressão original: \(a_2 = \frac{1}{4+1} = \frac{1}{5}\) e \(a_1 = \frac{-1}{1+1} = -\frac{1}{2}\). Coincide.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Escrever <span class="res-nb">\((2p)^2 = 2p^2\).</span> O quadrado aplica-se também ao 2.</p></div>
+
+      <h3 id="questao-1b">1b) Monotonia</h3>
+      <p><strong>A ideia.</strong> Uma sucessão é monótona se for sempre no mesmo sentido: ou nunca desce, ou nunca sobe. O fator \((-1)^n\) faz o sinal alternar, por isso deves suspeitar logo que não é monótona. Para o provar, bastam três termos seguidos em que ela sobe e depois desce.</p>
+      \[ \begin{aligned} a_1 &amp;= -\frac{1}{2}, \\[0.5em] a_2 &amp;= \frac{1}{5}, \\[0.5em] a_3 &amp;= \frac{(-1)^3}{3^2+1} \\[0.5em] &amp;= -\frac{1}{10}. \end{aligned} \]
+      <p>De \(a_1\) para \(a_2\) a sucessão <strong>sobe</strong> <span class="res-nb">(\(-\frac{1}{2} &lt; \frac{1}{5}\)),</span> logo não é decrescente. De \(a_2\) para \(a_3\) <strong>desce</strong> (\(\frac{1}{5} &gt; -\frac{1}{10}\)), logo não é crescente.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> a sucessão não é monótona, porque \(a_1 &lt; a_2\) e <span class="res-nb">\(a_2 &gt; a_3\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Os termos de ordem par são positivos e os de ordem ímpar são negativos. Uma lista que troca de sinal em todos os passos não pode ir sempre no mesmo sentido.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Comparar só dois termos. Com \(a_1 &lt; a_2\) apenas excluis que seja decrescente; falta excluir que seja crescente.</p></div>
+
+      <h3 id="questao-1c">1c) Valor lógico da proposição</h3>
+      <p><strong>A ideia.</strong> A proposição lê-se: “existem números reais \(K\) e \(M\) tais que, para todo o natural <span class="res-nb">\(n\),</span> <span class="res-nb">\(K \leq a_n \leq M\)”.</span> É a definição de <strong>sucessão limitada</strong>. Para mostrar que é verdadeira, basta apresentares um \(K\) e um \(M\) que sirvam.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Em frações positivas com o mesmo numerador, quanto maior é o denominador, menor é a fração. \(|a|\) é a distância de \(a\) a zero, e \(|a| \leq c\) significa \(-c \leq a \leq c\) (com <span class="res-nb">\(c \geq 0\)).</span></p></div>
+      <p>Sem o sinal, <span class="res-nb">\(|a_n| = \dfrac{1}{n^2+1}\).</span> Como <span class="res-nb">\(n \geq 1\),</span> temos \(n^2 \geq 1\) e, portanto, <span class="res-nb">\(n^2 + 1 \geq 2\).</span> Um denominador que é pelo menos 2 dá uma fração que é no máximo <span class="res-nb">\(\frac{1}{2}\):</span></p>
+      \[ \begin{aligned} |a_n| &amp;= \frac{1}{n^2+1} \leq \frac{1}{2} \\[0.5em] &amp;\text{ou seja} \quad -\frac{1}{2} \leq a_n \leq \frac{1}{2}, \\[0.5em] &amp;\text{para todo o } n \in \mathbb{N}. \end{aligned} \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> a proposição é <strong>verdadeira</strong>: basta tomar, por exemplo, \(K = -\dfrac{1}{2}\) e <span class="res-nb">\(M = \dfrac{1}{2}\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Os primeiros termos são \(-\frac{1}{2}, \ \frac{1}{5}, \ -\frac{1}{10}, \ \frac{1}{17}, \ldots\) Estão todos entre \(-\frac{1}{2}\) e \(\frac{1}{2}\) e aproximam-se de zero. Qualquer \(K\) menor e qualquer \(M\) maior também serviam: não há uma resposta única.</p></div>
+
+      <h3 id="questao-1d">1d) Convergência</h3>
+      <p><strong>A ideia.</strong> Uma sucessão converge se os termos se aproximam de um único número. Aqui o sinal alterna, mas o denominador cresce sem parar, o que “esmaga” os termos contra o zero. Prova-se com o teorema das sucessões enquadradas.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> <strong>Sucessões enquadradas</strong>: se \(u_n \leq a_n \leq v_n\) e se \(u_n\) e \(v_n\) tendem para o mesmo número <span class="res-nb">\(L\),</span> então \(a_n\) também tende para <span class="res-nb">\(L\).</span></p></div>
+      <p>Como \((-1)^n\) só pode valer \(-1\) ou <span class="res-nb">\(1\),</span> temos <span class="res-nb">\(-1 \leq (-1)^n \leq 1\).</span> Dividimos tudo por <span class="res-nb">\(n^2+1\),</span> que é positivo e por isso não altera o sentido das desigualdades:</p>
+      \[ -\frac{1}{n^2+1} \ \leq \ a_n \ \leq \ \frac{1}{n^2+1}. \]
+      <p>Quando <span class="res-nb">\(n \to +\infty\),</span> também <span class="res-nb">\(n^2+1 \to +\infty\);</span> e \(1\) a dividir por um número cada vez maior tende para <span class="res-nb">\(0\).</span> Então as duas sucessões dos extremos tendem para \(0\) e <span class="res-nb">\(a_n\),</span> que está entre elas, também.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> a sucessão é convergente e <span class="res-nb">\(\lim a_n = 0\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Pela alínea (a): \(a_{2p} = \frac{1}{4p^2+1} \to 0\) e \(a_{2p-1} = -\frac{1}{4p^2-4p+2} \to 0\). Pares e ímpares tendem para o mesmo valor, o que confirma o limite.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Concluir que “não é monótona, logo não converge”, ou que “é limitada, logo converge”. São ambas falsas. O teorema diz que monótona <em>e</em> limitada implica convergente; não diz nada quando falta uma das condições. Por exemplo, \((-1)^n\) é limitada e não converge.</p></div>
+
+      <h2 id="questao-2">Questão 2. Estudo de uma função racional</h2>
+      <p class="res-meta">4,5 valores. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Para <span class="res-nb">\(f(x) = \dfrac{x^2}{x-1}\):</span> (a) domínio e pontos em que o gráfico corta os eixos; (b) assíntotas; (c) se é par ou ímpar; (d) monotonia e extremos; (e) concavidade e pontos de inflexão; (f) esboço do gráfico. É a questão que mais vale na prova, e cada alínea prepara o gráfico final.</p>
+
+      <h3 id="questao-2a">2a) Domínio e interseções com os eixos</h3>
+      <p><strong>A ideia.</strong> O domínio é o conjunto dos valores de \(x\) para os quais a conta se pode fazer. Com um denominador, a única proibição é dividir por zero. Para as interseções: no eixo das abcissas <span class="res-nb">(\(Ox\))</span> é <span class="res-nb">\(y = 0\);</span> no eixo das ordenadas <span class="res-nb">(\(Oy\))</span> é <span class="res-nb">\(x = 0\).</span></p>
+      <p><strong>Domínio.</strong> \(x - 1 \neq 0 \Leftrightarrow x \neq 1\). Logo \(D_f = \mathbb{R} \setminus \{1\}\).</p>
+      <p><strong>Eixo das abcissas.</strong> Uma fração só é zero quando o numerador é zero e o denominador não é:</p>
+      \[ \begin{aligned} &amp;f(x) = 0 \\[0.5em] &amp;\Leftrightarrow x^2 = 0 \wedge x - 1 \neq 0 \\[0.5em] &amp;\Leftrightarrow x = 0. \end{aligned} \]
+      <p><strong>Eixo das ordenadas.</strong> \(f(0) = \dfrac{0^2}{0-1} = \dfrac{0}{-1} = 0\).</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(D_f = \mathbb{R} \setminus \{1\}\). O gráfico corta os dois eixos num único ponto, a origem <span class="res-nb">\((0, 0)\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Substitui \(x=0\) na expressão: dá <span class="res-nb">\(0\).</span> O ponto \((0,0)\) pertence aos dois eixos, por isso as duas respostas têm de concordar.</p></div>
+
+      <h3 id="questao-2b">2b) Assíntotas</h3>
+      <p><strong>A ideia.</strong> Uma assíntota é uma reta de que o gráfico se aproxima tanto quanto quisermos. As <strong>verticais</strong> procuram-se nos pontos que faltam no domínio; as <strong>horizontais</strong> e <strong>oblíquas</strong> procuram-se quando <span class="res-nb">\(x \to \pm\infty\).</span></p>
+      <p><strong>Vertical.</strong> O candidato é <span class="res-nb">\(x = 1\).</span> O numerador tende para <span class="res-nb">\(1^2 = 1\).</span> O denominador tende para <span class="res-nb">\(0\),</span> mas o sinal depende do lado. À esquerda de 1 (por exemplo, <span class="res-nb">\(0{,}9\)),</span> \(x - 1\) é negativo; à direita (por exemplo, <span class="res-nb">\(1{,}1\)),</span> é positivo:</p>
+      \[ \begin{aligned} \lim_{x\to 1^-} \frac{x^2}{x-1} &amp;= \frac{1}{0^-} \\[0.5em] &amp;= -\infty, \\[0.5em] \lim_{x\to 1^+} \frac{x^2}{x-1} &amp;= \frac{1}{0^+} \\[0.5em] &amp;= +\infty. \end{aligned} \]
+      <p>Logo \(x = 1\) é assíntota vertical. Não há outras, porque \(f\) é contínua em todo o seu domínio (é um quociente de polinómios).</p>
+      <p><strong>Horizontal.</strong> Existe se \(f(x)\) tender para um número quando <span class="res-nb">\(x \to \pm\infty\).</span> Dividimos o numerador e o denominador por <span class="res-nb">\(x\),</span> o que não altera a fração:</p>
+      \[ \begin{aligned} \lim_{x\to\pm\infty} \frac{x^2}{x-1} &amp;= \lim_{x\to\pm\infty} \frac{x}{1-\frac{1}{x}} \\[0.5em] &amp;= \pm\infty, \\[0.5em] &amp;\text{porque } \tfrac{1}{x} \to 0 \\[0.5em] &amp;\text{e o denominador} \\[0.5em] &amp;\text{tende para } 1. \end{aligned} \]
+      <p>O limite não é um número real, logo não há assíntotas horizontais.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> A assíntota oblíqua é uma reta <span class="res-nb">\(y = mx + b\),</span> com \(m = \lim\limits_{x\to\pm\infty} \dfrac{f(x)}{x}\) e \(b = \lim\limits_{x\to\pm\infty} \left[f(x) - mx\right]\). Os dois limites têm de ser números reais e <span class="res-nb">\(m \neq 0\).</span></p></div>
+      <p><strong>Oblíqua: declive <span class="res-nb">\(m\).</span></strong> Dividir por \(x\) é o mesmo que multiplicar o denominador por <span class="res-nb">\(x\):</span></p>
+      \[ \begin{aligned} m &amp;= \lim_{x\to\pm\infty} \frac{x^2}{x(x-1)} \\[0.5em] &amp;= \lim_{x\to\pm\infty} \frac{x}{x-1} \\[0.5em] &amp;= \lim_{x\to\pm\infty} \frac{1}{1-\frac{1}{x}} \\[0.5em] &amp;= 1. \end{aligned} \]
+      <p><strong>Oblíqua: ordenada na origem <span class="res-nb">\(b\).</span></strong> Reduzimos ao mesmo denominador, escrevendo <span class="res-nb">\(x = \frac{x(x-1)}{x-1}\):</span></p>
+      \[ \begin{aligned} f(x) - x &amp;= \frac{x^2}{x-1} - \frac{x(x-1)}{x-1} \\[0.5em] &amp;= \frac{x^2 - x^2 + x}{x-1} \\[0.5em] &amp;= \frac{x}{x-1}, \\[0.5em] b &amp;= \lim_{x\to\pm\infty} \frac{x}{x-1} \\[0.5em] &amp;= 1. \end{aligned} \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> assíntota vertical <span class="res-nb">\(x = 1\);</span> não há assíntotas horizontais; assíntota oblíqua <span class="res-nb">\(y = x + 1\),</span> em \(+\infty\) e em <span class="res-nb">\(-\infty\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Faz \(f(x) - (x+1) = \dfrac{x^2 - (x+1)(x-1)}{x-1} = \dfrac{x^2 - (x^2-1)}{x-1} = \dfrac{1}{x-1}\), que tende para <span class="res-nb">\(0\).</span> A distância à reta desaparece, como tem de ser.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Perder um sinal: <span class="res-nb">\(-x(x-1) = -x^2 + x\),</span> e não <span class="res-nb">\(-x^2 - x\).</span> Com esse erro, \(b\) fica errado.</p></div>
+
+      <h3 id="questao-2c">2c) Paridade</h3>
+      <p><strong>A ideia.</strong> Uma função é <strong>par</strong> se \(f(-x) = f(x)\) e <strong>ímpar</strong> se <span class="res-nb">\(f(-x) = -f(x)\),</span> para todo o \(x\) do domínio. Em ambos os casos, se \(x\) está no domínio, \(-x\) também tem de estar.</p>
+      <p>\(-1\) pertence ao domínio, mas o seu simétrico, <span class="res-nb">\(1\),</span> não pertence. O domínio não é simétrico em relação a zero, e isso basta para excluir as duas hipóteses. Podemos confirmar com valores:</p>
+      \[ \begin{aligned} f(2) &amp;= \frac{4}{2-1} \\[0.5em] &amp;= 4, \\[0.5em] f(-2) &amp;= \frac{(-2)^2}{-2-1} \\[0.5em] &amp;= \frac{4}{-3} \\[0.5em] &amp;= -\frac{4}{3}. \end{aligned} \]
+      <p>Como <span class="res-nb">\(f(-2) \neq f(2)\),</span> não é par. Como <span class="res-nb">\(f(-2) \neq -f(2) = -4\),</span> não é ímpar.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(f\) não é par nem ímpar.</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Uma função par tem o gráfico simétrico em relação a \(Oy\) e uma ímpar em relação à origem. Com uma única assíntota vertical, em <span class="res-nb">\(x = 1\),</span> nenhuma das simetrias é possível.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Pensar que uma função tem de ser par ou ímpar. A maioria não é nem uma coisa nem outra.</p></div>
+
+      <h3 id="questao-2d">2d) Monotonia e extremos</h3>
+      <p><strong>A ideia.</strong> A derivada dá o declive da reta tangente. Onde <span class="res-nb">\(f' &gt; 0\),</span> a função cresce; onde <span class="res-nb">\(f' &lt; 0\),</span> decresce. Se \(f'\) muda de sinal num ponto do domínio, há aí um máximo ou um mínimo local.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Derivada do quociente (está no formulário): \(\left(\dfrac{u}{v}\right)' = \dfrac{u'v - uv'}{v^2}\). E ainda \((x^2)' = 2x\) e <span class="res-nb">\((x-1)' = 1\).</span></p></div>
+      <p><strong>Derivada.</strong> Com \(u = x^2\) e <span class="res-nb">\(v = x-1\),</span> temos \(u' = 2x\) e <span class="res-nb">\(v' = 1\):</span></p>
+      \[ \begin{aligned} f'(x) &amp;= \frac{2x(x-1) - x^2 \cdot 1}{(x-1)^2} \\[0.5em] &amp;= \frac{2x^2 - 2x - x^2}{(x-1)^2} \\[0.5em] &amp;= \frac{x^2-2x}{(x-1)^2} \\[0.5em] &amp;= \frac{x(x-2)}{(x-1)^2}. \end{aligned} \]
+      <p>No último passo pusemos \(x\) em evidência, porque com um produto é fácil ver zeros e sinais.</p>
+      <p><strong>Zeros da derivada.</strong> \(f'(x) = 0 \Leftrightarrow x(x-2) = 0 \wedge x \neq 1 \Leftrightarrow x = 0 \vee x = 2\) (um produto é zero quando um dos fatores é zero).</p>
+      <p><strong>Sinal.</strong> O denominador \((x-1)^2\) é um quadrado, logo nunca é negativo. Só seria zero em <span class="res-nb">\(x = 1\),</span> que não pertence ao domínio. Por isso, é positivo em todo o domínio. O sinal de \(f'\) é o de <span class="res-nb">\(x(x-2)\):</span> uma parábola voltada para cima, negativa entre os zeros \(0\) e \(2\) e positiva fora deles.</p>
+      <table><thead><tr><th scope="col">\(x\)</th><th scope="col">\(]{-}\infty, 0[\)</th><th scope="col">\(0\)</th><th scope="col">\(]0, 1[\)</th><th scope="col">\(1\)</th><th scope="col">\(]1, 2[\)</th><th scope="col">\(2\)</th><th scope="col">\(]2, +\infty[\)</th></tr></thead><tbody><tr><td>\(f'(x)\)</td><td>\(+\)</td><td>\(0\)</td><td>\(-\)</td><td>não def.</td><td>\(-\)</td><td>\(0\)</td><td>\(+\)</td></tr><tr><td>\(f(x)\)</td><td>\(\nearrow\)</td><td>máx. \(0\)</td><td>\(\searrow\)</td><td>não def.</td><td>\(\searrow\)</td><td>mín. \(4\)</td><td>\(\nearrow\)</td></tr></tbody></table>
+      <p>Os valores dos extremos calculam-se na função, e não na derivada: \(f(0) = 0\) e <span class="res-nb">\(f(2) = \dfrac{2^2}{2-1} = 4\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(f\) é crescente em \(]{-}\infty, 0]\) e em <span class="res-nb">\([2, +\infty[\);</span> é decrescente em \([0, 1[\) e em <span class="res-nb">\(]1, 2]\).</span> Tem um máximo local igual a <span class="res-nb">\(0\),</span> em <span class="res-nb">\(x = 0\),</span> e um mínimo local igual a <span class="res-nb">\(4\),</span> em <span class="res-nb">\(x = 2\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Testa um valor de cada intervalo em <span class="res-nb">\(x(x-2)\):</span> em \(x=-1\) dá <span class="res-nb">\(3 &gt; 0\);</span> em \(x = \frac{1}{2}\) dá <span class="res-nb">\(-\frac{3}{4} &lt; 0\);</span> em \(x = 3\) dá <span class="res-nb">\(3 &gt; 0\).</span> O máximo local <span class="res-nb">(\(0\))</span> ser menor do que o mínimo local <span class="res-nb">(\(4\))</span> não é um erro: estão em ramos diferentes do gráfico.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Escrever “decrescente em <span class="res-nb">\([0,1[ \ \cup \ ]1,2]\)”.</span> É falso: <span class="res-nb">\(0 &lt; 2\),</span> mas <span class="res-nb">\(f(0) = 0 &lt; 4 = f(2)\).</span> Indica os dois intervalos em separado, com a palavra “e”.</p></div>
+
+      <h3 id="questao-2e">2e) Concavidade e pontos de inflexão</h3>
+      <p><strong>A ideia.</strong> Agora usamos a segunda derivada. Onde <span class="res-nb">\(f'' &gt; 0\),</span> a concavidade está voltada para cima; onde <span class="res-nb">\(f'' &lt; 0\),</span> está voltada para baixo. Um ponto de inflexão é um ponto <em>do gráfico</em> em que a concavidade muda.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Derivada da potência (está no formulário): <span class="res-nb">\((u^n)' = n\,u^{n-1}\,u'\).</span> Aqui, \(\left[(x-1)^2\right]' = 2(x-1)\cdot 1 = 2(x-1)\).</p></div>
+      <p>Derivamos \(f'(x) = \dfrac{x^2-2x}{(x-1)^2}\), com <span class="res-nb">\(u = x^2 - 2x\),</span> <span class="res-nb">\(u' = 2x - 2 = 2(x-1)\),</span> \(v = (x-1)^2\) e <span class="res-nb">\(v' = 2(x-1)\):</span></p>
+      \[ \begin{aligned} f''(x) &amp;= \frac{2(x-1)\,(x-1)^2 - (x^2-2x)\cdot 2(x-1)}{(x-1)^4}. \end{aligned} \]
+      <p>O fator \(2(x-1)\) aparece nas duas parcelas do numerador. Pomo-lo em evidência e simplificamos um fator \((x-1)\) com o denominador, o que é permitido porque <span class="res-nb">\(x \neq 1\):</span></p>
+      \[ \begin{aligned} f''(x) &amp;= \frac{2(x-1)\left[(x-1)^2 - (x^2-2x)\right]}{(x-1)^4} \\[0.5em] &amp;= \frac{2\left[x^2 - 2x + 1 - x^2 + 2x\right]}{(x-1)^3} \\[0.5em] &amp;= \frac{2}{(x-1)^3}. \end{aligned} \]
+      <p>O numerador é <span class="res-nb">\(2\),</span> logo \(f''\) nunca é zero. O sinal é o de <span class="res-nb">\((x-1)^3\),</span> que é o mesmo de <span class="res-nb">\(x-1\):</span></p>
+      <table><thead><tr><th scope="col">\(x\)</th><th scope="col">\(]{-}\infty, 1[\)</th><th scope="col">\(1\)</th><th scope="col">\(]1, +\infty[\)</th></tr></thead><tbody><tr><td>\(f''(x)\)</td><td>\(-\)</td><td>não def.</td><td>\(+\)</td></tr><tr><td>Concavidade de \(f\)</td><td>para baixo <span class="res-nb">(\(\cap\))</span></td><td>não def.</td><td>para cima <span class="res-nb">(\(\cup\))</span></td></tr></tbody></table>
+      <div class="res-resposta"><p><strong>Resposta:</strong> concavidade voltada para baixo em \(]{-}\infty, 1[\) e voltada para cima em <span class="res-nb">\(]1, +\infty[\).</span> Não há pontos de inflexão.</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Compara com a alínea (d). Em <span class="res-nb">\(x = 0\),</span> \(f''(0) = \frac{2}{-1} = -2 &lt; 0\), próprio de um máximo; em <span class="res-nb">\(x = 2\),</span> \(f''(2) = \frac{2}{1} = 2 &gt; 0\), próprio de um mínimo. Bate certo.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Dizer que há inflexão em \(x = 1\) porque a concavidade muda aí. Como <span class="res-nb">\(1 \notin D_f\),</span> não existe nenhum ponto do gráfico com essa abcissa.</p></div>
+
+      <h3 id="questao-2f">2f) Esboço do gráfico</h3>
+      <p><strong>A ideia.</strong> Não precisas de uma tabela de muitos pontos: junta as conclusões anteriores. Começa pelas assíntotas a tracejado, marca os pontos notáveis e só depois desenha as curvas.</p>
+      <ol><li>Traça as retas \(x = 1\) e \(y = x+1\) a tracejado.</li><li>Marca <span class="res-nb">\((0,0)\),</span> máximo local, e <span class="res-nb">\((2,4)\),</span> mínimo local.</li><li><strong>Ramo esquerdo:</strong> vem de junto da reta oblíqua, sobe até \((0,0)\) e desce para \(-\infty\) junto a <span class="res-nb">\(x = 1\),</span> sempre com a concavidade para baixo.</li><li><strong>Ramo direito:</strong> vem de \(+\infty\) junto a <span class="res-nb">\(x=1\),</span> desce até \((2,4)\) e sobe, encostando-se à reta oblíqua, sempre com a concavidade para cima.</li></ol>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Por ser <span class="res-nb">\(f(x) - (x+1) = \frac{1}{x-1}\),</span> o ramo esquerdo fica abaixo da reta oblíqua e o direito fica acima.</p></div>
+      <figure class="res-fig"><img src="/assets/img/provas/feup-2024-grafico-funcao-racional.svg" alt="Gráfico de f, com assíntota vertical x = 1 e assíntota oblíqua y = x + 1. O ramo esquerdo sobe até ao máximo local em (0, 0) e desce junto a x = 1; o ramo direito desce até ao mínimo local em (2, 4) e volta a subir." width="420" height="454" loading="lazy" decoding="async"></figure>
+
+      <h2 id="questao-3">Questão 3. Logaritmos</h2>
+      <p class="res-meta">2,5 valores. Dificuldade: média/alta.</p>
+      <p><strong>O que é pedido.</strong> Para \(g(x) = \ln\!\left(\dfrac{4}{x^2} - 1\right)\): (a) o domínio e os valores de \(x\) do domínio em que <span class="res-nb">\(g(x) \leq 0\);</span> (b) as soluções da equação <span class="res-nb">\(g(x) = \ln(2-x)\).</span></p>
+      <div class="res-regra"><p><strong>Recorda.</strong> \(\ln\) é o logaritmo de base <span class="res-nb">\(e\):</span> \(\ln a = b\) significa <span class="res-nb">\(e^b = a\).</span> Três factos resolvem esta questão: <strong>(1)</strong> só existe logaritmo de números <strong>positivos</strong>; <strong>(2)</strong> <span class="res-nb">\(\ln 1 = 0\),</span> porque <span class="res-nb">\(e^0 = 1\);</span> <strong>(3)</strong> o logaritmo de base \(e\) é crescente, por isso \(\ln a \leq \ln b \Leftrightarrow a \leq b\) e \(\ln a = \ln b \Leftrightarrow a = b\), com \(a\) e \(b\) positivos.</p></div>
+
+      <h3 id="questao-3a">3a) Domínio e condição \(g(x) \leq 0\)</h3>
+      <p><strong>A ideia.</strong> O domínio tem duas exigências: não dividir por zero e o argumento do logaritmo ser positivo. Para <span class="res-nb">\(g(x) \leq 0\),</span> escrevemos \(0\) como \(\ln 1\) e comparamos os argumentos.</p>
+      <p><strong>Domínio.</strong> Precisamos de \(x \neq 0\) e de <span class="res-nb">\(\dfrac{4}{x^2} - 1 &gt; 0\).</span> Passamos o \(-1\) para o outro membro e multiplicamos por <span class="res-nb">\(x^2\).</span> Como \(x^2 &gt; 0\) quando <span class="res-nb">\(x \neq 0\),</span> o sentido da desigualdade mantém-se:</p>
+      \[ \begin{aligned} &amp;\frac{4}{x^2} - 1 &gt; 0 \\[0.5em] &amp;\Leftrightarrow \frac{4}{x^2} &gt; 1 \\[0.5em] &amp;\Leftrightarrow 4 &gt; x^2 \\[0.5em] &amp;\Leftrightarrow -2 &lt; x &lt; 2. \end{aligned} \]
+      <p>O último passo lê-se assim: os números cujo quadrado é menor do que 4 são os que estão entre \(-2\) e <span class="res-nb">\(2\).</span> Retirando o zero:</p>
+      \[ D_g = \, ]{-}2, 0[ \ \cup \ ]0, 2[. \]
+      <p><strong>Condição <span class="res-nb">\(g(x) \leq 0\).</span></strong> Dentro do domínio,</p>
+      \[ \begin{aligned} &amp;g(x) \leq 0 \\[0.5em] &amp;\Leftrightarrow \ln\!\left(\frac{4}{x^2}-1\right) \leq \ln 1 \\[0.5em] &amp;\Leftrightarrow \frac{4}{x^2} - 1 \leq 1 \\[0.5em] &amp;\Leftrightarrow \frac{4}{x^2} \leq 2 \\[0.5em] &amp;\Leftrightarrow 4 \leq 2x^2 \\[0.5em] &amp;\Leftrightarrow x^2 \geq 2. \end{aligned} \]
+      <p>Os números cujo quadrado é pelo menos 2 são os que estão à esquerda de \(-\sqrt{2}\) ou à direita de <span class="res-nb">\(\sqrt{2}\),</span> incluindo estes: \(x \leq -\sqrt{2} \ \vee \ x \geq \sqrt{2}\).</p>
+      <p><strong>Cruzar com o domínio.</strong> Só contam os valores entre \(-2\) e <span class="res-nb">\(2\).</span> Como \(\sqrt{2} \approx 1{,}41\) é menor do que <span class="res-nb">\(2\),</span> sobra um pedaço de cada lado (a azul):</p>
+      <figure class="res-fig"><img src="/assets/img/provas/feup-2024-condicao-logaritmo.svg" alt="Reta real com o domínio entre −2 e 2, sem o zero. A azul, os dois intervalos da solução: de −2 (excluído) a −√2 (incluído) e de √2 (incluído) a 2 (excluído)." width="460" height="65" loading="lazy" decoding="async"></figure>
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(D_g = \, ]{-}2, 0[ \ \cup \ ]0, 2[\) e \(g(x) \leq 0\) para \(x \in \, \left]{-}2, -\sqrt{2}\right] \ \cup \ \left[\sqrt{2}, 2\right[\).</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Testa <span class="res-nb">\(x = 1\),</span> que não está na resposta: \(g(1) = \ln(4-1) = \ln 3 &gt; 0\), correto. No extremo <span class="res-nb">\(x = \sqrt{2}\):</span> \(g(\sqrt{2}) = \ln\left(\frac{4}{2}-1\right) = \ln 1 = 0\), correto, e por isso o extremo está incluído.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Responder só <span class="res-nb">\(x \geq \sqrt{2}\),</span> esquecendo os negativos, ou responder \(x^2 \geq 2\) sem cruzar com o domínio: \(x = 3\) cumpre <span class="res-nb">\(x^2 \geq 2\),</span> mas \(g(3)\) não existe.</p></div>
+
+      <h3 id="questao-3b">3b) Equação \(g(x) = \ln(2-x)\)</h3>
+      <p><strong>A ideia.</strong> Se dois logaritmos com a mesma base são iguais, os argumentos são iguais. Mas antes determinamos onde é que <em>os dois</em> logaritmos existem, porque é isso que permite rejeitar soluções falsas.</p>
+      <p><strong>Onde procurar.</strong> \(\ln(2-x)\) exige \(2 - x &gt; 0 \Leftrightarrow x &lt; 2\). Todos os valores de \(D_g\) já cumprem esta condição, por isso procuramos soluções em \(D = \, ]{-}2, 0[ \ \cup \ ]0, 2[\).</p>
+      <p><strong>Igualar os argumentos.</strong> No primeiro membro, reduzimos ao mesmo denominador e fatorizamos com a diferença de quadrados, <span class="res-nb">\(4 - x^2 = (2-x)(2+x)\):</span></p>
+      \[ \begin{aligned} &amp;\frac{4}{x^2} - 1 = 2 - x \\[0.5em] &amp;\Leftrightarrow \frac{4 - x^2}{x^2} = 2 - x \\[0.5em] &amp;\Leftrightarrow (2-x)(2+x) = x^2(2-x). \end{aligned} \]
+      <p><strong>Simplificar.</strong> Em \(D\) temos <span class="res-nb">\(x &lt; 2\),</span> logo \(2 - x \neq 0\) e podemos dividir os dois membros por <span class="res-nb">\(2-x\):</span></p>
+      \[ 2 + x = x^2 \Leftrightarrow x^2 - x - 2 = 0. \]
+      <div class="res-regra"><p><strong>Recorda.</strong> Fórmula resolvente de \(ax^2+bx+c = 0\) (não está no formulário da prova): \(x = \dfrac{-b \pm \sqrt{b^2-4ac}}{2a}\).</p></div>
+      \[ \begin{aligned} x &amp;= \frac{1 \pm \sqrt{(-1)^2 - 4 \cdot 1 \cdot (-2)}}{2} \\[0.5em] &amp;= \frac{1 \pm \sqrt{9}}{2} \\[0.5em] &amp;= \frac{1 \pm 3}{2} \\[0.5em] &amp;\Leftrightarrow x = 2 \ \vee \ x = -1. \end{aligned} \]
+      <p><strong>Rejeitar o que está fora do domínio.</strong> <span class="res-nb">\(2 \notin D\),</span> por isso é rejeitado. <span class="res-nb">\(-1 \in D\),</span> por isso é solução.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> <span class="res-nb">\(S = \{-1\}\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Substitui <span class="res-nb">\(x=-1\):</span> \(g(-1) = \ln\left(\frac{4}{1}-1\right) = \ln 3\) e <span class="res-nb">\(\ln(2-(-1)) = \ln 3\).</span> São iguais.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Dar também \(x = 2\) como solução. Com \(x=2\) ficaria <span class="res-nb">\(\ln 0\),</span> que não existe.</p></div>
+
+      <h2 id="questao-4">Questão 4. Função seno</h2>
+      <p class="res-meta">2 valores. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Para \(h(x) = \operatorname{sen}\!\left(\dfrac{\pi}{2}x\right)\): (a) o valor de \(\alpha\) em \(]{-}\pi, 0[\) tal que <span class="res-nb">\(h(2\alpha+1) = 1\);</span> (b) os zeros de \(h'\) em \(]0, \pi[\) e o valor máximo de \(h\) nesse intervalo. (O enunciado escreve “sin”; é o mesmo que “sen”.)</p>
+
+      <h3 id="questao-4a">4a) Valor de \(\alpha\)</h3>
+      <p><strong>A ideia.</strong> \(h(2\alpha+1)\) quer dizer: põe \(2\alpha+1\) no lugar de <span class="res-nb">\(x\).</span> Fica uma equação do tipo \(\operatorname{sen}(\text{ângulo}) = 1\). No fim, escolhemos a única solução que está no intervalo.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> No círculo trigonométrico, o seno só vale \(1\) no ponto mais alto, que corresponde a \(\frac{\pi}{2}\) mais voltas completas de <span class="res-nb">\(2\pi\):</span> \(\operatorname{sen}\theta = 1 \Leftrightarrow \theta = \frac{\pi}{2} + 2k\pi, \ k \in \mathbb{Z}\) <span class="res-nb">(\(k\)</span> é um número inteiro, positivo, negativo ou zero).</p></div>
+      <p><strong>Substituir.</strong> Aplicamos a propriedade distributiva dentro do seno:</p>
+      \[ \begin{aligned} h(2\alpha+1) &amp;= \operatorname{sen}\!\left(\frac{\pi}{2}(2\alpha+1)\right) \\[0.5em] &amp;= \operatorname{sen}\!\left(\pi\alpha + \frac{\pi}{2}\right). \end{aligned} \]
+      <p><strong>Resolver.</strong> Subtraímos \(\frac{\pi}{2}\) aos dois membros e depois dividimos por <span class="res-nb">\(\pi\):</span></p>
+      \[ \begin{aligned} &amp;\operatorname{sen}\!\left(\pi\alpha+\frac{\pi}{2}\right) = 1 \\[0.5em] &amp;\Leftrightarrow \pi\alpha + \frac{\pi}{2} = \frac{\pi}{2} + 2k\pi \\[0.5em] &amp;\Leftrightarrow \pi\alpha = 2k\pi \\[0.5em] &amp;\Leftrightarrow \alpha = 2k, \ k \in \mathbb{Z}. \end{aligned} \]
+      <p><strong>Escolher.</strong> As soluções são os inteiros pares: \(\ldots, -4, -2, 0, 2, \ldots\) Queremos <span class="res-nb">\(-\pi &lt; \alpha &lt; 0\),</span> com <span class="res-nb">\(-\pi \approx -3{,}14\).</span> O \(-4\) é demasiado pequeno e o \(0\) está excluído, porque o intervalo é aberto. Resta <span class="res-nb">\(-2\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> <span class="res-nb">\(\alpha = -2\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> \(2\alpha + 1 = -3\) e \(h(-3) = \operatorname{sen}\left(-\frac{3\pi}{2}\right)\). Somando uma volta, \(-\frac{3\pi}{2} + 2\pi = \frac{\pi}{2}\), e \(\operatorname{sen}\frac{\pi}{2} = 1\). Certo.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Procurar para \(\alpha\) um valor “com <span class="res-nb">\(\pi\)”.</span> Aqui o \(\pi\) já está dentro do seno e simplifica-se; \(\alpha\) é um número inteiro.</p></div>
+
+      <h3 id="questao-4b">4b) Zeros de \(h'\) e valor máximo de \(h\) em \(]0, \pi[\)</h3>
+      <p><strong>A ideia.</strong> Derivamos com a regra da função composta e igualamos a zero. Para o máximo, lembramos que o seno nunca passa de 1: se \(h\) chegar a 1 no intervalo, esse é o máximo.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Está no formulário: \((\operatorname{sen} u)' = u' \cos u\). Aqui <span class="res-nb">\(u = \frac{\pi}{2}x\),</span> logo <span class="res-nb">\(u' = \frac{\pi}{2}\).</span> O cosseno é zero no ponto mais alto e no mais baixo do círculo: \(\cos\theta = 0 \Leftrightarrow \theta = \frac{\pi}{2} + k\pi, \ k \in \mathbb{Z}\).</p></div>
+      <p><strong>Derivada e zeros.</strong></p>
+      \[ h'(x) = \frac{\pi}{2}\cos\!\left(\frac{\pi}{2}x\right). \]
+      <p>Como <span class="res-nb">\(\frac{\pi}{2} \neq 0\),</span> a derivada só é zero quando o cosseno é zero. Na última equivalência, multiplicamos por <span class="res-nb">\(\frac{2}{\pi}\):</span></p>
+      \[ \begin{aligned} &amp;h'(x) = 0 \\[0.5em] &amp;\Leftrightarrow \frac{\pi}{2}x = \frac{\pi}{2} + k\pi \\[0.5em] &amp;\Leftrightarrow x = 1 + 2k, \ k \in \mathbb{Z}. \end{aligned} \]
+      <p>São os números ímpares. Entre \(0\) e \(\pi \approx 3{,}14\) há dois: \(x = 1\) e <span class="res-nb">\(x = 3\).</span></p>
+      <p><strong>Valor máximo.</strong> Calculamos \(h\) nesses pontos:</p>
+      \[ \begin{aligned} h(1) &amp;= \operatorname{sen}\frac{\pi}{2} \\[0.5em] &amp;= 1, \\[0.5em] h(3) &amp;= \operatorname{sen}\frac{3\pi}{2} \\[0.5em] &amp;= -1. \end{aligned} \]
+      <p>O seno nunca é maior do que \(1\) e <span class="res-nb">\(h(1) = 1\),</span> com <span class="res-nb">\(1 \in \, ]0, \pi[\).</span> Logo o máximo é <span class="res-nb">\(1\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> os zeros de \(h'\) em \(]0, \pi[\) são \(x = 1\) e <span class="res-nb">\(x = 3\);</span> o valor máximo de \(h\) é <span class="res-nb">\(1\),</span> atingido em <span class="res-nb">\(x = 1\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> \(h'(1) = \frac{\pi}{2}\cos\frac{\pi}{2} = 0\) e \(h'(3) = \frac{\pi}{2}\cos\frac{3\pi}{2} = 0\). O ímpar seguinte, <span class="res-nb">\(5\),</span> já é maior do que <span class="res-nb">\(\pi\).</span></p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Esquecer <span class="res-nb">\(x = 3\).</span> Como \(\pi\) é um pouco maior do que <span class="res-nb">\(3\),</span> o \(3\) ainda pertence ao intervalo. Outro engano é confundir o <em>valor máximo</em> <span class="res-nb">(\(1\),</span> o valor de <span class="res-nb">\(h\))</span> com o <em>ponto onde ocorre</em> <span class="res-nb">(\(x = 1\)).</span> Aqui os números coincidem, mas são coisas diferentes.</p></div>
+
+      <h2 id="questao-5">Questão 5. Números complexos</h2>
+      <p class="res-meta">3 valores. Dificuldade: média/alta.</p>
+      <p><strong>O que é pedido.</strong> (a) escrever \(z = -81\) na forma exponencial e determinar as suas quatro raízes quartas; (b) desenhar no plano complexo o conjunto dos \(z\) tais que \(1 \leq \left|z + \frac{\sqrt{2}}{2} + i\frac{\sqrt{2}}{2}\right| \leq 2\) e <span class="res-nb">\(\operatorname{Re}(z) \geq 0\).</span></p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Um número complexo \(z = a + bi\) representa-se no plano pelo ponto <span class="res-nb">\((a, b)\).</span> A parte real \(a = \operatorname{Re}(z)\) lê-se na horizontal; a parte imaginária <span class="res-nb">\(b = \operatorname{Im}(z)\),</span> na vertical. A <strong>forma exponencial</strong> é <span class="res-nb">\(z = \rho\,e^{i\theta}\),</span> em que \(\rho = |z|\) é a distância à origem e \(\theta\) é o ângulo com o semieixo real positivo. O formulário da prova escreve “\(\rho \operatorname{cis} \theta\)”, que significa o mesmo: \(\rho\,e^{i\theta} = \rho(\cos\theta + i\operatorname{sen}\theta)\).</p></div>
+
+      <h3 id="questao-5a">5a) Forma exponencial de \(-81\) e raízes quartas</h3>
+      <p><strong>A ideia.</strong> Localiza \(-81\) no plano: está no semieixo real negativo, a 81 unidades da origem. As raízes quartas são os números \(w\) tais que <span class="res-nb">\(w^4 = -81\).</span> São quatro e ficam igualmente espaçadas numa circunferência.</p>
+      <p><strong>Forma exponencial.</strong> O módulo é <span class="res-nb">\(\rho = 81\).</span> Para ir do semieixo real positivo ao negativo roda-se meia volta, logo <span class="res-nb">\(\theta = \pi\):</span></p>
+      \[ -81 = 81\,e^{i\pi}. \]
+      <div class="res-regra"><p><strong>Recorda.</strong> Raízes de índice \(n\) (está no formulário, com cis): \(\sqrt[n]{\rho\,e^{i\theta}} = \sqrt[n]{\rho}\ e^{i\frac{\theta+2k\pi}{n}}\), com <span class="res-nb">\(k \in \{0, 1, \ldots, n-1\}\).</span></p></div>
+      <p><strong>Raízes quartas.</strong> Com <span class="res-nb">\(n = 4\),</span> o módulo de todas é <span class="res-nb">\(\sqrt[4]{81} = 3\),</span> porque <span class="res-nb">\(3^4 = 81\).</span> Os ângulos são <span class="res-nb">\(\frac{\pi + 2k\pi}{4}\):</span></p>
+      \[ \begin{aligned} k=0:\quad w_0 &amp;= 3\,e^{i\frac{\pi}{4}} = \tfrac{3\sqrt{2}}{2} + \tfrac{3\sqrt{2}}{2}i\\[0.4em] k=1:\quad w_1 &amp;= 3\,e^{i\frac{3\pi}{4}} = -\tfrac{3\sqrt{2}}{2} + \tfrac{3\sqrt{2}}{2}i\\[0.4em] k=2:\quad w_2 &amp;= 3\,e^{i\frac{5\pi}{4}} = -\tfrac{3\sqrt{2}}{2} - \tfrac{3\sqrt{2}}{2}i\\[0.4em] k=3:\quad w_3 &amp;= 3\,e^{i\frac{7\pi}{4}} = \tfrac{3\sqrt{2}}{2} - \tfrac{3\sqrt{2}}{2}i \end{aligned} \]
+      <p>A forma \(a+bi\) não é pedida, mas ajuda a localizar as raízes. Vem de \(\cos\frac{\pi}{4} = \operatorname{sen}\frac{\pi}{4} = \frac{\sqrt{2}}{2}\) (na tabela do formulário), com os sinais de cada quadrante.</p>
+      <figure class="res-fig"><img src="/assets/img/provas/feup-2024-raizes-quartas.svg" alt="As quatro raízes quartas de −81 numa circunferência de raio 3, nos ângulos π/4, 3π/4, 5π/4 e 7π/4: são os vértices de um quadrado." width="300" height="290" loading="lazy" decoding="async"></figure>
+      <div class="res-resposta"><p><strong>Resposta:</strong> <span class="res-nb">\(z = 81\,e^{i\pi}\);</span> raízes quartas: \(3\,e^{i\frac{\pi}{4}}, \quad 3\,e^{i\frac{3\pi}{4}}, \quad 3\,e^{i\frac{5\pi}{4}}, \quad 3\,e^{i\frac{7\pi}{4}}\).</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Eleva uma raiz à quarta: \(\left(3\,e^{i\frac{\pi}{4}}\right)^4 = 3^4\,e^{i\pi} = -81\). Confirma também que os ângulos aumentam sempre \(\frac{2\pi}{4} = \frac{\pi}{2}\): as raízes são os vértices de um quadrado.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Escrever <span class="res-nb">\(z = -81\,e^{i0}\).</span> O módulo é uma distância e nunca é negativo; o sinal “menos” está no ângulo <span class="res-nb">\(\pi\).</span> Outro erro é dar uma só raiz: são sempre tantas quanto o índice.</p></div>
+
+      <h3 id="questao-5b">5b) Representação do conjunto</h3>
+      <p><strong>A ideia.</strong> \(|z - z_0|\) é a distância entre \(z\) e o ponto fixo <span class="res-nb">\(z_0\).</span> Então a primeira condição diz que a distância de \(z\) a um certo centro está entre 1 e 2: é uma coroa circular (um “anel”). A segunda corta o anel e deixa só a parte da direita.</p>
+      <p><strong>Centro.</strong> Para ler a distância, precisamos da forma <span class="res-nb">\(z - z_0\).</span> Colocamos um sinal menos em evidência:</p>
+      \[ z + \frac{\sqrt{2}}{2} + i\frac{\sqrt{2}}{2} = z - \left(-\frac{\sqrt{2}}{2} - i\frac{\sqrt{2}}{2}\right). \]
+      <p>O centro é o ponto \(C = \left(-\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2}\right)\), no 3.º quadrante, aproximadamente <span class="res-nb">\((-0{,}71;\ -0{,}71)\).</span></p>
+      <p><strong>Anel.</strong> \(1 \leq |z - z_0| \leq 2\) são os pontos entre as circunferências de centro \(C\) e raios \(1\) e <span class="res-nb">\(2\).</span> As duas circunferências estão incluídas, porque os sinais são <span class="res-nb">\(\leq\).</span></p>
+      <p><strong>Corte.</strong> \(\operatorname{Re}(z) \geq 0\) são os pontos à direita do eixo imaginário, incluindo o próprio eixo.</p>
+      <p><strong>Onde as circunferências cortam o eixo imaginário.</strong> Isto permite desenhar com rigor. Um ponto do eixo é <span class="res-nb">\((0, y)\),</span> e o quadrado da sua distância a \(C\) é \(\left(\frac{\sqrt{2}}{2}\right)^2 + \left(y + \frac{\sqrt{2}}{2}\right)^2\), com \(\left(\frac{\sqrt{2}}{2}\right)^2 = \frac{2}{4} = \frac{1}{2}\).</p>
+      <p>• Raio <span class="res-nb">\(1\):</span> \(\frac{1}{2} + \left(y+\frac{\sqrt{2}}{2}\right)^2 = 1 \Leftrightarrow \left(y+\frac{\sqrt{2}}{2}\right)^2 = \frac{1}{2} \Leftrightarrow y + \frac{\sqrt{2}}{2} = \pm\frac{\sqrt{2}}{2} \Leftrightarrow y = 0 \ \vee \ y = -\sqrt{2}\).</p>
+      <p>• Raio <span class="res-nb">\(2\):</span> \(\frac{1}{2} + \left(y+\frac{\sqrt{2}}{2}\right)^2 = 4 \Leftrightarrow \left(y+\frac{\sqrt{2}}{2}\right)^2 = \frac{7}{2} \Leftrightarrow y = -\frac{\sqrt{2}}{2} \pm \frac{\sqrt{14}}{2}\), porque \(\sqrt{\frac{7}{2}} = \sqrt{\frac{14}{4}} = \frac{\sqrt{14}}{2}\). São aproximadamente \(1{,}16\) e <span class="res-nb">\(-2{,}58\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> o conjunto é a região a azul. É a parte da coroa circular de centro \(C\left(-\frac{\sqrt{2}}{2}, -\frac{\sqrt{2}}{2}\right)\) e raios \(1\) e \(2\) situada no semiplano <span class="res-nb">\(\operatorname{Re}(z) \geq 0\).</span></p>
+      <p>A fronteira está toda incluída: os dois arcos e os dois segmentos do eixo imaginário. Repara que a circunferência menor passa na origem.</p>
+      <figure class="res-fig"><img src="/assets/img/provas/feup-2024-coroa-circular.svg" alt="Região pedida: a parte da coroa circular de centro C, com raios 1 e 2, que fica à direita do eixo imaginário, incluindo a fronteira." width="360" height="351" loading="lazy" decoding="async"></figure></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Testa dois pontos. <span class="res-nb">\(z = 0\):</span> a distância a \(C\) é \(\sqrt{\frac{1}{2}+\frac{1}{2}} = 1\), logo pertence, mesmo na fronteira. <span class="res-nb">\(z = 1\):</span> a distância é \(\sqrt{(1{,}71)^2 + (0{,}71)^2} \approx 1{,}85\), entre 1 e 2, logo também pertence. No desenho, ambos estão na região.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Pôr o centro em \(\left(\frac{\sqrt{2}}{2}, \frac{\sqrt{2}}{2}\right)\). Se está <span class="res-nb">\(z\,+\),</span> o centro tem os sinais trocados.</p></div>
+
+      <h2 id="questao-6">Questão 6. Planos no espaço</h2>
+      <p class="res-meta">3 valores. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> São dados os planos \(\Pi_1\colon x + 2y - z = 2\) e <span class="res-nb">\(\Pi_2\colon 3x + 6y - 3z = 12\).</span> É pedido: (a) mostrar que são paralelos; (b) partindo de <span class="res-nb">\(P_1(0, 1, 0)\),</span> que está em <span class="res-nb">\(\Pi_1\),</span> encontrar o ponto \(P_2(a,b,c)\) de \(\Pi_2\) tal que o vetor \(\overrightarrow{P_1P_2}\) é perpendicular aos planos; (c) a distância entre os planos.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> No plano <span class="res-nb">\(ax + by + cz = d\),</span> os coeficientes formam um <strong>vetor normal</strong>, <span class="res-nb">\(\vec{n} = (a, b, c)\),</span> que é perpendicular ao plano. Dois vetores são <strong>colineares</strong> (têm a mesma direção) se um é o outro multiplicado por um número.</p></div>
+
+      <h3 id="questao-6a">6a) Os planos são paralelos</h3>
+      <p><strong>A ideia.</strong> Dois planos são paralelos quando têm vetores normais com a mesma direção. Lemos os vetores nas equações e comparamos.</p>
+      \[ \begin{aligned} \vec{n_1} &amp;= (1, 2, -1), \\[0.5em] \vec{n_2} &amp;= (3, 6, -3) \\[0.5em] &amp;= 3\,(1, 2, -1) \\[0.5em] &amp;= 3\,\vec{n_1}. \end{aligned} \]
+      <p>Como <span class="res-nb">\(\vec{n_2} = 3\,\vec{n_1}\),</span> os vetores normais são colineares e os planos são paralelos. Falta ver que não são o mesmo plano. Dividindo por 3 a equação de <span class="res-nb">\(\Pi_2\):</span></p>
+      \[ 3x + 6y - 3z = 12 \Leftrightarrow x + 2y - z = 4. \]
+      <p>Os primeiros membros são agora iguais, mas <span class="res-nb">\(2 \neq 4\).</span> Nenhum ponto pode cumprir as duas equações, logo os planos não têm pontos em comum.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> <span class="res-nb">\(\vec{n_2} = 3\,\vec{n_1}\),</span> logo os planos são paralelos; como <span class="res-nb">\(2 \neq 4\),</span> são estritamente paralelos (não coincidem).</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Compara os quocientes dos coeficientes: \(\frac{3}{1} = \frac{6}{2} = \frac{-3}{-1} = 3\), todos iguais, mas \(\frac{12}{2} = 6\) é diferente. Iguais nos três primeiros: paralelos. Diferente no último: não coincidentes.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Não simplificar a equação e comparar logo \(2\) com <span class="res-nb">\(12\).</span> A conclusão aqui era a mesma, mas o método falha: \(x+2y-z=2\) e \(3x+6y-3z=6\) são o mesmo plano, apesar de <span class="res-nb">\(2 \neq 6\).</span></p></div>
+
+      <h3 id="questao-6b">6b) O ponto \(P_2\)</h3>
+      <p><strong>A ideia.</strong> Se \(\overrightarrow{P_1P_2}\) é perpendicular aos planos, tem a direção do vetor normal. Então é um múltiplo de <span class="res-nb">\(\vec{n_1}\):</span> \(\overrightarrow{P_1P_2} = k\,(1, 2, -1)\). Falta encontrar o \(k\) que faz \(P_2\) ficar em <span class="res-nb">\(\Pi_2\).</span></p>
+      <p><strong>Escrever \(P_2\) com uma só incógnita.</strong> Somamos o vetor às coordenadas de <span class="res-nb">\(P_1\):</span></p>
+      \[ \begin{aligned} P_2 &amp;= P_1 + k\,\vec{n_1} \\[0.5em] &amp;= (0, 1, 0) + (k, 2k, -k) \\[0.5em] &amp;= (k,\ 1+2k,\ -k). \end{aligned} \]
+      <p><strong>Obrigar \(P_2\) a pertencer a <span class="res-nb">\(\Pi_2\).</span></strong> Substituímos na equação \(x + 2y - z = 4\) (a de \(\Pi_2\) simplificada):</p>
+      \[ \begin{aligned} &amp;k + 2(1+2k) - (-k) = 4 \\[0.5em] &amp;\Leftrightarrow k + 2 + 4k + k = 4 \\[0.5em] &amp;\Leftrightarrow 6k = 2 \\[0.5em] &amp;\Leftrightarrow k = \frac{1}{3}. \end{aligned} \]
+      <p><strong>Coordenadas.</strong> <span class="res-nb">\(a = \frac{1}{3}\);</span> \(b = 1 + 2\cdot\frac{1}{3} = \frac{3}{3} + \frac{2}{3} = \frac{5}{3}\); <span class="res-nb">\(c = -\frac{1}{3}\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(P_2 = \left(\dfrac{1}{3},\ \dfrac{5}{3},\ -\dfrac{1}{3}\right)\).</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Na equação original de <span class="res-nb">\(\Pi_2\):</span> \(3\cdot\frac{1}{3} + 6\cdot\frac{5}{3} - 3\cdot\left(-\frac{1}{3}\right) = 1 + 10 + 1 = 12\). Certo.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Trocar o sinal em <span class="res-nb">\(-z\):</span> como <span class="res-nb">\(z = -k\),</span> fica <span class="res-nb">\(-(-k) = +k\).</span></p></div>
+
+      <h3 id="questao-6c">6c) Distância entre os planos</h3>
+      <p><strong>A ideia.</strong> A distância entre planos paralelos mede-se na perpendicular, porque é esse o caminho mais curto. Ora, \(\overrightarrow{P_1P_2}\) é perpendicular e vai de um plano ao outro. A distância é o comprimento desse vetor, que já temos.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> O comprimento (norma) de \(\vec{u} = (u_1, u_2, u_3)\) é \(\|\vec{u}\| = \sqrt{u_1^2 + u_2^2 + u_3^2}\).</p></div>
+      \[ \begin{aligned} \overrightarrow{P_1P_2} &amp;= P_2 - P_1 \\[0.5em] &amp;= \left(\frac{1}{3} - 0,\ \frac{5}{3} - 1,\ -\frac{1}{3} - 0\right) \\[0.5em] &amp;= \left(\frac{1}{3},\ \frac{2}{3},\ -\frac{1}{3}\right), \end{aligned} \]
+      \[ \begin{aligned} \left\|\overrightarrow{P_1P_2}\right\| &amp;= \sqrt{\frac{1}{9} + \frac{4}{9} + \frac{1}{9}} \\[0.5em] &amp;= \sqrt{\frac{6}{9}} \\[0.5em] &amp;= \frac{\sqrt{6}}{\sqrt{9}} \\[0.5em] &amp;= \frac{\sqrt{6}}{3}. \end{aligned} \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> a distância entre os planos é <span class="res-nb">\(\dfrac{\sqrt{6}}{3}\).</span> Sem calculadora, deixa o valor exato.</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Usa a fórmula da distância entre \(x+2y-z = 2\) e <span class="res-nb">\(x+2y-z = 4\):</span> \(\dfrac{|4-2|}{\|\vec{n_1}\|} = \dfrac{2}{\sqrt{1^2+2^2+(-1)^2}} = \dfrac{2}{\sqrt{6}} = \dfrac{2\sqrt{6}}{6} = \dfrac{\sqrt{6}}{3}\). Coincide.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Usar essa fórmula com \(2\) e <span class="res-nb">\(12\).</span> Só funciona depois de os primeiros membros das duas equações estarem iguais.</p></div>
+
+      <h2 id="questao-7">Questão 7. Combinatória e probabilidade</h2>
+      <p class="res-meta">3 valores. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Oito amigos ocupam duas mesas de 4 pessoas. É pedido: (a) de quantas formas o podem fazer; (b) de quantas formas, se o João e o António não puderem ficar na mesma mesa; (c) a probabilidade de os dois ficarem na mesma mesa, se todos forem sentados ao acaso.</p>
+      <div class="res-atencao"><p><strong>Atenção: o enunciado admite mais do que uma leitura.</strong> Não diz se conta só <em>quem fica em cada mesa</em> ou também <em>a cadeira</em> de cada um. Aqui contamos <strong>quem fica em cada mesa</strong>, com as duas mesas distintas (mesa 1 e mesa 2). Na prova, escreve a interpretação que usas antes de começares a contar. No fim da questão mostramos o que muda com as outras leituras; a alínea (c) dá o mesmo em todas.</p></div>
+      <div class="res-regra"><p><strong>Recorda.</strong> O número de maneiras de escolher \(p\) elementos de um grupo de <span class="res-nb">\(n\),</span> <strong>sem interessar a ordem</strong>, é \({}^nC_p = \dfrac{n!}{p!\,(n-p)!}\), em que \(n! = n \times (n-1) \times \cdots \times 2 \times 1\). Esta fórmula não está no formulário da prova.</p></div>
+
+      <h3 id="questao-7a">7a) Total de distribuições</h3>
+      <p><strong>A ideia.</strong> Basta escolher as 4 pessoas da mesa 1: as outras 4 vão obrigatoriamente para a mesa 2. A ordem por que as escolhes não interessa, por isso usam-se combinações.</p>
+      <p>Escrevemos \(8! = 8 \times 7 \times 6 \times 5 \times 4!\) para simplificar o <span class="res-nb">\(4!\):</span></p>
+      \[ \begin{aligned} {}^8C_4 &amp;= \frac{8!}{4!\,4!} \\[0.5em] &amp;= \frac{8 \times 7 \times 6 \times 5 \times 4!}{4! \times 4!} \\[0.5em] &amp;= \frac{8 \times 7 \times 6 \times 5}{4 \times 3 \times 2 \times 1} \\[0.5em] &amp;= \frac{1680}{24} \\[0.5em] &amp;= 70. \end{aligned} \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> há \(70\) formas de distribuir os 8 amigos pelas duas mesas.</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Na linha 8 do triângulo de Pascal, \(1, 8, 28, 56, 70, 56, 28, 8, 1\), o valor central é <span class="res-nb">\(70\).</span></p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Multiplicar <span class="res-nb">\({}^8C_4 \times {}^8C_4\).</span> Depois de escolhidas 4 pessoas, já só restam 4 para a outra mesa: \({}^8C_4 \times {}^4C_4 = 70 \times 1\).</p></div>
+
+      <h3 id="questao-7b">7b) João e António em mesas diferentes</h3>
+      <p><strong>A ideia.</strong> Sentamos primeiro quem tem a restrição e só depois os restantes. Quando uma escolha se faz por etapas, multiplicam-se as possibilidades de cada etapa.</p>
+      <p><strong>Etapa 1: o João.</strong> Pode ficar na mesa 1 ou na mesa 2: \(2\) possibilidades.</p>
+      <p><strong>Etapa 2: o António.</strong> Tem de ir para a outra mesa: \(1\) possibilidade.</p>
+      <p><strong>Etapa 3: os outros 6.</strong> A mesa do João precisa de mais 3 pessoas, escolhidas entre 6. As 3 que sobram juntam-se ao António:</p>
+      \[ {}^6C_3 = \frac{6!}{3!\,3!} = \frac{6 \times 5 \times 4}{3 \times 2 \times 1} = \frac{120}{6} = 20. \]
+      <p><strong>Total.</strong> <span class="res-nb">\(2 \times 1 \times 20 = 40\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> há \(40\) maneiras.</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Conta os casos contrários (os dois juntos): escolhe-se a mesa dos dois <span class="res-nb">(\(2\))</span> e mais 2 pessoas entre 6 (\({}^6C_2 = \frac{6 \times 5}{2} = 15\)), o que dá <span class="res-nb">\(30\).</span> E <span class="res-nb">\(40 + 30 = 70\),</span> o total da alínea (a).</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Esquecer o fator \(2\) e responder <span class="res-nb">\(20\).</span> Se na alínea (a) contaste as mesas como distintas, tens de fazer o mesmo aqui.</p></div>
+
+      <h3 id="questao-7c">7c) Probabilidade de ficarem na mesma mesa</h3>
+      <p><strong>A ideia.</strong> Como as pessoas são sentadas ao acaso, todas as distribuições são igualmente prováveis e podemos usar a regra de Laplace. “Ficar na mesma mesa” é o contrário da alínea (b).</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> <strong>Regra de Laplace</strong>: probabilidade \(= \dfrac{\text{casos favoráveis}}{\text{casos possíveis}}\), se todos os casos forem igualmente prováveis. <strong>Acontecimento contrário</strong>: <span class="res-nb">\(P(\overline{A}) = 1 - P(A)\).</span></p></div>
+      <p>Casos possíveis: <span class="res-nb">\(70\).</span> Casos em que ficam separados: <span class="res-nb">\(40\).</span> Então ficam juntos em \(70 - 40 = 30\) casos:</p>
+      \[ P(\text{mesma mesa}) = \frac{30}{70} = \frac{3}{7}. \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> a probabilidade é \(\dfrac{3}{7}\) (cerca de <span class="res-nb">\(43\,\%\)).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Senta primeiro o João. Sobram 7 lugares para o António, todos igualmente prováveis, e só 3 são na mesa do João: <span class="res-nb">\(\frac{3}{7}\).</span> É o mesmo resultado, sem combinações.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Responder <span class="res-nb">\(\frac{1}{2}\),</span> por haver duas mesas. Depois de o João se sentar, a mesa dele tem 3 lugares livres e a outra tem 4, por isso é um pouco mais provável ficarem separados.</p></div>
+      <h3 id="outras-leituras">E se a leitura do enunciado for outra?</h3>
+      <table><thead><tr><th scope="col">O que se conta</th><th scope="col">(a)</th><th scope="col">(b)</th><th scope="col">(c)</th></tr></thead><tbody><tr><td><strong>Quem fica em cada mesa</strong> (leitura usada)</td><td>\(70\)</td><td>\(40\)</td><td>\(\frac{3}{7}\)</td></tr><tr><td>Também a cadeira de cada pessoa, com 8 lugares distintos</td><td>\(8! = 40\,320\)</td><td>\(8 \times 4 \times 6! = 23\,040\)</td><td>\(\frac{3}{7}\)</td></tr><tr><td>Só os grupos, sem distinguir as mesas</td><td>\(70 : 2 = 35\)</td><td>\(40 : 2 = 20\)</td><td>\(\frac{3}{7}\)</td></tr></tbody></table>
+      <p>Na segunda linha, em (b): o João tem 8 cadeiras à escolha, o António tem as 4 da outra mesa e os restantes 6 ocupam os 6 lugares que sobram de \(6! = 720\) maneiras. A probabilidade não muda porque numerador e denominador são multiplicados, ou divididos, pelo mesmo número.</p>
+
+      <h2 id="continuar">Como continuar a partir daqui</h2>
+      <p>Conta as alíneas que conseguiste fazer sem olhar para a resolução e escreve os temas em que falhaste. É por esses que deves começar, e não por outra prova completa.</p>
+      <ul>
+      <li>Se falhaste nas bases (frações, potências, equações), faz o <a href="/ferramentas/diagnostico-m23/">diagnóstico gratuito M23</a>: mostra, por matéria, o que precisas de recuperar.</li>
+      <li>Se já dominas os temas, vê também as resoluções das provas da <a href="/conteudos/blog/prova-matematica-maiores-de-23-fcup-2024-resolvida.html">FCUP 2024</a> e da <a href="/conteudos/blog/prova-matematica-maiores-de-23-nova-sbe-2025-resolvida.html">Nova SBE 2025</a>, ou treina com outras <a href="/conteudos/provas-m23/">provas de Matemática para Maiores de 23</a>. As da FEUP vão de 2011 a 2024.</li>
+      <li>Se queres estudar com materiais ou com acompanhamento, vê o <a href="/loja/manual-m23.html">Manual M23</a>, o <a href="/loja/caderno-exercicios-m23.html">Caderno de Exercícios M23</a> e o <a href="/cursos/curso-m23/">curso de preparação M23</a>.</li>
+      </ul>
+      <p>O programa e o formato podem mudar de um ano para o outro. Antes de te inscreveres, confirma o edital da FEUP desse ano.</p>
+
+
+        <div class="note">
+          <p><strong>Sobre o autor.</strong> Miguel Oliveira é doutorado em Matemática pela Universidade do Minho
+          e docente universitário de Matemática e Estatística.
+          <a href="https://bitwisemiguel.github.io/" rel="author">Conhecer o percurso</a>.</p>
+          <p class="muted">Publicado a <time datetime="2026-12-23">23 de dezembro de 2026</time></p>
+        </div>
+
+
+      </article>
+
+      <aside class="related" aria-labelledby="relacionados">
+        <h2 id="relacionados">Artigos relacionados</h2>
+        <ul>
+          <li><a href="/conteudos/blog/prova-matematica-maiores-de-23-fcup-2024-resolvida.html">Prova de Matemática M23 da FCUP 2024 resolvida</a></li>
+          <li><a href="/conteudos/blog/prova-matematica-maiores-de-23-nova-sbe-2025-resolvida.html">Prova de Matemática M23 da Nova SBE 2025 resolvida</a></li>
+          <li><a href="/conteudos/blog/como-preparar-a-prova-de-matematica-maiores-de-23.html">Como preparar a prova de Matemática para Maiores de 23</a></li>
+        </ul>
+      </aside>
+    </main>
+
+    <aside class="right" aria-label="Destaque">
+      <div class="ad-slot" id="ad-right"></div>
+    </aside>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+
+      <div class="site-footer__about">
+        <p class="site-footer__title">Academia de Matemática</p>
+        <p>Explicações e cursos de Matemática online, do ensino secundário ao ensino superior.</p>
+        <ul class="site-footer__contact">
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#mail"></use></svg>
+            <a href="mailto:academiadematematicamo@gmail.com">academiadematematicamo@gmail.com</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#phone"></use></svg>
+            <a href="tel:+351967816939">+351 967 816 939</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#video"></use></svg>
+            <a href="https://www.youtube.com/@AcademiadeMatem%C3%A1tica-s3c" rel="noopener">Canal no YouTube</a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Rodapé - explicações">
+        <p class="site-footer__title">Explicações</p>
+        <ul>
+          <li><a href="/explicacoes/secundario.html">Ensino Secundário</a></li>
+          <li><a href="/explicacoes/universidade.html">Ensino Superior</a></li>
+          <li><a href="/explicacoes/maiores-de-23.html">Maiores de 23</a></li>
+          <li><a href="/explicacoes/precos.html">Preços</a></li>
+          <li><a href="/explicacoes/faq.html">Perguntas frequentes</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__nav" aria-label="Rodapé - academia">
+        <p class="site-footer__title">Academia</p>
+        <ul>
+          <li><a href="/cursos/">Cursos</a></li>
+          <li><a href="/revisao-academica/">Revisão académica</a></li>
+          <li><a href="/conteudos/exercicios/">Fichas de exercícios</a></li>
+          <li><a href="/conteudos/videos/">Vídeos</a></li>
+          <li><a href="/conteudos/provas-m23/">Provas Maiores de 23</a></li>
+          <li><a href="/conteudos/blog/">Blog</a></li>
+          <li><a href="/loja/">Loja</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
+          <li><a href="/privacidade.html">Política de privacidade</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>© <span data-year>2026</span> Academia de Matemática · Miguel Oliveira</p>
+    </div>
+  </footer>
+
+
+</body>
+</html>

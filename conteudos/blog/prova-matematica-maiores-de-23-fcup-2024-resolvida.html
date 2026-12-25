@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+  <meta charset="UTF-8">
+  <!-- Página gerada por blog/build.py a partir de blog/content/<slug>.html e artigos.json. Não editar à mão: edita blog/content/. -->
+  <title>Prova de Matemática M23 da FCUP 2024 resolvida</title>
+  <meta name="description" content="Resolução passo a passo da prova de Matemática para Maiores de 23 da FCUP (27 de maio de 2024): as 14 questões explicadas, com verificações e erros frequentes.">
+  <link rel="canonical" href="https://academiadematematica.pt/conteudos/blog/prova-matematica-maiores-de-23-fcup-2024-resolvida.html">
+
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Prova de Matemática M23 da FCUP 2024 resolvida">
+  <meta property="og:description" content="Resolução passo a passo da prova de Matemática para Maiores de 23 da FCUP (27 de maio de 2024): as 14 questões explicadas, com verificações e erros frequentes.">
+  <meta property="og:url" content="https://academiadematematica.pt/conteudos/blog/prova-matematica-maiores-de-23-fcup-2024-resolvida.html">
+  <meta property="article:published_time" content="2026-12-25">
+  <meta property="article:modified_time" content="2026-12-25">
+
+  <!-- ====================================================
+       HEAD COMUM - páginas do site principal
+       (título, descrição, canonical e og:title/og:description/og:url/og:type
+        são definidos em cada página, antes deste bloco)
+  ===================================================== -->
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173966">
+
+  <!-- Verificação AdSense (meta tag em vez do script: não pesa no carregamento).
+       Quando a conta for aprovada, ver o README em CHANGELOG.md antes de ativar anúncios. -->
+  <meta name="google-adsense-account" content="ca-pub-2435759311788843">
+
+  <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/img/apple-touch-icon.png">
+
+  <!-- Open Graph / Twitter (comum) -->
+  <meta property="og:site_name" content="Academia de Matemática">
+  <meta property="og:locale" content="pt_PT">
+  <meta property="og:image" content="https://academiadematematica.pt/assets/img/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Academia de Matemática - explicações e cursos de Matemática online">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <!-- Fontes: Montserrat só para títulos; o texto usa as fontes do sistema -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700&amp;display=swap">
+
+  <!-- Marca o JavaScript como ativo ANTES da primeira pintura: em telemóvel o menu já nasce fechado.
+       Sem isto, o menu aparecia aberto até o nav.js (defer) correr e todo o conteúdo saltava (CLS).
+       Sem JavaScript, a classe não é posta e o menu continua sempre visível. -->
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="/assets/css/style.css">
+
+  <script defer src="/assets/js/nav.js"></script>
+
+  <!-- Dados estruturados da organização -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "@id": "https://academiadematematica.pt/#organizacao",
+    "name": "Academia de Matemática",
+    "url": "https://academiadematematica.pt/",
+    "logo": "https://academiadematematica.pt/assets/img/SqrLogo.png",
+    "description": "Explicações e cursos de Matemática online para o ensino secundário, ensino superior e prova de acesso Maiores de 23.",
+    "email": "academiadematematicamo@gmail.com",
+    "telephone": "+351967816939",
+    "founder": {
+      "@type": "Person",
+      "name": "Miguel Oliveira",
+      "url": "https://bitwisemiguel.github.io/",
+      "sameAs": ["https://bitwisemiguel.github.io/"]
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Guimarães",
+      "addressRegion": "Braga",
+      "addressCountry": "PT"
+    },
+    "areaServed": { "@type": "Country", "name": "Portugal" },
+    "sameAs": [
+      "https://www.youtube.com/@AcademiadeMatem%C3%A1tica-s3c"
+    ]
+  }
+  </script>
+
+
+  <!-- Banners promocionais das barras laterais (só em ecrãs largos) -->
+  <script defer src="/assets/data/ads-default.js"></script>
+  <script defer src="/assets/js/banners.js"></script>
+  <!-- Fórmulas matemáticas (KaTeX alojado no site, ver /assets/vendor/katex/VERSAO.txt) -->
+  <link rel="stylesheet" href="/assets/vendor/katex/katex.min.css">
+  <script defer src="/assets/vendor/katex/katex.min.js"></script>
+  <script defer src="/assets/vendor/katex/auto-render.min.js" onload="renderMathInElement(document.querySelector('.prose'));"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BlogPosting",
+    "headline": "Prova de Matemática M23 da FCUP 2024 resolvida",
+    "description": "Resolução passo a passo da prova de Matemática para Maiores de 23 da FCUP (27 de maio de 2024): as 14 questões explicadas, com verificações e erros frequentes.",
+    "url": "https://academiadematematica.pt/conteudos/blog/prova-matematica-maiores-de-23-fcup-2024-resolvida.html",
+    "inLanguage": "pt-PT",
+    "image": "https://academiadematematica.pt/assets/img/og-image.png",
+    "datePublished": "2026-12-25",
+    "dateModified": "2026-12-25",
+    "author": {
+      "@type": "Person",
+      "name": "Miguel Oliveira",
+      "url": "https://bitwisemiguel.github.io/",
+      "sameAs": ["https://bitwisemiguel.github.io/"]
+    },
+    "publisher": { "@id": "https://academiadematematica.pt/#organizacao" },
+    "mainEntityOfPage": {
+      "@type": "WebPage",
+      "@id": "https://academiadematematica.pt/conteudos/blog/prova-matematica-maiores-de-23-fcup-2024-resolvida.html"
+    }
+  }
+  </script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      { "@type": "ListItem", "position": 1, "name": "Início", "item": "https://academiadematematica.pt/" },
+      { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://academiadematematica.pt/conteudos/blog/" },
+      { "@type": "ListItem", "position": 3, "name": "Prova de Matemática M23 da FCUP 2024 resolvida" }
+    ]
+  }
+  </script>
+</head>
+
+<body>
+
+  <a class="skip-link" href="#conteudo">Saltar para o conteúdo</a>
+
+
+  <!-- =======================
+      CABEÇALHO + NAVEGAÇÃO
+      (o comportamento mobile/teclado está em /assets/js/nav.js;
+       sem JavaScript o menu fica sempre visível)
+  ======================== -->
+  <header class="site-header">
+    <div class="container site-header__inner">
+
+      <a class="brand" href="/">
+        <picture>
+          <source srcset="/assets/img/logo-header.webp" type="image/webp">
+          <img src="/assets/img/logo-header.png" alt="Academia de Matemática - página inicial" width="155" height="56">
+        </picture>
+      </a>
+
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" hidden>
+        <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#menu"></use></svg>
+        <span class="nav-toggle__label">Menu</span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Principal">
+        <ul class="site-nav__list">
+          <li><a href="/">Início</a></li>
+
+          <li class="has-sub">
+            <a href="/explicacoes/">Explicações</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-explicacoes">
+              <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"></use></svg>
+              <span class="sr-only">Mostrar submenu Explicações</span>
+            </button>
+            <ul id="sub-explicacoes" class="sub-menu">
+              <li><a href="/explicacoes/secundario.html">Ensino Secundário</a></li>
+              <li><a href="/explicacoes/universidade.html">Ensino Superior</a></li>
+              <li><a href="/explicacoes/maiores-de-23.html">Maiores de 23</a></li>
+              <li><a href="/explicacoes/precos.html">Preços</a></li>
+              <li><a href="/explicacoes/faq.html">Perguntas frequentes</a></li>
+            </ul>
+          </li>
+
+          <li class="has-sub">
+            <a href="/cursos/">Cursos</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-cursos">
+              <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"></use></svg>
+              <span class="sr-only">Mostrar submenu Cursos</span>
+            </button>
+            <ul id="sub-cursos" class="sub-menu">
+              <li><a href="/cursos/curso-m23/">Maiores de 23</a></li>
+              <li><a href="/cursos/exame-nacional-mat-a/">Exame Nacional de Matemática A</a></li>
+              <li><a href="/loja/calculo-i.html">Cálculo I (em vídeo)</a></li>
+            </ul>
+          </li>
+
+          <li class="has-sub">
+            <a href="/conteudos/">Conteúdos</a>
+            <button class="sub-toggle" type="button" aria-expanded="false" aria-controls="sub-conteudos">
+              <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#chevron-down"></use></svg>
+              <span class="sr-only">Mostrar submenu Conteúdos</span>
+            </button>
+            <ul id="sub-conteudos" class="sub-menu">
+              <li><a href="/conteudos/exercicios/">Fichas de exercícios</a></li>
+              <li><a href="/conteudos/videos/">Vídeos</a></li>
+              <li><a href="/conteudos/provas-m23/">Provas Maiores de 23</a></li>
+              <li><a href="/conteudos/blog/">Blog</a></li>
+              <li><a href="/ferramentas/diagnostico-m23/">Diagnóstico M23 (gratuito)</a></li>
+              <li><a href="/ferramentas/planeador-matematica-a/">Planeador de estudo Mat. A (gratuito)</a></li>
+            </ul>
+          </li>
+          <li><a href="/loja/">Loja</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
+          <li class="site-nav__cta"><a class="btn btn--primary btn--sm" href="/explicacoes/marcar.html">Marcar explicação</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <div class="page-layout">
+
+    <aside class="left" aria-label="Destaque">
+      <div class="ad-slot" id="ad-left"></div>
+    </aside>
+
+    <main id="conteudo" class="content">
+      <article class="prose">
+
+        <nav class="breadcrumb" aria-label="Localização">
+          <ol>
+            <li><a href="/">Início</a></li>
+            <li><a href="/conteudos/blog/">Blog</a></li>
+          </ol>
+        </nav>
+
+      <h1>Prova de Matemática M23 da FCUP 2024 resolvida</h1>
+
+      <p>Esta é a resolução passo a passo da prova de Matemática para Maiores de 23 da Faculdade de Ciências da Universidade do Porto (FCUP), de 27 de maio de 2024. Está escrita para quem não estuda Matemática há anos: cada passo é justificado e as regras são recordadas quando aparecem. É uma resolução nossa, <strong>não é a correção oficial</strong>.</p>
+
+      <p>Tem o enunciado ao teu lado, porque aqui só resumimos o que é pedido. Se puderes, tenta primeiro sozinho e usa a resolução para corrigir.</p>
+
+      <p class="res-ficheiros"><a class="btn btn--primary" href="/assets/provas/fcup-2024.pdf">Enunciado (PDF)</a> <a class="btn btn--secondary" href="/assets/provas/fcup-2024-resolucao.pdf">Resolução (PDF)</a></p>
+      <!-- PROVA-VIDEO:fcup-2024:INICIO --><!-- PROVA-VIDEO:fcup-2024:FIM -->
+
+      <h2 id="dados">O que sai na prova</h2>
+      <p>A prova dura 2 horas e 30 minutos. São 14 questões, todas de resposta aberta. Cada alínea vale 1 ponto e as questões sem alíneas contam como uma: ao todo, 20 pontos. Todas as respostas têm de ser justificadas. A 2.ª página traz um <strong>formulário</strong>, com geometria, progressões, trigonometria, complexos, regras de derivação e limites notáveis.</p>
+      <p>O enunciado não diz se podes usar calculadora: confirma nas regras da prova. Esta resolução não precisa dela.</p>
+      <table><thead><tr><th scope="col">Questão</th><th scope="col">Pontos</th></tr></thead><tbody><tr><td><a href="#questao-1">1. Contagem e probabilidade: números com algarismos dados</a></td><td>1</td></tr><tr><td><a href="#questao-2">2. Triângulo de Pascal</a></td><td>1</td></tr><tr><td><a href="#questao-3">3. Equação trigonométrica num intervalo</a></td><td>1</td></tr><tr><td><a href="#questao-4">4. Progressão aritmética</a></td><td>1</td></tr><tr><td><a href="#questao-5">5. Vetores perpendiculares e norma</a></td><td>1</td></tr><tr><td><a href="#questao-6">6. Limite do tipo \(1^\infty\)</a></td><td>1</td></tr><tr><td><a href="#questao-7">7. Derivada, corolário do teorema de Bolzano e extremos</a></td><td>1</td></tr><tr><td><a href="#questao-8">8. Função por ramos: teorema de Bolzano e assíntotas</a></td><td>2</td></tr><tr><td><a href="#questao-9">9. Inequação com logaritmos</a></td><td>1</td></tr><tr><td><a href="#questao-10">10. Números complexos: raízes cúbicas</a></td><td>1</td></tr><tr><td><a href="#questao-11">11. Progressão geométrica</a></td><td>1</td></tr><tr><td><a href="#questao-12">12. Trigonometria do triângulo retângulo no plano</a></td><td>1</td></tr><tr><td><a href="#questao-13">13. Geometria no espaço: cone, volume e plano</a></td><td>3</td></tr><tr><td><a href="#questao-14">14. Combinatória e probabilidade: discos num tabuleiro</a></td><td>4</td></tr><tr><td><strong>Total</strong></td><td><strong>20</strong></td></tr></tbody></table>
+      <p class="res-meta">O total resulta de somar as alíneas. A dificuldade indicada em cada questão é uma apreciação nossa.</p>
+
+      <p><strong>Símbolos que vão aparecer.</strong> \(\Leftrightarrow\) lê-se “é equivalente a”; \(\wedge\) lê-se “e”; \(\vee\) lê-se “ou”; \(\in\) lê-se “pertence a”; \(\cup\) junta dois conjuntos; \(\mathbb{Z}\) são os números inteiros. \(AB\) é a reta que passa por \(A\) e <span class="res-nb">\(B\);</span> \([AB]\) é o segmento de reta; \(\overline{AB}\) é o comprimento desse segmento. Em <span class="res-nb">\(]a, b]\),</span> o extremo \(a\) fica de fora e o \(b\) fica incluído.</p>
+
+      <h2 id="questao-1">Questão 1. Contagem e probabilidade</h2>
+      <p class="res-meta">1 ponto. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Escolhe-se ao acaso um número natural de \(4999\) a <span class="res-nb">\(10\,000\).</span> É pedida a probabilidade de esse número ser par e ter exatamente dois algarismos iguais a <span class="res-nb">\(2\).</span></p>
+      <p><strong>A ideia.</strong> Todos os números têm a mesma probabilidade de sair, por isso usamos a regra de Laplace. O trabalho está em contar bem: construímos o número algarismo a algarismo e separamos em casos o último, porque é ele que decide se o número é par.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> <strong>Regra de Laplace</strong>: probabilidade \(= \dfrac{\text{casos favoráveis}}{\text{casos possíveis}}\), se todos os casos forem igualmente prováveis. De \(a\) até <span class="res-nb">\(b\),</span> com os dois incluídos, há \(b - a + 1\) números inteiros. Um número é par se o algarismo das unidades for \(0, 2, 4, 6\) ou <span class="res-nb">\(8\).</span></p></div>
+      <p><strong>Casos possíveis.</strong> <span class="res-nb">\(10\,000 - 4999 + 1 = 5002\).</span></p>
+      <p><strong>Os extremos.</strong> Nem \(4999\) nem \(10\,000\) têm algarismos iguais a <span class="res-nb">\(2\).</span> Os casos favoráveis estão todos entre \(5000\) e <span class="res-nb">\(9999\):</span> são números de 4 algarismos em que o dos milhares é \(5, 6, 7, 8\) ou <span class="res-nb">\(9\).</span> São \(5\) possibilidades, e nenhuma é <span class="res-nb">\(2\).</span> Logo, os dois algarismos \(2\) têm de estar nos outros três lugares: centenas, dezenas e unidades.</p>
+      <p><strong>Caso 1: o algarismo das unidades é 2.</strong> O número é par. Falta exatamente um <span class="res-nb">\(2\),</span> nas centenas ou nas dezenas: \(2\) escolhas. O lugar que sobra tem de ser diferente de <span class="res-nb">\(2\):</span> \(9\) escolhas. São \(2 \times 9 = 18\) terminações.</p>
+      <p><strong>Caso 2: o algarismo das unidades é 0, 4, 6 ou 8.</strong> São \(4\) escolhas. Os dois algarismos \(2\) têm de ocupar as centenas e as dezenas: só há \(1\) maneira. São \(4 \times 1 = 4\) terminações.</p>
+      <p><strong>Juntar.</strong> São \(18 + 4 = 22\) terminações e, para cada uma, \(5\) algarismos dos milhares: \(5 \times 22 = 110\) casos favoráveis.</p>
+      \[ P = \frac{110}{5002} = \frac{55}{2501}. \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> a probabilidade é \(\dfrac{55}{2501}\) (cerca de <span class="res-nb">\(2{,}2\,\%\)).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Conta sem a condição “par”. Com exatamente dois algarismos \(2\) em três lugares, há \(3\) escolhas para o lugar que não é \(2\) e \(9\) algarismos para ele: \(27\) terminações. As ímpares são as que acabam em \(1, 3, 5, 7\) ou <span class="res-nb">\(9\),</span> com \(2\) nos outros dois lugares: <span class="res-nb">\(5\).</span> E <span class="res-nb">\(27 - 5 = 22\).</span> Coincide.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Contar \(10\,000 - 4999 = 5001\) casos possíveis, esquecendo que os dois extremos estão incluídos. Outro erro é esquecer o caso 2, em que o número é par sem acabar em <span class="res-nb">\(2\).</span></p></div>
+
+      <h2 id="questao-2">Questão 2. Triângulo de Pascal</h2>
+      <p class="res-meta">1 ponto. Dificuldade: baixa/média.</p>
+      <p><strong>O que é pedido.</strong> Numa linha do triângulo de Pascal, o penúltimo elemento é a quarta parte do terceiro. É pedida a soma dos elementos da linha seguinte.</p>
+      <p><strong>A ideia.</strong> Damos um nome à linha: <span class="res-nb">\(n\).</span> Os elementos dessa linha são \({}^nC_0, {}^nC_1, \ldots, {}^nC_n\). Traduzimos a frase para uma equação e descobrimos <span class="res-nb">\(n\).</span></p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Na linha que começa por \(1, n, \ldots\) os elementos são simétricos: o penúltimo é igual ao segundo, <span class="res-nb">\({}^nC_{n-1} = {}^nC_1 = n\).</span> O terceiro é <span class="res-nb">\({}^nC_2 = \dfrac{n(n-1)}{2}\).</span> A soma de todos os elementos é <span class="res-nb">\(2^n\).</span> (Não está no formulário.)</p></div>
+      <p><strong>Equação.</strong> “O penúltimo é a quarta parte do terceiro”:</p>
+      \[ \begin{aligned} &amp;n = \frac{1}{4} \times \frac{n(n-1)}{2} \\[0.5em] &amp;\Leftrightarrow n = \frac{n(n-1)}{8} \\[0.5em] &amp;\Leftrightarrow 8n = n(n-1). \end{aligned} \]
+      <p><strong>Simplificar.</strong> A linha tem terceiro elemento, por isso <span class="res-nb">\(n \geq 2\).</span> Logo \(n \neq 0\) e podemos dividir os dois membros por <span class="res-nb">\(n\):</span></p>
+      \[ 8 = n - 1 \Leftrightarrow n = 9. \]
+      <p><strong>Linha seguinte.</strong> É a linha <span class="res-nb">\(n = 10\),</span> e a soma dos seus elementos é <span class="res-nb">\(2^{10} = 1024\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> a soma é <span class="res-nb">\(2^{10} = 1024\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Na linha <span class="res-nb">\(n = 9\),</span> o penúltimo elemento é \(9\) e o terceiro é <span class="res-nb">\(\frac{9 \times 8}{2} = 36\).</span> E <span class="res-nb">\(\frac{36}{4} = 9\).</span> Certo.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Responder <span class="res-nb">\(2^9 = 512\),</span> que é a soma da própria linha. É pedida a da linha <em>seguinte</em>, que é o dobro.</p></div>
+
+      <h2 id="questao-3">Questão 3. Equação trigonométrica</h2>
+      <p class="res-meta">1 ponto. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Resolver \(\sqrt{3}\operatorname{sen}^2 x + 2\cos\left(\dfrac{4\pi x}{3}\right) = -\sqrt{3}\cos^2 x\) no intervalo <span class="res-nb">\([1, 4]\).</span></p>
+      <p><strong>A ideia.</strong> A equação mistura \(x\) e <span class="res-nb">\(\frac{4\pi x}{3}\),</span> o que assusta. Mas há \(\sqrt{3}\operatorname{sen}^2 x\) de um lado e \(\sqrt{3}\cos^2 x\) do outro: se os juntarmos, aparece a fórmula fundamental da trigonometria e os dois desaparecem.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> <strong>Fórmula fundamental</strong>: \(\operatorname{sen}^2 x + \cos^2 x = 1\), para qualquer <span class="res-nb">\(x\).</span> \(\cos\frac{\pi}{6} = \frac{\sqrt{3}}{2}\) e \(\cos(\pi - \theta) = -\cos\theta\). \(\cos a = \cos b \Leftrightarrow a = \pm b + 2k\pi, \ k \in \mathbb{Z}\). (Nada disto está no formulário.)</p></div>
+      <p><strong>Juntar os quadrados.</strong> Passamos \(-\sqrt{3}\cos^2 x\) para o primeiro membro e pomos \(\sqrt{3}\) em evidência:</p>
+      \[ \begin{aligned} &amp;\sqrt{3}\left(\operatorname{sen}^2 x + \cos^2 x\right) + 2\cos\left(\frac{4\pi x}{3}\right) = 0 \\[0.5em] &amp;\Leftrightarrow \sqrt{3} + 2\cos\left(\frac{4\pi x}{3}\right) = 0 \\[0.5em] &amp;\Leftrightarrow \cos\left(\frac{4\pi x}{3}\right) = -\frac{\sqrt{3}}{2}. \end{aligned} \]
+      <p><strong>Encontrar um ângulo.</strong> O cosseno é negativo e tem o valor de <span class="res-nb">\(\frac{\pi}{6}\),</span> com o sinal trocado: \(-\frac{\sqrt{3}}{2} = \cos\left(\pi - \frac{\pi}{6}\right) = \cos\frac{5\pi}{6}\).</p>
+      <p><strong>Todas as soluções.</strong></p>
+      \[ \frac{4\pi x}{3} = \pm\frac{5\pi}{6} + 2k\pi, \ k \in \mathbb{Z}. \]
+      <p>Multiplicamos tudo por <span class="res-nb">\(\frac{3}{4\pi}\),</span> para isolar <span class="res-nb">\(x\).</span> Temos \(\frac{5\pi}{6} \times \frac{3}{4\pi} = \frac{15}{24} = \frac{5}{8}\) e \(2k\pi \times \frac{3}{4\pi} = \frac{3k}{2}\):</p>
+      \[ \begin{aligned} x &amp;= \frac{5}{8} + \frac{3k}{2} \\[0.5em] \vee\ x &amp;= -\frac{5}{8} + \frac{3k}{2}, \ k \in \mathbb{Z}. \end{aligned} \]
+      <p><strong>Escolher as que estão em <span class="res-nb">\([1, 4]\).</span></strong> Como <span class="res-nb">\(1 = \frac{8}{8}\),</span> \(4 = \frac{32}{8}\) e <span class="res-nb">\(\frac{3}{2} = \frac{12}{8}\),</span> é mais fácil comparar em oitavos:</p>
+      <table><thead><tr><th scope="col">\(k\)</th><th scope="col">\(0\)</th><th scope="col">\(1\)</th><th scope="col">\(2\)</th><th scope="col">\(3\)</th></tr></thead><tbody><tr><td>\(x = \frac{5}{8} + \frac{12k}{8}\)</td><td>\(\frac{5}{8}\) (fora)</td><td>\(\mathbf{\frac{17}{8}}\)</td><td>\(\mathbf{\frac{29}{8}}\)</td><td>\(\frac{41}{8}\) (fora)</td></tr><tr><td>\(x = -\frac{5}{8} + \frac{12k}{8}\)</td><td>\(-\frac{5}{8}\) (fora)</td><td>\(\frac{7}{8}\) (fora)</td><td>\(\mathbf{\frac{19}{8}}\)</td><td>\(\mathbf{\frac{31}{8}}\)</td></tr></tbody></table>
+      <p>Para outros valores de <span class="res-nb">\(k\),</span> os resultados ficam ainda mais longe do intervalo.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(S = \left\{\dfrac{17}{8},\ \dfrac{19}{8},\ \dfrac{29}{8},\ \dfrac{31}{8}\right\}\).</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Para <span class="res-nb">\(x = \frac{17}{8}\):</span> \(\frac{4\pi}{3} \times \frac{17}{8} = \frac{17\pi}{6} = \frac{5\pi}{6} + 2\pi\), cujo cosseno é <span class="res-nb">\(-\frac{\sqrt{3}}{2}\).</span> Certo. As soluções também estão espaçadas como esperado: cada família avança <span class="res-nb">\(\frac{3}{2}\).</span></p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Procurar as soluções em termos de <span class="res-nb">\(\pi\).</span> O \(\pi\) simplifica-se, e \(x\) é um número racional. Outro erro é esquecer o sinal \(\pm\) e perder metade das soluções.</p></div>
+
+      <h2 id="questao-4">Questão 4. Progressão aritmética</h2>
+      <p class="res-meta">1 ponto. Dificuldade: baixa/média.</p>
+      <p><strong>O que é pedido.</strong> Numa progressão aritmética crescente, os três primeiros termos somam \(15\) e o seu produto é <span class="res-nb">\(120\).</span> São pedidos os quatro primeiros termos.</p>
+      <p><strong>A ideia.</strong> Numa progressão aritmética, passa-se de um termo ao seguinte somando sempre o mesmo número, a razão <span class="res-nb">\(r\).</span> Com três termos seguidos, é melhor partir do termo <em>do meio</em>: na soma, a razão desaparece.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Diferença de quadrados: <span class="res-nb">\((a-b)(a+b) = a^2 - b^2\).</span> Uma progressão aritmética é crescente quando <span class="res-nb">\(r &gt; 0\).</span></p></div>
+      <p><strong>Escolher as incógnitas.</strong> Seja \(m\) o termo do meio. Os três termos são <span class="res-nb">\(m - r\),</span> \(m\) e <span class="res-nb">\(m + r\).</span></p>
+      <p><strong>Usar a soma.</strong> \((m - r) + m + (m + r) = 15 \Leftrightarrow 3m = 15 \Leftrightarrow m = 5\).</p>
+      <p><strong>Usar o produto.</strong> Com <span class="res-nb">\(m = 5\):</span></p>
+      \[ \begin{aligned} &amp;(5 - r) \times 5 \times (5 + r) = 120 \\[0.5em] &amp;\Leftrightarrow (5-r)(5+r) = 24 \\[0.5em] &amp;\Leftrightarrow 25 - r^2 = 24 \\[0.5em] &amp;\Leftrightarrow r^2 = 1 \\[0.5em] &amp;\Leftrightarrow r = 1 \vee r = -1. \end{aligned} \]
+      <p><strong>Usar “crescente”.</strong> Só serve <span class="res-nb">\(r = 1\).</span> Os três primeiros termos são \(4, 5, 6\) e o quarto é <span class="res-nb">\(6 + 1 = 7\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> os quatro primeiros termos são <span class="res-nb">\(4\),</span> <span class="res-nb">\(5\),</span> \(6\) e <span class="res-nb">\(7\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> \(4 + 5 + 6 = 15\) e <span class="res-nb">\(4 \times 5 \times 6 = 120\).</span> Certo.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Esquecer o quarto termo, ou aceitar <span class="res-nb">\(r = -1\),</span> que dá a progressão decrescente <span class="res-nb">\(6, 5, 4, 3\).</span></p></div>
+
+      <h2 id="questao-5">Questão 5. Vetores perpendiculares e norma</h2>
+      <p class="res-meta">1 ponto. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Os vetores \(\vec{a}\) e \(\vec{b}\) são não nulos e perpendiculares, com \(\|\vec{a}+\vec{b}\| = \sqrt{10}\), \(\|\vec{a}\| = k\) e <span class="res-nb">\(\|\vec{b}\| = 2k - 1\),</span> <span class="res-nb">\(k \in \mathbb{R}^+\).</span> São pedidos todos os valores possíveis de <span class="res-nb">\(k\).</span></p>
+      <p><strong>A ideia.</strong> A norma é o comprimento do vetor. Se desenhares \(\vec{a}\) e, a partir da sua ponta, <span class="res-nb">\(\vec{b}\),</span> eles formam um ângulo reto e \(\vec{a}+\vec{b}\) fecha o triângulo. É a hipotenusa: usa-se o teorema de Pitágoras.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Se <span class="res-nb">\(\vec{a} \perp \vec{b}\),</span> então \(\|\vec{a}+\vec{b}\|^2 = \|\vec{a}\|^2 + \|\vec{b}\|^2\). Fórmula resolvente de \(ax^2+bx+c=0\) (não está no formulário): \(x = \dfrac{-b \pm \sqrt{b^2-4ac}}{2a}\). A norma de um vetor não nulo é positiva.</p></div>
+      <p><strong>Condições sobre <span class="res-nb">\(k\).</span></strong> Os vetores não são nulos, por isso as duas normas são positivas: \(k &gt; 0\) e <span class="res-nb">\(2k - 1 &gt; 0\).</span> A segunda dá <span class="res-nb">\(k &gt; \frac{1}{2}\),</span> que já inclui a primeira.</p>
+      <p><strong>Teorema de Pitágoras.</strong></p>
+      \[ k^2 + (2k-1)^2 = \left(\sqrt{10}\right)^2 = 10. \]
+      <p><strong>Desenvolver.</strong> <span class="res-nb">\((2k-1)^2 = 4k^2 - 4k + 1\).</span> Passamos tudo para o primeiro membro:</p>
+      \[ \begin{aligned} &amp;k^2 + 4k^2 - 4k + 1 - 10 = 0 \\[0.5em] &amp;\Leftrightarrow 5k^2 - 4k - 9 = 0. \end{aligned} \]
+      <figure class="res-fig"><img src="/assets/img/provas/fcup-2024-soma-de-vetores.svg" alt="Triângulo retângulo formado pelos vetores a, na horizontal, e b, na vertical. A soma a + b é a hipotenusa." width="190" height="262" loading="lazy" decoding="async"></figure>
+      <p><strong>Resolver.</strong> Com <span class="res-nb">\(a = 5\),</span> \(b = -4\) e <span class="res-nb">\(c = -9\):</span></p>
+      \[ \begin{aligned} k &amp;= \frac{4 \pm \sqrt{(-4)^2 - 4 \times 5 \times (-9)}}{2 \times 5} \\[0.5em] &amp;= \frac{4 \pm \sqrt{16 + 180}}{10} \\[0.5em] &amp;= \frac{4 \pm \sqrt{196}}{10} \\[0.5em] &amp;= \frac{4 \pm 14}{10} \\[0.5em] &amp;\Leftrightarrow k = \frac{9}{5} \vee k = -1. \end{aligned} \]
+      <p><strong>Usar a condição.</strong> \(-1\) não é maior do que \(\frac{1}{2}\) e é rejeitado. \(\frac{9}{5} = 1{,}8\) serve.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> o único valor possível é <span class="res-nb">\(k = \dfrac{9}{5}\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> \(\|\vec{a}\| = \frac{9}{5}\) e \(\|\vec{b}\| = \frac{18}{5} - 1 = \frac{13}{5}\). \(\frac{81}{25} + \frac{169}{25} = \frac{250}{25} = 10\). Certo.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Somar as normas, <span class="res-nb">\(k + (2k-1) = \sqrt{10}\).</span> O comprimento da soma só é a soma dos comprimentos quando os vetores têm a mesma direção e o mesmo sentido.</p></div>
+
+      <h2 id="questao-6">Questão 6. Limite do tipo \(1^\infty\)</h2>
+      <p class="res-meta">1 ponto. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Calcular \(\lim\limits_{n\to+\infty} \left(\dfrac{n+4}{n-2}\right)^{n/6}\).</p>
+      <p><strong>A ideia.</strong> A fração tende para \(1\) e o expoente tende para <span class="res-nb">\(+\infty\).</span> É a indeterminação <span class="res-nb">\(1^\infty\),</span> que não vale necessariamente <span class="res-nb">\(1\).</span> Quando a vires, pensa no limite notável que dá o número \(e\) e tenta escrever a base na forma “\(1\) mais alguma coisa que tende para zero”.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Está no formulário: \(\lim\left(1 + \dfrac{1}{n}\right)^n = e\). Também é válido com qualquer sucessão <span class="res-nb">\(u_n \to +\infty\):</span> \(\lim\left(1 + \dfrac{1}{u_n}\right)^{u_n} = e\). Potências: <span class="res-nb">\(a^{p+q} = a^p \times a^q\).</span></p></div>
+      <p><strong>Fazer aparecer o 1.</strong> Escrevemos o numerador à custa do denominador: <span class="res-nb">\(n + 4 = (n - 2) + 6\).</span> Então</p>
+      \[ \frac{n+4}{n-2} = \frac{(n-2)+6}{n-2} = 1 + \frac{6}{n-2}. \]
+      <p><strong>Fazer aparecer <span class="res-nb">\(\frac{1}{u_n}\).</span></strong> Dividir o numerador e o denominador por \(6\) não altera a fração: \(\dfrac{6}{n-2} = \dfrac{1}{\frac{n-2}{6}}\). Tomamos <span class="res-nb">\(u_n = \dfrac{n-2}{6}\),</span> que tende para <span class="res-nb">\(+\infty\).</span></p>
+      <p><strong>Acertar o expoente.</strong> Queremos que o expoente também seja <span class="res-nb">\(u_n\).</span> Ora,</p>
+      \[ \frac{n}{6} = \frac{n-2}{6} + \frac{2}{6} = u_n + \frac{1}{3}. \]
+      <p><strong>Calcular.</strong></p>
+      \[ \begin{aligned} \lim \left(1 + \frac{1}{u_n}\right)^{u_n + \frac{1}{3}} &amp;= \lim\left(1 + \frac{1}{u_n}\right)^{u_n} \\[0.5em] &amp;\quad \times \lim\left(1 + \frac{1}{u_n}\right)^{\frac{1}{3}} \\[0.5em] &amp;= e \times 1^{\frac{1}{3}} \\[0.5em] &amp;= e. \end{aligned} \]
+      <p>No segundo fator o expoente é fixo e a base tende para <span class="res-nb">\(1\),</span> por isso não há indeterminação.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> o limite é <span class="res-nb">\(e\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Outro caminho: divide por \(n\) e usa \(\lim\left(1+\frac{x}{n}\right)^n = e^x\). Fica \(\left(\frac{1+4/n}{1-2/n}\right)^{n/6}\), que tende para \(\left(\frac{e^4}{e^{-2}}\right)^{1/6} = \left(e^6\right)^{1/6} = e\). Coincide.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Concluir que o limite é <span class="res-nb">\(1\),</span> “porque \(1\) elevado a qualquer coisa dá <span class="res-nb">\(1\)”.</span> A base aproxima-se de <span class="res-nb">\(1\),</span> mas nunca é <span class="res-nb">\(1\),</span> e o expoente cresce sem parar.</p></div>
+
+      <h2 id="questao-7">Questão 7. Derivada, corolário do teorema de Bolzano e extremos</h2>
+      <p class="res-meta">1 ponto. Dificuldade: média/alta.</p>
+      <p><strong>O que é pedido.</strong> Mostrar que \(f(x) = e^x\cos\left(\dfrac{x}{2}\right)\) tem pelo menos um extremo relativo no intervalo <span class="res-nb">\(]0, \pi[\).</span></p>
+      <p><strong>A ideia.</strong> Um extremo aparece onde a derivada se anula <em>e muda de sinal</em>. Não é pedido o ponto exato, só a prova de que existe. Quando se pede para “mostrar que existe”, pensa no teorema de Bolzano. Como aqui procuramos um <em>zero</em> da derivada, usamos o seu corolário.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Estão no formulário: <span class="res-nb">\((uv)' = u'v + uv'\);</span> <span class="res-nb">\((e^u)' = u'e^u\);</span> \((\cos u)' = -u'\operatorname{sen} u\). <strong>Corolário do teorema de Bolzano</strong>: se uma função \(g\) é contínua em \([a, b]\) e \(g(a)\) e \(g(b)\) têm sinais contrários, então \(g\) tem pelo menos um zero em <span class="res-nb">\(]a, b[\).</span></p></div>
+      <p><strong>Derivada.</strong> Com \(u = e^x\) e \(v = \cos\left(\frac{x}{2}\right)\), temos \(u' = e^x\) e \(v' = -\frac{1}{2}\operatorname{sen}\left(\frac{x}{2}\right)\). Pomos \(e^x\) em evidência:</p>
+      \[ \begin{aligned} f'(x) &amp;= e^x\cos\left(\frac{x}{2}\right) - \frac{1}{2}e^x\operatorname{sen}\left(\frac{x}{2}\right) \\[0.5em] &amp;= e^x\left[\cos\left(\frac{x}{2}\right) - \frac{1}{2}\operatorname{sen}\left(\frac{x}{2}\right)\right]. \end{aligned} \]
+      <p><strong>Simplificar o problema.</strong> Como \(e^x &gt; 0\) para todo o <span class="res-nb">\(x\),</span> o sinal de \(f'\) é o de</p>
+      \[ g(x) = \cos\left(\frac{x}{2}\right) - \frac{1}{2}\operatorname{sen}\left(\frac{x}{2}\right). \]
+      <p><strong>Sinais nos extremos do intervalo.</strong></p>
+      \[ \begin{aligned} g(0) &amp;= \cos 0 - \frac{1}{2}\operatorname{sen} 0 \\[0.5em] &amp;= 1 &gt; 0, \\[0.5em] g(\pi) &amp;= \cos\frac{\pi}{2} - \frac{1}{2}\operatorname{sen}\frac{\pi}{2} \\[0.5em] &amp;= 0 - \frac{1}{2} \\[0.5em] &amp;= -\frac{1}{2} &lt; 0. \end{aligned} \]
+      <p><strong>Aplicar o corolário.</strong> \(g\) é contínua em <span class="res-nb">\([0, \pi]\),</span> por ser soma e composta de funções contínuas, e \(g(0)\) e \(g(\pi)\) têm sinais contrários. Pelo corolário do teorema de Bolzano, \(g\) tem pelo menos um zero em <span class="res-nb">\(]0, \pi[\).</span> Nesse ponto, \(f'\) também é zero.</p>
+      <p><strong>Há mudança de sinal.</strong> \(g(0) &gt; 0\) e <span class="res-nb">\(g(\pi) &lt; 0\):</span> a função \(g\) começa positiva e acaba negativa. Logo, em algum ponto \(c\) de \(]0, \pi[\) passa de positiva a negativa. O mesmo acontece com <span class="res-nb">\(f'\),</span> que tem o sinal de <span class="res-nb">\(g\).</span> Então, em <span class="res-nb">\(c\),</span> \(f\) passa de crescente a decrescente.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> em pelo menos um ponto <span class="res-nb">\(c \in \, ]0, \pi[\),</span> \(f'\) anula-se e passa de positiva a negativa; logo, \(f\) tem aí um máximo relativo, o que prova o pedido.</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> <span class="res-nb">\(f(0) = 1\),</span> \(f\left(\frac{\pi}{2}\right) = e^{\pi/2}\cos\frac{\pi}{4}\), que é maior do que <span class="res-nb">\(1\),</span> e <span class="res-nb">\(f(\pi) = 0\).</span> A função sobe e depois desce até zero: tem de haver um máximo pelo meio.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Parar em “<span class="res-nb">\(f'(c) = 0\),</span> logo há extremo”. Não chega: em <span class="res-nb">\(y = x^3\),</span> a derivada anula-se em \(0\) e não há extremo. É preciso referir a mudança de sinal, que aqui se vê em \(g(0) &gt; 0\) e <span class="res-nb">\(g(\pi) &lt; 0\).</span></p></div>
+
+      <h2 id="questao-8">Questão 8. Função por ramos: teorema de Bolzano e assíntotas</h2>
+      <p class="res-meta">2 pontos. Dificuldade: média/alta.</p>
+      <p><strong>O que é pedido.</strong> A função <span class="res-nb">\(f\),</span> de domínio <span class="res-nb">\(]0, +\infty[\),</span> é \(f(x) = \dfrac{2x}{\ln x}\) se \(0 &lt; x &lt; 1\) e \(f(x) = \dfrac{x-4}{e^{x-2}}\) se <span class="res-nb">\(x \geq 1\).</span> É pedido: (a) mostrar que existe \(x \in \, ]2, 3[\) tal que <span class="res-nb">\(f(x) = -1\);</span> (b) estudar as assíntotas do gráfico.</p>
+
+      <h3 id="questao-8a">8a) Existência de solução de \(f(x) = -1\) em \(]2, 3[\)</h3>
+      <p><strong>A ideia.</strong> Outra vez “mostrar que existe”. Se a função é contínua e, num extremo, está abaixo de \(-1\) e, no outro, está acima, então pelo caminho passa por <span class="res-nb">\(-1\).</span></p>
+      <div class="res-regra"><p><strong>Recorda.</strong> <strong>Teorema de Bolzano (valores intermédios)</strong>: se \(f\) é contínua em \([a, b]\) e \(d\) está entre \(f(a)\) e <span class="res-nb">\(f(b)\),</span> então existe \(c \in \, ]a, b[\) tal que <span class="res-nb">\(f(c) = d\).</span></p></div>
+      <p><strong>Ramo certo.</strong> Em \([2, 3]\) temos <span class="res-nb">\(x \geq 1\),</span> logo <span class="res-nb">\(f(x) = \dfrac{x-4}{e^{x-2}}\).</span></p>
+      <p><strong>Continuidade.</strong> É um quociente de funções contínuas, e o denominador, uma exponencial, nunca é zero. Logo \(f\) é contínua em <span class="res-nb">\([2, 3]\).</span></p>
+      <p><strong>Valores nos extremos.</strong></p>
+      \[ \begin{aligned} f(2) &amp;= \frac{2-4}{e^0} \\[0.5em] &amp;= \frac{-2}{1} \\[0.5em] &amp;= -2, \\[0.5em] f(3) &amp;= \frac{3-4}{e^1} \\[0.5em] &amp;= -\frac{1}{e}. \end{aligned} \]
+      <p><strong>Comparar com <span class="res-nb">\(-1\).</span></strong> Como <span class="res-nb">\(e \approx 2{,}72 &gt; 1\),</span> temos \(\frac{1}{e} &lt; 1\) e, trocando os sinais, <span class="res-nb">\(-\frac{1}{e} &gt; -1\).</span> Então \(f(2) = -2 &lt; -1 &lt; -\frac{1}{e} = f(3)\).</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(f\) é contínua em \([2, 3]\) e <span class="res-nb">\(f(2) &lt; -1 &lt; f(3)\);</span> pelo teorema de Bolzano, existe \(x \in \, ]2, 3[\) tal que <span class="res-nb">\(f(x) = -1\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Confirma as três peças que a justificação tem de ter: a continuidade, os dois valores e a desigualdade com \(-1\) no meio.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Não referir a continuidade. Sem ela, o teorema não se pode usar, mesmo com as contas certas.</p></div>
+
+      <h3 id="questao-8b">8b) Assíntotas</h3>
+      <p><strong>A ideia.</strong> As assíntotas verticais procuram-se nos pontos onde a função pode disparar: aqui, junto a <span class="res-nb">\(0\),</span> que é o extremo do domínio, e junto a <span class="res-nb">\(1\),</span> onde muda o ramo e onde \(\ln x\) se anula. As horizontais e oblíquas procuram-se só em <span class="res-nb">\(+\infty\),</span> porque o domínio não chega a <span class="res-nb">\(-\infty\).</span></p>
+      <div class="res-regra"><p><strong>Recorda.</strong> \(\ln x \to -\infty\) quando <span class="res-nb">\(x \to 0^+\);</span> <span class="res-nb">\(\ln 1 = 0\);</span> \(\ln x &lt; 0\) quando <span class="res-nb">\(0 &lt; x &lt; 1\).</span> Está no formulário: \(\lim\limits_{x\to+\infty} \dfrac{e^x}{x^p} = +\infty\).</p></div>
+      <p><strong>Junto a <span class="res-nb">\(0\),</span> pela direita.</strong> O numerador \(2x\) tende para \(0\) e o denominador \(\ln x\) tende para <span class="res-nb">\(-\infty\).</span> Um número cada vez menor a dividir por um cada vez maior em tamanho tende para zero:</p>
+      \[ \lim_{x\to 0^+} \frac{2x}{\ln x} = \frac{0}{-\infty} = 0. \]
+      <p>O limite é um número, logo \(x = 0\) <strong>não</strong> é assíntota vertical.</p>
+      <p><strong>Junto a <span class="res-nb">\(1\),</span> pela esquerda.</strong> O numerador tende para <span class="res-nb">\(2\).</span> O denominador tende para <span class="res-nb">\(\ln 1 = 0\),</span> com valores negativos:</p>
+      \[ \lim_{x\to 1^-} \frac{2x}{\ln x} = \frac{2}{0^-} = -\infty. \]
+      <p>Logo \(x = 1\) é assíntota vertical. (Pela direita, \(f(1) = \frac{1-4}{e^{-1}} = -3e\), que é um número; mas basta um dos lados.)</p>
+      <p><strong>Outros pontos.</strong> Em \(]0, 1[\) e em \(]1, +\infty[\) a função é contínua, por isso não há mais assíntotas verticais.</p>
+      <p><strong>Em <span class="res-nb">\(+\infty\).</span></strong> Usamos \(e^{x-2} = \dfrac{e^x}{e^2}\) e separamos a fração:</p>
+      \[ \frac{x-4}{e^{x-2}} = e^2 \times \frac{x-4}{e^x} = e^2\left(\frac{x}{e^x} - \frac{4}{e^x}\right). \]
+      <p>Pelo limite notável com <span class="res-nb">\(p = 1\),</span> <span class="res-nb">\(\frac{e^x}{x} \to +\infty\),</span> logo o inverso <span class="res-nb">\(\frac{x}{e^x} \to 0\).</span> Também <span class="res-nb">\(\frac{4}{e^x} \to 0\).</span> Então</p>
+      \[ \lim_{x\to+\infty} f(x) = e^2 (0 - 0) = 0. \]
+      <p>Logo \(y = 0\) é assíntota horizontal em \(+\infty\) e, por isso, não há assíntota oblíqua.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> o gráfico tem duas assíntotas: a vertical \(x = 1\) e a horizontal <span class="res-nb">\(y = 0\),</span> em <span class="res-nb">\(+\infty\).</span> Não há assíntotas oblíquas.</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Para <span class="res-nb">\(x &gt; 4\),</span> \(f(x)\) é positivo e muito pequeno: por exemplo, \(f(10) = \frac{6}{e^8} \approx 0{,}002\). É o que se espera de quem se aproxima de <span class="res-nb">\(y = 0\).</span></p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Dizer que \(x = 0\) é assíntota vertical só por ser o extremo do domínio. É preciso calcular o limite, e aqui ele dá <span class="res-nb">\(0\).</span></p></div>
+      <figure class="res-fig"><img src="/assets/img/provas/fcup-2024-funcao-por-ramos.svg" alt="Gráfico de f: junto a x = 0 aproxima-se de 0, desce para menos infinito à esquerda de x = 1, começa em (1, −3e) no segundo ramo, sobe acima do eixo e aproxima-se de y = 0." width="420" height="332" loading="lazy" decoding="async"></figure>
+
+      <h2 id="questao-9">Questão 9. Inequação com logaritmos</h2>
+      <p class="res-meta">1 ponto. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Resolver \(\log_6(2x^2 - x) &lt; \log_6 1\) e apresentar a solução em intervalos.</p>
+      <p><strong>A ideia.</strong> Há duas condições a cumprir ao mesmo tempo. O logaritmo do primeiro membro tem de existir, e a desigualdade tem de ser verdadeira. A base é <span class="res-nb">\(6\),</span> maior do que <span class="res-nb">\(1\),</span> por isso o logaritmo é crescente e podemos comparar os argumentos.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Só existe logaritmo de números <strong>positivos</strong>. Se a base é maior do que <span class="res-nb">\(1\),</span> \(\log a &lt; \log b \Leftrightarrow a &lt; b\), com \(a\) e \(b\) positivos. Uma parábola voltada para cima é negativa entre os zeros e positiva por fora.</p></div>
+      <p><strong>Condição de existência.</strong> \(2x^2 - x &gt; 0 \Leftrightarrow x(2x - 1) &gt; 0\). Os zeros são \(x = 0\) e <span class="res-nb">\(x = \frac{1}{2}\).</span> A parábola está voltada para cima e queremos a parte positiva, por fora:</p>
+      \[ x &lt; 0 \ \vee \ x &gt; \frac{1}{2}. \]
+      <p><strong>Desigualdade.</strong></p>
+      \[ \begin{aligned} &amp;\log_6(2x^2 - x) &lt; \log_6 1 \\[0.5em] &amp;\Leftrightarrow 2x^2 - x &lt; 1 \\[0.5em] &amp;\Leftrightarrow 2x^2 - x - 1 &lt; 0. \end{aligned} \]
+      <p>Zeros, pela fórmula resolvente: \(x = \dfrac{1 \pm \sqrt{(-1)^2 - 4 \times 2 \times (-1)}}{2 \times 2} = \dfrac{1 \pm \sqrt{9}}{4} = \dfrac{1 \pm 3}{4}\), ou seja, <span class="res-nb">\(x = 1 \vee x = -\frac{1}{2}\).</span> Queremos a parte negativa, entre os zeros:</p>
+      \[ -\frac{1}{2} &lt; x &lt; 1. \]
+      <p><strong>Cruzar as duas condições.</strong> A azul está o que cumpre as duas:</p>
+      <figure class="res-fig"><img src="/assets/img/provas/fcup-2024-inequacao-logaritmos.svg" alt="Reta real com as duas condições. A azul, o que cumpre ambas: de −1/2 a 0 e de 1/2 a 1, com todos os extremos excluídos." width="400" height="117" loading="lazy" decoding="async"></figure>
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(S = \left]-\dfrac{1}{2},\ 0\right[ \ \cup \ \left]\dfrac{1}{2},\ 1\right[\).</p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Testa um valor em cada zona. <span class="res-nb">\(x = -\frac{1}{4}\):</span> \(2 \times \frac{1}{16} + \frac{1}{4} = \frac{3}{8}\), entre \(0\) e <span class="res-nb">\(1\),</span> serve. <span class="res-nb">\(x = \frac{1}{4}\):</span> \(\frac{1}{8} - \frac{1}{4} &lt; 0\), o logaritmo não existe. <span class="res-nb">\(x = \frac{3}{4}\):</span> \(\frac{9}{8} - \frac{3}{4} = \frac{3}{8}\), serve. <span class="res-nb">\(x = 2\):</span> <span class="res-nb">\(8 - 2 = 6 &gt; 1\),</span> não serve.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Resolver só \(2x^2 - x &lt; 1\) e responder <span class="res-nb">\(\left]-\frac{1}{2}, 1\right[\).</span> Falta a condição de existência, que retira o pedaço de \(0\) a <span class="res-nb">\(\frac{1}{2}\).</span></p></div>
+
+      <h2 id="questao-10">Questão 10. Números complexos</h2>
+      <p class="res-meta">1 ponto. Dificuldade: média/alta.</p>
+      <p><strong>O que é pedido.</strong> Sabendo que <span class="res-nb">\(z^3 = i\),</span> determinar todos os valores possíveis de <span class="res-nb">\(1 + iz - z^2\).</span></p>
+      <p><strong>A ideia.</strong> A equação \(z^3 = i\) tem três soluções: as raízes cúbicas de <span class="res-nb">\(i\).</span> Determinamos as três e, para cada uma, calculamos a expressão. Pode dar o mesmo valor mais do que uma vez.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Está no formulário: \(\sqrt[n]{\rho\,e^{i\theta}} = \sqrt[n]{\rho}\ e^{i\frac{\theta+2k\pi}{n}}\), com <span class="res-nb">\(k \in \{0, \ldots, n-1\}\).</span> \(e^{i\theta} = \cos\theta + i\operatorname{sen}\theta\). <span class="res-nb">\(i^2 = -1\).</span> \(\cos\frac{\pi}{6} = \frac{\sqrt{3}}{2}\), \(\operatorname{sen}\frac{\pi}{6} = \frac{1}{2}\).</p></div>
+      <p><strong>Forma exponencial de <span class="res-nb">\(i\).</span></strong> O ponto \(i\) está a \(1\) unidade da origem, no semieixo imaginário positivo, a um quarto de volta: <span class="res-nb">\(i = e^{i\frac{\pi}{2}}\).</span></p>
+      <p><strong>Raízes cúbicas.</strong> O módulo é \(\sqrt[3]{1} = 1\) e os ângulos são \(\frac{\frac{\pi}{2}+2k\pi}{3} = \frac{\pi}{6} + \frac{2k\pi}{3}\):</p>
+      \[ \begin{aligned} k=0:\quad z_0 &amp;= e^{i\frac{\pi}{6}} = \tfrac{\sqrt{3}}{2} + \tfrac{1}{2}i\\ k=1:\quad z_1 &amp;= e^{i\frac{5\pi}{6}} = -\tfrac{\sqrt{3}}{2} + \tfrac{1}{2}i\\ k=2:\quad z_2 &amp;= e^{i\frac{3\pi}{2}} = -i \end{aligned} \]
+      <figure class="res-fig"><img src="/assets/img/provas/fcup-2024-raizes-cubicas.svg" alt="As três raízes cúbicas de i na circunferência de raio 1, nos ângulos π/6, 5π/6 e 3π/2: são os vértices de um triângulo equilátero." width="260" height="248" loading="lazy" decoding="async"></figure>
+      <p><strong>Valor para <span class="res-nb">\(z_2 = -i\).</span></strong> Temos \(iz_2 = i \times (-i) = -i^2 = 1\) e <span class="res-nb">\(z_2^2 = (-i)^2 = i^2 = -1\).</span> Então</p>
+      \[ 1 + iz_2 - z_2^2 = 1 + 1 - (-1) = 3. \]
+      <p><strong>Valor para <span class="res-nb">\(z_0\).</span></strong> Calculamos as duas parcelas:</p>
+      \[ \begin{aligned} iz_0 &amp;= \frac{\sqrt{3}}{2}i + \frac{1}{2}i^2 \\[0.5em] &amp;= -\frac{1}{2} + \frac{\sqrt{3}}{2}i, \\[0.5em] z_0^2 &amp;= \frac{3}{4} + 2 \times \frac{\sqrt{3}}{2} \times \frac{1}{2}i + \frac{1}{4}i^2 \\[0.5em] &amp;= \frac{1}{2} + \frac{\sqrt{3}}{2}i. \end{aligned} \]
+      \[ \begin{aligned} 1 + iz_0 - z_0^2 &amp;= 1 - \frac{1}{2} + \frac{\sqrt{3}}{2}i - \frac{1}{2} - \frac{\sqrt{3}}{2}i \\[0.5em] &amp;= 0. \end{aligned} \]
+      <p><strong>Valor para <span class="res-nb">\(z_1\).</span></strong> Só muda o sinal de <span class="res-nb">\(\frac{\sqrt{3}}{2}\):</span> \(iz_1 = -\frac{1}{2} - \frac{\sqrt{3}}{2}i\) e \(z_1^2 = \frac{1}{2} - \frac{\sqrt{3}}{2}i\). Então</p>
+      \[ \begin{aligned} 1 + iz_1 - z_1^2 &amp;= 1 - \frac{1}{2} - \frac{\sqrt{3}}{2}i - \frac{1}{2} + \frac{\sqrt{3}}{2}i \\[0.5em] &amp;= 0. \end{aligned} \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> os valores possíveis são \(0\) e <span class="res-nb">\(3\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Desenvolve <span class="res-nb">\((z+i)(z^2 - iz - 1)\):</span> os termos do meio anulam-se e fica <span class="res-nb">\(z^3 - i\).</span> Como <span class="res-nb">\(z^3 = i\),</span> este produto é zero. Ou <span class="res-nb">\(z = -i\),</span> ou <span class="res-nb">\(z^2 - iz - 1 = 0\),</span> e este último é o simétrico de <span class="res-nb">\(1 + iz - z^2\).</span> Logo a expressão é zero para as duas raízes diferentes de <span class="res-nb">\(-i\).</span></p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Usar só uma raiz cúbica. São sempre tantas quanto o índice, e é pedido o valor para <em>todas</em>.</p></div>
+
+      <h2 id="questao-11">Questão 11. Progressão geométrica</h2>
+      <p class="res-meta">1 ponto. Dificuldade: média.</p>
+      <p><strong>O que é pedido.</strong> Numa progressão geométrica de números reais, \(u_5 = 5\) e <span class="res-nb">\(u_{20} = -5\).</span> É pedida a soma dos \(1001\) primeiros termos ímpares.</p>
+      <div class="res-atencao"><p><strong>Atenção à leitura do enunciado.</strong> “Termos ímpares” quer dizer aqui <strong>termos de ordem ímpar</strong>: \(u_1, u_3, u_5, \ldots\) É a leitura habitual quando se fala de sucessões, e a que usamos. Escreve-a na tua resposta.</p></div>
+      <p><strong>A ideia.</strong> Numa progressão geométrica, passa-se de um termo ao seguinte multiplicando sempre pelo mesmo número, a razão <span class="res-nb">\(r\).</span> De \(u_5\) a \(u_{20}\) são \(15\) passos, ou seja, \(15\) multiplicações por <span class="res-nb">\(r\).</span></p>
+      <div class="res-regra"><p><strong>Recorda.</strong> <span class="res-nb">\(u_n = u_p \times r^{\,n-p}\).</span> Uma potência de expoente ímpar conserva o sinal da base; uma de expoente par nunca é negativa.</p></div>
+      <p><strong>Encontrar a razão.</strong></p>
+      \[ \begin{aligned} &amp;u_{20} = u_5 \times r^{15} \\[0.5em] &amp;\Leftrightarrow -5 = 5r^{15} \\[0.5em] &amp;\Leftrightarrow r^{15} = -1 \\[0.5em] &amp;\Leftrightarrow r = -1. \end{aligned} \]
+      <p>Em <span class="res-nb">\(\mathbb{R}\),</span> a solução é única, porque o expoente \(15\) é ímpar.</p>
+      <p><strong>Ver como é a progressão.</strong> Com <span class="res-nb">\(r = -1\),</span> os termos só trocam de sinal. Como <span class="res-nb">\(u_5 = 5\),</span> a sucessão é</p>
+      \[ 5, \ -5, \ 5, \ -5, \ 5, \ \ldots \]
+      <p>De um termo de ordem ímpar para o seguinte são dois passos, isto é, multiplica-se por <span class="res-nb">\(r^2 = (-1)^2 = 1\).</span> Logo, todos os termos de ordem ímpar são iguais a <span class="res-nb">\(5\).</span></p>
+      <p><strong>Somar.</strong> São \(1001\) termos iguais a <span class="res-nb">\(5\):</span> <span class="res-nb">\(1001 \times 5 = 5005\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> a soma é <span class="res-nb">\(5005\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> \(u_{20}\) tem ordem par, por isso tem de ser <span class="res-nb">\(-5\).</span> E é o valor dado.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Aplicar a fórmula do formulário, <span class="res-nb">\(u_1 \times \frac{1-r^n}{1-r}\),</span> com a razão dos termos ímpares, que é <span class="res-nb">\(1\):</span> o denominador fica zero. Quando a razão é <span class="res-nb">\(1\),</span> a soma é só o número de termos vezes o termo.</p></div>
+      <p><strong>E se a leitura fosse outra?</strong> Se “termos ímpares” fossem os termos que são números ímpares, serviam todos, porque \(5\) e \(-5\) são ímpares. A soma dos \(1001\) primeiros termos seria <span class="res-nb">\(5\),</span> porque se anulam dois a dois e sobra o último. É uma leitura pouco natural, mas mostra por que razão convém escreveres a tua. </p>
+
+      <h2 id="questao-12">Questão 12. Trigonometria do triângulo retângulo</h2>
+      <p class="res-meta">1 ponto. Dificuldade: baixa/média.</p>
+      <p><strong>O que é pedido.</strong> São dados \(O(0, 0)\) e <span class="res-nb">\(A(0, -1)\).</span> O ponto \(B\) está no semieixo positivo dos <span class="res-nb">\(xx\),</span> \(C\) está no 1.º quadrante, o triângulo \(OBC\) é retângulo com hipotenusa <span class="res-nb">\([OC]\),</span> e os ângulos \(BOC\) e \(BAO\) medem <span class="res-nb">\(\frac{\pi}{3}\).</span> São pedidas as coordenadas de <span class="res-nb">\(C\).</span></p>
+      <p><strong>A ideia.</strong> Desenha a figura: metade do problema fica resolvido. Há dois triângulos retângulos que partilham o lado <span class="res-nb">\([OB]\).</span> No de baixo conhecemos um lado e um ângulo, e descobrimos o comprimento <span class="res-nb">\(\overline{OB}\).</span> Depois usamo-lo no de cima.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Num triângulo retângulo, \(\operatorname{tg}\theta = \dfrac{\text{cateto oposto}}{\text{cateto adjacente}}\). \(\operatorname{tg}\frac{\pi}{3} = \sqrt{3}\). <span class="res-nb">(\(\frac{\pi}{3}\)</span> são <span class="res-nb">\(60^\circ\).</span> Não está no formulário.)</p></div>
+      <p><strong>Onde estão os ângulos retos.</strong> \([OA]\) está sobre o eixo dos \(yy\) e \([OB]\) sobre o eixo dos <span class="res-nb">\(xx\),</span> por isso o triângulo \(AOB\) é retângulo em <span class="res-nb">\(O\).</span> No triângulo <span class="res-nb">\(OBC\),</span> a hipotenusa é <span class="res-nb">\([OC]\),</span> logo o ângulo reto está no vértice oposto, <span class="res-nb">\(B\).</span> Então \([BC]\) é vertical e \(C\) tem a mesma abcissa que <span class="res-nb">\(B\).</span></p>
+      <p><strong>Triângulo <span class="res-nb">\(AOB\).</span></strong> O ângulo em \(A\) mede <span class="res-nb">\(\frac{\pi}{3}\),</span> o cateto adjacente é <span class="res-nb">\([OA]\),</span> com <span class="res-nb">\(\overline{OA} = 1\),</span> e o oposto é <span class="res-nb">\([OB]\):</span></p>
+      \[ \operatorname{tg}\frac{\pi}{3} = \frac{\overline{OB}}{\overline{OA}} \Leftrightarrow \sqrt{3} = \frac{\overline{OB}}{1} \Leftrightarrow \overline{OB} = \sqrt{3}. \]
+      <p>Logo <span class="res-nb">\(B\left(\sqrt{3}, 0\right)\).</span></p>
+      <p><strong>Triângulo <span class="res-nb">\(OBC\).</span></strong> O ângulo em \(O\) mede <span class="res-nb">\(\frac{\pi}{3}\),</span> o cateto adjacente é <span class="res-nb">\([OB]\),</span> com <span class="res-nb">\(\overline{OB} = \sqrt{3}\),</span> e o oposto é <span class="res-nb">\([BC]\):</span></p>
+      \[ \operatorname{tg}\frac{\pi}{3} = \frac{\overline{BC}}{\overline{OB}} \Leftrightarrow \overline{BC} = \sqrt{3} \times \sqrt{3} = 3. \]
+      <figure class="res-fig"><img src="/assets/img/provas/fcup-2024-triangulos-oab-obc.svg" alt="Os triângulos retângulos AOB, abaixo do eixo dos xx, e OBC, acima, partilham o lado OB. Os ângulos em A e em O medem π/3." width="240" height="363" loading="lazy" decoding="async"></figure>
+      <p><strong>Coordenadas.</strong> A abcissa de \(C\) é \(\overline{OB} = \sqrt{3}\) e a ordenada é <span class="res-nb">\(\overline{BC} = 3\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> <span class="res-nb">\(C = \left(\sqrt{3},\ 3\right)\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> O declive da reta \(OC\) é \(\frac{3}{\sqrt{3}} = \sqrt{3} = \operatorname{tg}\frac{\pi}{3}\), como tem de ser para fazer \(60^\circ\) com o eixo dos <span class="res-nb">\(xx\).</span></p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Trocar os catetos no triângulo <span class="res-nb">\(AOB\).</span> O ângulo dado está em <span class="res-nb">\(A\),</span> por isso o cateto oposto é <span class="res-nb">\([OB]\),</span> e não <span class="res-nb">\([OA]\).</span></p></div>
+
+      <h2 id="questao-13">Questão 13. Geometria no espaço: cone, volume e plano</h2>
+      <p class="res-meta">3 pontos. Dificuldade: média/alta.</p>
+      <p><strong>O que é pedido.</strong> Um cone tem vértice \(A\left(0, 0, \sqrt{3}\right)\) e base no plano <span class="res-nb">\(z = 0\),</span> um disco de centro na origem e raio <span class="res-nb">\(r &gt; 0\).</span> Com \(B(0, r, 0)\) e <span class="res-nb">\(C(0, -r, 0)\),</span> o triângulo \(ABC\) é equilátero. É pedido: (a) <span class="res-nb">\(r\);</span> (b) o volume da parte do cone entre os planos \(z = \frac{\sqrt{3}}{3}\) e <span class="res-nb">\(z = \frac{2\sqrt{3}}{3}\);</span> (c) uma equação do plano que passa por \(A\) e \(B\) e contém uma reta paralela ao eixo dos <span class="res-nb">\(xx\).</span></p>
+
+      <h3 id="questao-13a">13a) O valor de \(r\)</h3>
+      <p><strong>A ideia.</strong> Equilátero quer dizer com os três lados iguais. Basta escrever que <span class="res-nb">\(\overline{AB} = \overline{BC}\):</span> aparece uma equação em <span class="res-nb">\(r\).</span></p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Distância entre dois pontos do espaço: \(\sqrt{(x_2-x_1)^2 + (y_2-y_1)^2 + (z_2-z_1)^2}\).</p></div>
+      <p><strong>Os lados.</strong> \(B\) e \(C\) são os extremos de um diâmetro, logo <span class="res-nb">\(\overline{BC} = 2r\).</span> E</p>
+      \[ \begin{aligned} \overline{AB} &amp;= \sqrt{(0-0)^2 + (r-0)^2 + (0-\sqrt{3})^2} \\[0.5em] &amp;= \sqrt{r^2 + 3}. \end{aligned} \]
+      <p>Pela simetria do cone, <span class="res-nb">\(\overline{AC} = \overline{AB}\).</span></p>
+      <p><strong>Igualar.</strong> Os dois membros são positivos, por isso podemos elevá-los ao quadrado:</p>
+      \[ \begin{aligned} &amp;\sqrt{r^2+3} = 2r \\[0.5em] &amp;\Leftrightarrow r^2 + 3 = 4r^2 \\[0.5em] &amp;\Leftrightarrow 3 = 3r^2 \\[0.5em] &amp;\Leftrightarrow r^2 = 1. \end{aligned} \]
+      <p>Como <span class="res-nb">\(r &gt; 0\),</span> só serve <span class="res-nb">\(r = 1\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> <span class="res-nb">\(r = 1\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Com <span class="res-nb">\(r = 1\):</span> \(\overline{BC} = 2\) e \(\overline{AB} = \sqrt{1 + 3} = 2\). Os lados são iguais.</p></div>
+
+      <h3 id="questao-13b">13b) Volume entre os dois planos</h3>
+      <p><strong>A ideia.</strong> Os planos são paralelos à base e cortam o cone às fatias. A fatia do meio não é um cone, mas é a diferença de dois: o cone que fica acima do plano mais baixo, menos o conezinho que fica acima do plano mais alto. Os dois têm vértice em \(A\) e são semelhantes ao cone inicial.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Está no formulário: volume do cone \(= \frac{1}{3} \times\) área da base \(\times\) altura. A área do disco é <span class="res-nb">\(\pi r^2\).</span> Em cones semelhantes com o mesmo vértice, o raio e a altura são proporcionais.</p></div>
+      <p><strong>Alturas.</strong> A altura do cone todo é <span class="res-nb">\(\sqrt{3}\).</span> As alturas medem-se a partir do vértice, para baixo:</p>
+      <p>• até <span class="res-nb">\(z = \frac{\sqrt{3}}{3}\):</span> \(h_1 = \sqrt{3} - \frac{\sqrt{3}}{3} = \frac{2\sqrt{3}}{3}\), que é \(\frac{2}{3}\) da altura total;</p>
+      <p>• até <span class="res-nb">\(z = \frac{2\sqrt{3}}{3}\):</span> \(h_2 = \sqrt{3} - \frac{2\sqrt{3}}{3} = \frac{\sqrt{3}}{3}\), que é \(\frac{1}{3}\) da altura total.</p>
+      <p><strong>Raios.</strong> São proporcionais às alturas, e o raio da base é <span class="res-nb">\(1\):</span> \(r_1 = \frac{2}{3}\) e <span class="res-nb">\(r_2 = \frac{1}{3}\).</span></p>
+      <figure class="res-fig"><img src="/assets/img/provas/fcup-2024-corte-do-cone.svg" alt="Corte do cone pelo plano yOz: triângulo ABC com a faixa entre z = √3/3 e z = 2√3/3 a azul. Os raios nesses níveis são 2/3 e 1/3." width="380" height="314" loading="lazy" decoding="async"></figure>
+      <p class="res-meta">Corte do cone pelo plano \(yOz\)</p>
+      <p><strong>Volumes.</strong></p>
+      \[ \begin{aligned} V_1 &amp;= \frac{1}{3} \times \pi\left(\frac{2}{3}\right)^2 \times \frac{2\sqrt{3}}{3} \\[0.5em] &amp;= \frac{1}{3} \times \frac{4\pi}{9} \times \frac{2\sqrt{3}}{3} \\[0.5em] &amp;= \frac{8\sqrt{3}\,\pi}{81}, \end{aligned} \]
+      \[ \begin{aligned} V_2 &amp;= \frac{1}{3} \times \pi\left(\frac{1}{3}\right)^2 \times \frac{\sqrt{3}}{3} \\[0.5em] &amp;= \frac{1}{3} \times \frac{\pi}{9} \times \frac{\sqrt{3}}{3} \\[0.5em] &amp;= \frac{\sqrt{3}\,\pi}{81}. \end{aligned} \]
+      <p><strong>Diferença.</strong> \(V = V_1 - V_2 = \dfrac{8\sqrt{3}\,\pi}{81} - \dfrac{\sqrt{3}\,\pi}{81} = \dfrac{7\sqrt{3}\,\pi}{81}\).</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> o volume é <span class="res-nb">\(\dfrac{7\sqrt{3}\,\pi}{81}\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> O cone todo tem volume \(\frac{1}{3}\pi\sqrt{3} = \frac{27\sqrt{3}\,\pi}{81}\). Numa semelhança de razão <span class="res-nb">\(k\),</span> o volume é multiplicado por <span class="res-nb">\(k^3\):</span> \(\left(\frac{2}{3}\right)^3 = \frac{8}{27}\) e \(\left(\frac{1}{3}\right)^3 = \frac{1}{27}\). A diferença é \(\frac{7}{27}\) do cone, ou seja, <span class="res-nb">\(\frac{7\sqrt{3}\,\pi}{81}\).</span> Coincide.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Pensar que, por a fatia ter um terço da altura, tem um terço do volume. O cone estreita para cima, e as fatias não são iguais.</p></div>
+
+      <h3 id="questao-13c">13c) Equação do plano</h3>
+      <p><strong>A ideia.</strong> Para escrever a equação de um plano, precisamos de um vetor perpendicular a ele, o vetor normal, e de um ponto. Se o plano contém uma reta paralela ao eixo dos <span class="res-nb">\(xx\),</span> então tem a direção <span class="res-nb">\((1, 0, 0)\).</span> Tem também a direção <span class="res-nb">\(\overrightarrow{AB}\).</span> O vetor normal é perpendicular às duas.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> O plano \(ax + by + cz = d\) tem vetor normal <span class="res-nb">\(\vec{n} = (a, b, c)\).</span> Dois vetores são perpendiculares quando o produto escalar é zero: \((a, b, c) \cdot (u_1, u_2, u_3) = au_1 + bu_2 + cu_3\).</p></div>
+      <p><strong>Direções do plano.</strong> Uma é <span class="res-nb">\(\vec{u} = (1, 0, 0)\).</span> A outra é \(\overrightarrow{AB} = B - A = \left(0 - 0,\ 1 - 0,\ 0 - \sqrt{3}\right) = \left(0, 1, -\sqrt{3}\right)\).</p>
+      <p><strong>Vetor normal.</strong> Seja <span class="res-nb">\(\vec{n} = (a, b, c)\):</span></p>
+      \[ \begin{aligned} &amp;\vec{n} \cdot \vec{u} = 0 \\[0.5em] &amp;\Leftrightarrow a = 0, \\[0.5em] &amp;\vec{n} \cdot \overrightarrow{AB} = 0 \\[0.5em] &amp;\Leftrightarrow b - \sqrt{3}c = 0 \\[0.5em] &amp;\Leftrightarrow b = \sqrt{3}c. \end{aligned} \]
+      <p>Há uma infinidade de soluções, todas com a mesma direção. Escolhemos a mais simples, <span class="res-nb">\(c = 1\),</span> que dá <span class="res-nb">\(b = \sqrt{3}\):</span> \(\vec{n} = \left(0, \sqrt{3}, 1\right)\).</p>
+      <p><strong>Equação.</strong> Tem a forma <span class="res-nb">\(\sqrt{3}y + z = d\).</span> O ponto \(B(0, 1, 0)\) pertence ao plano, logo <span class="res-nb">\(\sqrt{3} \times 1 + 0 = d\),</span> ou seja, <span class="res-nb">\(d = \sqrt{3}\).</span></p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> uma equação do plano é <span class="res-nb">\(\sqrt{3}\,y + z = \sqrt{3}\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> <span class="res-nb">\(A\left(0, 0, \sqrt{3}\right)\):</span> <span class="res-nb">\(0 + \sqrt{3} = \sqrt{3}\),</span> certo. <span class="res-nb">\(B(0, 1, 0)\):</span> <span class="res-nb">\(\sqrt{3} + 0 = \sqrt{3}\),</span> certo. A equação não tem <span class="res-nb">\(x\):</span> podes andar na direção do eixo dos \(xx\) sem sair do plano, como pedido.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Responder <span class="res-nb">\(x = 0\),</span> o plano que contém o triângulo <span class="res-nb">\(ABC\).</span> Passa por \(A\) e <span class="res-nb">\(B\),</span> mas é perpendicular ao eixo dos \(xx\) e não contém nenhuma reta paralela a ele.</p></div>
+
+      <h2 id="questao-14">Questão 14. Combinatória e probabilidade</h2>
+      <p class="res-meta">4 pontos. Dificuldade: alta.</p>
+      <p><strong>O que é pedido.</strong> Há 10 discos, 5 amarelos e 5 azuis. Escolhem-se 5 ao acaso e colocam-se, também ao acaso, em 5 casas em fila, numeradas de 1 a 5. É pedida a probabilidade de: (a) serem todos azuis; (b) serem azuis exatamente três, nas casas 1, 3 e 5; (c) serem azuis exatamente dois, em casas contíguas; (d) não haver três casas consecutivas com a mesma cor.</p>
+      <p><strong>A ideia.</strong> Discos da mesma cor parecem iguais, mas são objetos diferentes. Se os tratarmos como distintos, todas as colocações são igualmente prováveis e a regra de Laplace funciona. Depois, basta saber quantas colocações correspondem a cada <em>padrão de cores</em>, por exemplo azul-amarelo-azul-amarelo-azul.</p>
+      <div class="res-regra"><p><strong>Recorda.</strong> Colocar \(p\) objetos escolhidos de \(n\) em lugares diferentes, <strong>interessando a ordem</strong>: \({}^nA_p = n \times (n-1) \times \cdots\), com \(p\) fatores. Escolher \(p\) de \(n\) sem interessar a ordem: \({}^nC_p = \dfrac{n!}{p!\,(n-p)!}\). (Não estão no formulário.)</p></div>
+      <p><strong>Casos possíveis.</strong> A 1.ª casa pode receber qualquer dos 10 discos, a 2.ª qualquer dos 9 restantes, e assim por diante:</p>
+      \[ {}^{10}A_5 = 10 \times 9 \times 8 \times 7 \times 6 = 30\,240. \]
+      <p><strong>Quantas colocações tem cada padrão de cores?</strong> Num padrão, as cores das casas já estão fixadas; falta decidir que disco vai para cada uma. Escrevemos Z para azul e M para amarelo:</p>
+      <table><thead><tr><th scope="col">Padrão com</th><th scope="col">Colocações de cada padrão</th><th scope="col">Probabilidade de cada padrão</th></tr></thead><tbody><tr><td>5 Z, ou 5 M</td><td>\(5 \times 4 \times 3 \times 2 \times 1 = 120\)</td><td>\(\frac{120}{30\,240} = \frac{1}{252}\)</td></tr><tr><td>4 Z e 1 M, ou 1 Z e 4 M</td><td>\((5 \times 4 \times 3 \times 2) \times 5 = 600\)</td><td>\(\frac{600}{30\,240} = \frac{5}{252}\)</td></tr><tr><td>3 Z e 2 M, ou 2 Z e 3 M</td><td>\((5 \times 4 \times 3) \times (5 \times 4) = 1200\)</td><td>\(\frac{1200}{30\,240} = \frac{10}{252}\)</td></tr></tbody></table>
+      <p>Com esta tabela, cada alínea resume-se a contar padrões.</p>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Há \(1\) padrão com 5 Z, \(5\) com 4 Z, \(10\) com 3 Z, \(10\) com 2 Z, \(5\) com 1 Z e \(1\) com 0 Z. A soma das probabilidades tem de ser 1: \(\frac{1 + 5 \times 5 + 10 \times 10 + 10 \times 10 + 5 \times 5 + 1}{252} = \frac{252}{252} = 1\). Certo.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Tratar os \(2^5 = 32\) padrões como igualmente prováveis. Não são: um padrão com cores misturadas pode formar-se de muito mais maneiras do que um só com azuis.</p></div>
+
+      <h3 id="questao-14a">14a) Todos azuis</h3>
+      <p>Só há um padrão, ZZZZZ.</p>
+      <div class="res-resposta"><p><strong>Resposta:</strong> <span class="res-nb">\(P = \dfrac{1}{252}\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> A ordem aqui não interessa. Há \({}^{10}C_5 = 252\) maneiras de escolher 5 discos, e só uma é formada pelos 5 azuis: <span class="res-nb">\(\frac{1}{252}\).</span></p></div>
+
+      <h3 id="questao-14b">14b) Três azuis, nas casas 1, 3 e 5</h3>
+      <p>As casas 1, 3 e 5 são azuis e, como são exatamente três, as casas 2 e 4 são amarelas. É um só padrão, ZMZMZ, com 3 Z e 2 M:</p>
+      \[ P = \frac{10}{252} = \frac{5}{126}. \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> <span class="res-nb">\(P = \dfrac{5}{126}\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Em duas etapas. A probabilidade de saírem 3 azuis e 2 amarelos é \(\frac{{}^5C_3 \times {}^5C_2}{{}^{10}C_5} = \frac{10 \times 10}{252} = \frac{100}{252}\). As 3 casas dos azuis podem ser escolhidas de \({}^5C_3 = 10\) maneiras, e só uma serve: \(\frac{100}{252} \times \frac{1}{10} = \frac{10}{252}\). Coincide.</p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Responder <span class="res-nb">\(\frac{100}{252}\),</span> esquecendo que os azuis ainda têm de calhar nas casas certas.</p></div>
+
+      <h3 id="questao-14c">14c) Dois azuis, em casas contíguas</h3>
+      <p>Contíguas quer dizer encostadas. Os pares possíveis são 1-2, 2-3, 3-4 e 4-5: são \(4\) padrões, todos com 2 Z e 3 M.</p>
+      \[ P = 4 \times \frac{10}{252} = \frac{40}{252} = \frac{10}{63}. \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> <span class="res-nb">\(P = \dfrac{10}{63}\).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Os 2 azuis podem ocupar \({}^5C_2 = 10\) pares de casas, e \(4\) são contíguos. \(\frac{100}{252} \times \frac{4}{10} = \frac{40}{252}\). Coincide.</p></div>
+
+      <h3 id="questao-14d">14d) Sem três casas consecutivas da mesma cor</h3>
+      <p><strong>A ideia.</strong> Separamos pelo número de azuis e, em cada caso, contamos os padrões permitidos. Azul e amarelo têm papéis iguais, por isso os casos aparecem aos pares.</p>
+      <p><strong>Todos da mesma cor.</strong> Têm cinco casas seguidas iguais: não servem.</p>
+      <p><strong>Um azul e quatro amarelos.</strong> O azul tem de separar os amarelos em grupos de, no máximo, dois. Só consegue na casa 3: MMZMM. É \(1\) padrão. Com quatro azuis e um amarelo, também é <span class="res-nb">\(1\):</span> ZZMZZ.</p>
+      <p><strong>Dois azuis e três amarelos.</strong> Há \({}^5C_2 = 10\) padrões. Não servem aqueles em que os três amarelos estão seguidos: MMMZZ, ZMMMZ e ZZMMM. São <span class="res-nb">\(3\),</span> logo servem <span class="res-nb">\(10 - 3 = 7\).</span> Os dois azuis nunca chegam a três seguidos. Com três azuis e dois amarelos, também são <span class="res-nb">\(7\).</span></p>
+      <p><strong>Somar.</strong> São \(1 + 1 = 2\) padrões de probabilidade \(\frac{5}{252}\) e \(7 + 7 = 14\) padrões de probabilidade <span class="res-nb">\(\frac{10}{252}\):</span></p>
+      \[ \begin{aligned} P &amp;= 2 \times \frac{5}{252} + 14 \times \frac{10}{252} \\[0.5em] &amp;= \frac{10 + 140}{252} \\[0.5em] &amp;= \frac{150}{252} \\[0.5em] &amp;= \frac{25}{42}. \end{aligned} \]
+      <div class="res-resposta"><p><strong>Resposta:</strong> \(P = \dfrac{25}{42}\) (cerca de <span class="res-nb">\(60\,\%\)).</span></p></div>
+      <div class="res-verif"><p><strong>Verificação rápida.</strong> Escreve os 8 padrões permitidos que começam por Z: ZZMZZ, ZZMZM, ZZMMZ, ZMZZM, ZMZMZ, ZMZMM, ZMMZZ, ZMMZM. Trocando as cores, há outros 8. São 16, ou seja, <span class="res-nb">\(2 + 14\).</span></p></div>
+      <div class="res-erro"><p><strong>Erro frequente.</strong> Fazer <span class="res-nb">\(\frac{16}{32} = \frac{1}{2}\),</span> contando padrões como se fossem todos igualmente prováveis. É o erro assinalado no início da questão.</p></div>
+
+      <h2 id="continuar">Como continuar a partir daqui</h2>
+      <p>Conta as questões que conseguiste fazer sem olhar para a resolução e escreve os temas em que falhaste. É por esses que deves começar, e não por outra prova completa.</p>
+      <ul>
+      <li>Se falhaste nas bases (frações, potências, equações), faz o <a href="/ferramentas/diagnostico-m23/">diagnóstico gratuito M23</a>: mostra, por matéria, o que precisas de recuperar.</li>
+      <li>Se já dominas os temas, vê também as resoluções das provas da <a href="/conteudos/blog/prova-matematica-maiores-de-23-feup-2024-resolvida.html">FEUP 2024</a> e da <a href="/conteudos/blog/prova-matematica-maiores-de-23-nova-sbe-2025-resolvida.html">Nova SBE 2025</a>, ou treina com outras <a href="/conteudos/provas-m23/">provas de Matemática para Maiores de 23</a>. As da FCUP vão de 2019 a 2024.</li>
+      <li>Se queres estudar com materiais ou com acompanhamento, vê o <a href="/loja/manual-m23.html">Manual M23</a>, o <a href="/loja/caderno-exercicios-m23.html">Caderno de Exercícios M23</a> e o <a href="/cursos/curso-m23/">curso de preparação M23</a>.</li>
+      </ul>
+      <p>O programa e o formato podem mudar de um ano para o outro. Antes de te inscreveres, confirma o edital da FCUP desse ano.</p>
+
+
+        <div class="note">
+          <p><strong>Sobre o autor.</strong> Miguel Oliveira é doutorado em Matemática pela Universidade do Minho
+          e docente universitário de Matemática e Estatística.
+          <a href="https://bitwisemiguel.github.io/" rel="author">Conhecer o percurso</a>.</p>
+          <p class="muted">Publicado a <time datetime="2026-12-25">25 de dezembro de 2026</time></p>
+        </div>
+
+
+      </article>
+
+      <aside class="related" aria-labelledby="relacionados">
+        <h2 id="relacionados">Artigos relacionados</h2>
+        <ul>
+          <li><a href="/conteudos/blog/prova-matematica-maiores-de-23-nova-sbe-2025-resolvida.html">Prova de Matemática M23 da Nova SBE 2025 resolvida</a></li>
+          <li><a href="/conteudos/blog/prova-matematica-maiores-de-23-feup-2024-resolvida.html">Prova de Matemática M23 da FEUP 2024 resolvida</a></li>
+          <li><a href="/conteudos/blog/como-preparar-a-prova-de-matematica-maiores-de-23.html">Como preparar a prova de Matemática para Maiores de 23</a></li>
+        </ul>
+      </aside>
+    </main>
+
+    <aside class="right" aria-label="Destaque">
+      <div class="ad-slot" id="ad-right"></div>
+    </aside>
+
+  </div>
+
+  <footer class="site-footer">
+    <div class="container site-footer__grid">
+
+      <div class="site-footer__about">
+        <p class="site-footer__title">Academia de Matemática</p>
+        <p>Explicações e cursos de Matemática online, do ensino secundário ao ensino superior.</p>
+        <ul class="site-footer__contact">
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#mail"></use></svg>
+            <a href="mailto:academiadematematicamo@gmail.com">academiadematematicamo@gmail.com</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#phone"></use></svg>
+            <a href="tel:+351967816939">+351 967 816 939</a>
+          </li>
+          <li>
+            <svg class="icon" aria-hidden="true"><use href="/assets/img/icons.svg#video"></use></svg>
+            <a href="https://www.youtube.com/@AcademiadeMatem%C3%A1tica-s3c" rel="noopener">Canal no YouTube</a>
+          </li>
+        </ul>
+      </div>
+
+      <nav class="site-footer__nav" aria-label="Rodapé - explicações">
+        <p class="site-footer__title">Explicações</p>
+        <ul>
+          <li><a href="/explicacoes/secundario.html">Ensino Secundário</a></li>
+          <li><a href="/explicacoes/universidade.html">Ensino Superior</a></li>
+          <li><a href="/explicacoes/maiores-de-23.html">Maiores de 23</a></li>
+          <li><a href="/explicacoes/precos.html">Preços</a></li>
+          <li><a href="/explicacoes/faq.html">Perguntas frequentes</a></li>
+        </ul>
+      </nav>
+
+      <nav class="site-footer__nav" aria-label="Rodapé - academia">
+        <p class="site-footer__title">Academia</p>
+        <ul>
+          <li><a href="/cursos/">Cursos</a></li>
+          <li><a href="/revisao-academica/">Revisão académica</a></li>
+          <li><a href="/conteudos/exercicios/">Fichas de exercícios</a></li>
+          <li><a href="/conteudos/videos/">Vídeos</a></li>
+          <li><a href="/conteudos/provas-m23/">Provas Maiores de 23</a></li>
+          <li><a href="/conteudos/blog/">Blog</a></li>
+          <li><a href="/loja/">Loja</a></li>
+          <li><a href="/contacto.html">Contacto</a></li>
+          <li><a href="/privacidade.html">Política de privacidade</a></li>
+        </ul>
+      </nav>
+
+    </div>
+
+    <div class="container site-footer__bottom">
+      <p>© <span data-year>2026</span> Academia de Matemática · Miguel Oliveira</p>
+    </div>
+  </footer>
+
+
+</body>
+</html>
